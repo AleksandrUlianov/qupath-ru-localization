@@ -2,13 +2,13 @@
 
 Baseline: QuPath v0.7.1, upstream commit `e0df3f61c833a728e72a79d388251fcbb2c9a0be`, source blob `34cdde097af66e4f44b72d86c2442dde48e60708`.
 
-21 logical blocks; B18 has four work units. 24 English files, 894 unique keys, 1083 physical lines. Concatenate files in the exact order below without inserting separators. Russian files must use matching basenames in `ru/`. Preserve source boundaries, comments, blank lines, keys and continuation syntax. Dictionaries approved; B01 accepted on 2026-12-10. B02 accepted on 2026-12-11; B03 translated and awaiting independent review; 21 other work units pending. See ../reviews/QP-TR-001-closure.md.
+21 logical blocks; B18 has four work units. 24 English files, 894 unique keys, 1083 physical lines. Concatenate files in the exact order below without inserting separators. Russian files must use matching basenames in `ru/`. Preserve source boundaries, comments, blank lines, keys and continuation syntax. Dictionaries approved; B01 accepted on 2026-12-10. B02 accepted on 2026-12-11; B03 independently reviewed PASS; awaiting Owner decisions; 21 other work units pending. See ../reviews/QP-TR-001-closure.md.
 
 | File basename (.properties) | Source lines (inclusive) | Keys | Translation status |
 |---|---:|---:|---|
 | B01_startup_welcome | 1–79 | 53 | Accepted |
 | B02_analysis_dialogs_general | 80–107 | 20 | Accepted |
-| B03_drawing_tools_toolbar | 108–149 | 33 | Ready for review — QP-RV-003 C01-I01 |
+| B03_drawing_tools_toolbar | 108–149 | 33 | Reviewed PASS — pending Owner approval |
 | B04_overlay_actions | 150–183 | 30 | Pending |
 | B05_viewer_common_actions | 184–245 | 56 | Pending |
 | B06_file_menu | 246–309 | 53 | Pending |
