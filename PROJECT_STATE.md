@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01 corrections published, independent re-review pending
+Stage: Initial localization — B01 corrections published, independent re-review assignment prepared, not yet executed
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -11,7 +11,8 @@ Lead Orchestrator: assigned by Owner; governance context registered
 - prompts/translator.md: approved translator initialization prompt
 - prompts/translation-assignment.md: reusable assignment template
 - prompts/reviewer.md: independent reviewer role
-- reviews/QP-RV-001-assignment.md: pinned B01 review contract
+- reviews/QP-RV-001-assignment.md: pinned original B01 review contract
+- reviews/QP-RV-001-R01-assignment.md: independent re-review of Owner corrections
 - blocks/term-usage/: per-block professional terminology usage indexes
 - dictionaries/terminology-issues.csv: deferred professional terminology issues (QP-TI-001)
 - source/: designated English baseline: source/qupath-gui-strings.properties (QuPath v0.7.1)
