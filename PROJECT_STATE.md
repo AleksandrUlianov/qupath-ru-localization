@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B03 accepted; B04 C01-I02 READY_FOR_REVIEW; limited independent review assigned
+Stage: Initial localization — B01–B03 accepted; B04 C01-I02 FAIL/REVISE, Owner decision for F02 pending
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -74,3 +74,7 @@ Evidence baseline: 8c3f3e385dae38c77501b593b1b80657d5ea3707 (resolve current mai
 - Active review assignment reviews/QP-RV-004-C01-I02-assignment.md @ 8c3f3e385dae38c77501b593b1b80657d5ea3707, blob 30a9b230212bea61552389b2d2c9e027bf3cedaf. Await Owner-mediated dispatch or published review report; execution not confirmed. F01 resolution and many-to-one Pixel/Pixel classification attribution require independent verdict; do not presume PASS.
 - Next: inspect current main and reconcile any published review. On PASS obtain explicit Owner contextual approval and final acceptance; independently verify administrative index changes before closure, or explicitly record debt if deferred. On FAIL authorize scoped correction within five-iteration limit; after iteration 5 nonconvergence escalate to Owner, no automatic restart. B05 not assigned. QP-TI-001 open nonblocking.
 - Governance: bootstrap from current pinned governance main, explicit Owner transfer to qupath-ru-localization, read registered software-localization profile and project rules. Browser-only ChatGPT/GitHub, separate Translator/Reviewer, Owner-mediated handoffs. No upstream submission without explicit Owner approval. No force updates; on concurrent changes reconcile and use expected-head CAS. Prior intermittent update_ref failures resolved; local non-force Git push was used once by Owner, no current publication blocker established.
+
+## B04 C01-I02 independent result — Owner decision pending
+Independent report reviews/QP-RV-004-C01-I02.md @ 41be46becc4d4b61b5757fbedae3f3ee32e2ef07 (blob e3c68dbcee7545e6bb35fa9adc21a75cb04d8389), FAIL/REVISE. Technical 30/30 PASS, F01 semantic correction independently RESOLVED, source occurrence coverage 41/41 PASS, target semantic traceability FAIL. New QP-RV-004-F02 Medium BLOCKING: Pixel and Pixel classification source occurrences in OverlayActions.showPixelOverlay.description both map to same Russian substring, violating auditable unique attribution under current traceability contract. All 41 usage_status pending_review. B04 not accepted.
+LO recommendation for explicit Owner decision: prefer translation-only distinct-fragment correction over amending the normative contract. Proposed localized value: 'Показать или скрыть пиксельный слой с результатами классификации пикселей'. Proposed independent fragments: Pixel → 'пиксельный', Pixel classification → 'классификации пикселей'. This is a PROPOSAL, not yet authorized, not executed or reviewed. Owner may instead direct a contract change with a formal rationale. No C01-I03 launched; next gate is Owner decision. Existing QP-TI-001 unrelated and nonblocking.
