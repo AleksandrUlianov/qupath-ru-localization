@@ -1,0 +1,34 @@
+# Block registry
+
+Baseline: QuPath v0.7.1, upstream commit `e0df3f61c833a728e72a79d388251fcbb2c9a0be`, source blob `34cdde097af66e4f44b72d86c2442dde48e60708`.
+
+21 logical blocks; B18 has four work units. 24 English files, 894 unique keys, 1083 physical lines. Concatenate files in the exact order below without inserting separators. Russian files must use matching basenames in `ru/`. Preserve source boundaries, comments, blank lines, keys and continuation syntax. All translations pending dictionary validation.
+
+| File basename (.properties) | Source lines (inclusive) | Keys | Translation status |
+|---|---:|---:|---|
+| B01_startup_welcome | 1–79 | 53 | Pending |
+| B02_analysis_dialogs_general | 80–107 | 20 | Pending |
+| B03_drawing_tools_toolbar | 108–149 | 33 | Pending |
+| B04_overlay_actions | 150–183 | 30 | Pending |
+| B05_viewer_common_actions | 184–245 | 56 | Pending |
+| B06_file_menu | 246–309 | 53 | Pending |
+| B07_edit_tools_menu | 310–341 | 25 | Pending |
+| B08_classify_analyze_menu | 342–380 | 29 | Pending |
+| B09_view_menu | 381–444 | 60 | Pending |
+| B10_objects_menu | 445–528 | 76 | Pending |
+| B11_window_menu | 529–540 | 9 | Pending |
+| B12_tma_menu | 541–571 | 25 | Pending |
+| B13_automate_measure_extensions_help | 572–630 | 42 | Pending |
+| B14_builtin_extension_commands | 631–681 | 36 | Pending |
+| B15_svg_bioformats_extensions | 682–718 | 30 | Pending |
+| B16_processing_extension | 719–761 | 34 | Pending |
+| B17_simple_image_viewer | 762–777 | 13 | Pending |
+| B18.01_preferences_general | 778–839 | 56 | Pending |
+| B18.02_preferences_tools | 840–893 | 46 | Pending |
+| B18.03_preferences_objects_viewer | 894–965 | 68 | Pending |
+| B18.04_preferences_system | 966–988 | 19 | Pending |
+| B19_drag_drop_extensions_updates | 989–1036 | 37 | Pending |
+| B20_object_grid_view | 1037–1055 | 18 | Pending |
+| B21_measurement_exporter | 1056–1083 | 26 | Pending |
+
+Validation before publication: exact source reconstruction, 894 unique keys, no continuation split.
