@@ -12,6 +12,8 @@ Lead Orchestrator: assigned by Owner; governance context registered
 - reviews/QP-RV-003-C01-I01-assignment.md: completed independent review assignment for B03
 - reviews/QP-RV-003-C01-I01.md: PASS / ACCEPT recommendation at c70b8ac6c95ac69d1aabfb13f2afa7fd265addf9
 - reviews/QP-TR-003-closure.md: B03 Owner acceptance and closure
+- reviews/QP-RV-VD-001.md: independent PASS/CLOSE for B02/B03 administrative status-only verification @ f966fe7dfdb021de6ca0ec136168e29a5376c95f
+- reviews/QP-RV-004-C01-I01-assignment.md: independent B04 review assignment
 - assignments/QP-TR-004-C01-I01.md: active B04 assignment
 - docs/browser-execution.md: selected browser-only operating approach; Owner-approved handoff protocol v1
 - AGENTS.md: project rules
@@ -52,7 +54,10 @@ Documented the target human-in-the-loop block translation approach in docs/autom
 Owner selected browser ChatGPT plus GitHub, with human-mediated agent handoffs where automatic dispatch is unavailable. External n8n/PostgreSQL/Python service/OpenAI API deployment is deferred; AUTO-01–06 external implementation roadmap is inactive. See docs/browser-execution.md for the lightweight operating approach. Five-iteration limit and explicit Owner restart/acceptance remain binding. Next: inspect published B04 candidate and report, then independently review; reconcile administrative verification debt in parallel. For replacement Lead Orchestrator follow docs/orchestrator-handoff.md after governance bootstrap and explicit Owner transfer. Update both documents after material changes.
 
 ## Browser protocol v1
-B01–B03 accepted. B02 and B03 status-only index changes LO-verified; separate independent verification debt recorded in closure reports. B03 independent PASS c70b8ac6c95ac69d1aabfb13f2afa7fd265addf9 and explicit Owner acceptance. B04 QP-TR-004-C01-I01 candidate published at 72063cef947e363c77b92aabe1efffebebbf6957; three-file scope verified, report and independent review pending. 3/24 blocks, 106/894 keys accepted; 21 blocks, 788 keys remain including B04. No external infrastructure.
+B01–B03 accepted. B02 and B03 status-only index changes independently verified PASS by QP-RV-VD-001; corresponding administrative Verification Debt RESOLVED. B03 independent PASS c70b8ac6c95ac69d1aabfb13f2afa7fd265addf9 and explicit Owner acceptance. B04 QP-TR-004-C01-I01 candidate published at 72063cef947e363c77b92aabe1efffebebbf6957; three-file scope verified, report inspected and independent review assigned. 3/24 blocks, 106/894 keys accepted; 21 blocks, 788 keys remain including B04. No external infrastructure.
 
 ## Administrative verification follow-up
-QP-RV-VD-001 assigned for independent status-only verification of B02/B03; see reviews/QP-RV-VD-001-assignment.md. Debt remains open until independent PASS is reconciled.
+QP-RV-VD-001 independently verified B02 (9/9) and B03 (17/17) status-only changes with zero findings, PASS/CLOSE at f966fe7dfdb021de6ca0ec136168e29a5376c95f. Evidence reconciled by LO against closure blob identities. This specific administrative Verification Debt is RESOLVED. No claim of new translation/runtime review.
+
+## B04 review gate
+QP-TR-004 C01-I01 candidate 72063cef947e363c77b92aabe1efffebebbf6957: 30/30 keys, 41 professional usage rows pending_review across 26 keys, self-validation PASS, authorized three-file scope verified. QP-RV-004 C01-I01 assigned at reviews/QP-RV-004-C01-I01-assignment.md; no independent B04 verdict or Owner acceptance yet.
