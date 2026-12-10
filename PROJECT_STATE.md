@@ -7,6 +7,7 @@ Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
 
 ## Authoritative artifacts
+- docs/browser-execution.md: selected browser-only operating approach; lightweight handoff proposals
 - AGENTS.md: project rules
 - prompts/translator.md: approved translator initialization prompt
 - prompts/translation-assignment.md: reusable assignment template
@@ -15,7 +16,7 @@ Lead Orchestrator: assigned by Owner; governance context registered
 - reviews/QP-RV-001-assignment.md: pinned original B01 review contract
 - reviews/QP-RV-001-R01-assignment.md: independent re-review of Owner corrections
 - reviews/QP-RV-001-R02-assignment.md: limited independent traceability re-review; completed PASS / ACCEPT
-- docs/execution-architecture.md: QP-AUTO-001 proposed execution design; Owner review pending
+- docs/execution-architecture.md: QP-AUTO-001 historical external execution design; deferred by Owner
 - automation/contracts-draft.json: proposed machine-readable contract inventory
 - docs/orchestrator-handoff.md: durable Lead Orchestrator recovery checkpoint
 - docs/automated-block-translation.md: automation architecture description; Owner-confirmed five-iteration and acceptance policy; implementation and platform pending
@@ -34,7 +35,7 @@ Owner approved lightweight structure, initial translation followed by incrementa
 Next: dispatch QP-TR-002 for B02 (20 keys), then independent review and Owner acceptance. Assignment: assignments/QP-TR-002.md. Execution not yet confirmed. QP-TI-001 awaits expert consultation and does not block publication. Both dictionaries are Owner-approved; Annotation entry status approved in QP-RV-001 and glossary amended. Other individually proposed entries remain subject to escalation. Known Annotation CSV defect corrected. Pilot and all review rounds completed. Owner accepted B01 on 2026-12-10 and authorized closure. QP-TR-001 and QP-RV-001 including R01/R02 CLOSED. See reviews/QP-TR-001-closure.md. Preferences → Предпочтения is already present in the UI glossary and approved by Owner. Build script follows source analysis. Upstream submission requires Owner approval.
 
 ## Automation design
-Documented the target human-in-the-loop block translation approach in docs/automated-block-translation.md. Owner confirmed a maximum of five autonomous iterations per cycle, mandatory discussion on nonconvergence without acceptance, and explicit authorization for restart after clarification. Final acceptance remains with Owner. Implementation proposals and platform selection remain pending; current browser workflow and QP-TR-002 assignment are unchanged.
+Documented the target human-in-the-loop block translation approach in docs/automated-block-translation.md. Owner confirmed a maximum of five autonomous iterations per cycle, mandatory discussion on nonconvergence without acceptance, and explicit authorization for restart after clarification. Final acceptance remains with Owner. External infrastructure declined by Owner; current browser workflow and QP-TR-002 assignment are unchanged.
 
 ## Execution architecture and continuity checkpoint
-QP-AUTO-001 design documented; proposed n8n/PostgreSQL/Python/OpenAI API stack, durable state, independent adapters, approval gateway, guarded publication and recovery. Status DESIGN_PROPOSED; implementation NOT_STARTED; platform NOT_APPROVED. Next: Owner review of D1–D7 in docs/execution-architecture.md, then explicit authorization of AUTO-01. Current browser-only rules and B02 assignment remain unchanged; no automatic dispatch confirmed. For replacement Lead Orchestrator, follow docs/orchestrator-handoff.md after governance bootstrap and explicit Owner transfer. Reconcile current Git state before acting; checkpoint is not authorization. Update both documents after material changes.
+Owner selected browser ChatGPT plus GitHub, with human-mediated agent handoffs where automatic dispatch is unavailable. External n8n/PostgreSQL/Python service/OpenAI API deployment is deferred; AUTO-01–06 external implementation roadmap is inactive. See docs/browser-execution.md for the lightweight operating approach. Five-iteration limit and explicit Owner restart/acceptance remain binding. Next: reconcile B02 QP-TR-002 execution status, then continue its translation/review under existing authorization. For replacement Lead Orchestrator follow docs/orchestrator-handoff.md after governance bootstrap and explicit Owner transfer. Update both documents after material changes.

@@ -1,6 +1,7 @@
 # Execution architecture — QP-AUTO-001
 
-Status: DESIGN PROPOSED; not deployed or authorized for runtime execution.
+Status: DEFERRED — external infrastructure declined by Owner; historical design retained, not an active implementation plan.
+Current approach: docs/browser-execution.md.
 Baseline: c8542597dcd1c9921b3e08cc53207089710cd36a
 Parent policy: docs/automated-block-translation.md.
 Current AGENTS.md browser-only rule remains effective until Owner approves migration.
