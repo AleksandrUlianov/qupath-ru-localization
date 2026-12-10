@@ -13,6 +13,7 @@ Lead Orchestrator: assigned by Owner; governance context registered
 - prompts/reviewer.md: independent reviewer role
 - reviews/QP-RV-001-assignment.md: pinned original B01 review contract
 - reviews/QP-RV-001-R01-assignment.md: independent re-review of Owner corrections
+- reviews/QP-RV-001-R02-assignment.md: limited independent traceability re-review; prepared, not executed
 - docs/terminology-traceability.md: Owner-approved normative index contract v1 (PD-01–PD-04)
 - blocks/term-usage/: per-block professional terminology usage indexes
 - dictionaries/terminology-issues.csv: deferred professional terminology issues (QP-TI-001)
