@@ -9,7 +9,7 @@ Baseline: QuPath v0.7.1, upstream commit `e0df3f61c833a728e72a79d388251fcbb2c9a0
 | B01_startup_welcome | 1–79 | 53 | Accepted |
 | B02_analysis_dialogs_general | 80–107 | 20 | Accepted |
 | B03_drawing_tools_toolbar | 108–149 | 33 | Accepted |
-| B04_overlay_actions | 150–183 | 30 | Review FAIL / REVISE — correction C01-I02 assigned |
+| B04_overlay_actions | 150–183 | 30 | Correction C01-I02 ready for limited independent re-review |
 | B05_viewer_common_actions | 184–245 | 56 | Pending |
 | B06_file_menu | 246–309 | 53 | Pending |
 | B07_edit_tools_menu | 310–341 | 25 | Pending |
