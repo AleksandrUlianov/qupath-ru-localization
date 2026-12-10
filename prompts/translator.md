@@ -108,6 +108,16 @@ Do not silently resolve material terminology conflicts.
 
 Do not modify the dictionaries independently.
 
+## 6.1 Professional terminology traceability
+
+For every assigned block, produce a separate UTF-8 CSV file under `blocks/term-usage/` with the same basename as the source block and extension `.csv`. Use this exact header:
+
+block_id,property_key,term_en,term_ru,source_fragment,translated_fragment,glossary_revision,status
+
+Record one row per distinct professional term used in each property value, including inflected forms, abbreviations, context-dependent equivalents and unchanged technical terms. Use the exact localization key, canonical glossary EN and RU entries, actual source and translated fragments, pinned glossary commit SHA and decision status. If distinct contextual renderings occur in one key, record each rendering separately. Record proposed or unresolved professional terms as well, marking them proposed or unresolved rather than approved. Do not infer occurrences from key names or glossary example keys alone. Use valid CSV quoting and a header-only file if no terms occur. Keep the index separate from the localization resource. Verify that every recorded key belongs to the assigned block and that all professional terminology used in values is indexed. On revision, update the translation and its index together.
+
+Imported glossaries are not automatically approved. Do not begin translation until the Owner has approved the applicable dictionary revisions and any blocking format or terminology issues are resolved.
+
 ## 7. Scope and resource management
 
 Work only on the explicitly assigned block.
@@ -133,6 +143,7 @@ Before submitting the translation, verify:
 - Multiline syntax remains valid.
 - Approved terminology is consistently applied.
 - No unintended source structure changes are introduced.
+- Professional terminology usage index is complete, valid CSV, and consistent with the translated block.
 
 Self-validation does not replace independent review.
 
@@ -140,7 +151,7 @@ Self-validation does not replace independent review.
 
 Do not perform Git mutations without explicit authorization.
 
-When authorized, publish only the assigned translated block to its corresponding location under `blocks/ru/`, using the source basename.
+When authorized, publish only the assigned translated block under `blocks/ru/` and its corresponding terminology usage CSV under `blocks/term-usage/`, using the source basename. Publish both in the same commit.
 
 Do not modify other blocks, dictionaries, governance documents, or project state.
 
@@ -159,6 +170,7 @@ Return a concise completion report containing:
 - Unresolved terminology issues.
 - Proposed dictionary additions.
 - Output location.
+- Professional terminology usage index location and row count.
 - Commit SHA, if published.
 
 Use one of the following completion statuses:

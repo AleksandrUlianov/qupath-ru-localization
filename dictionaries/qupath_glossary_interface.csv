@@ -1,0 +1,151 @@
+EN,RU,Domain,Context / Alternatives,Status,Source matches,Example keys
+File,Файл,Интерфейс,,Утвержден,93,Menu.File; Action.File.Project.addImages.description; Action.File.Project.checkUris.description; Action.File.Project.importLegacy.description
+Edit,Правка,Интерфейс,,Утвержден,22,Toolbar.magnification.description; Toolbar.magnificationScale.description; Action.File.Project.editMetadata; Action.File.Project.editMetadata.description
+View,Вид,Интерфейс,,Утвержден,37,ContextHelp.defaultHelpText; ContextHelp.warning.greyscale; ViewerActions.zProject.description; CommonActions.gridViewTMA
+Tools,Инструменты,Интерфейс,,Утвержден,7,ContextHelp.warning.selectionMode; Tools.selectionMode.description; Menu.Tools; Prefs.Drawing
+Window,Окно,Интерфейс,,Утвержден,32,AnalysisPane.switchText; Toolbar.viewerMenu.description; ViewerActions.detachViewer.description; Action.File.Project.addImages.description
+Help,Справка,Интерфейс,,Утвержден,24,ContextHelp.title; ContextHelp.defaultHelpText; CommonActions.showHelp; CommonActions.showHelp.description
+Project,Проект,Интерфейс,,Утвержден,93,ContextHelp.warning.maskImageNames; ContextHelp.warning.noProject; AnalysisPane.projectTab; Dialogs.noProject
+Image,Изображение,Интерфейс,,Утвержден,306,ContextHelp.warning.maskImageNames; ContextHelp.warning.noImage; ContextHelp.warning.gamma; ContextHelp.warning.invertedBackground
+Objects,Объекты,Интерфейс,,Утвержден,141,ContextHelp.warning.hiddenObjectsPredicate; ContextHelp.warning.classificationsHidden; ContextHelp.warning.opacityZero; ContextHelp.warning.colorsSimilar
+Classify,Классификация,Интерфейс,,Утвержден,2,Menu.Classify; Action.Processing.Classify.trainPixelClassifier.description
+Analyze,Анализ,Интерфейс,,Утвержден,1,Menu.Analyze
+Automate,Автоматизация,Интерфейс,,Утвержден,1,Menu.Automate
+Measure,Измерения,Интерфейс,,Утвержден,1,Menu.Measure
+Extensions,Расширения,Интерфейс,,Утвержден,14,Startup.extensions.title; Startup.extensions.prompt; Menu.Extensions; Action.Extensions.installed
+Preferences,Предпочтения,Интерфейс,,Утвержден,21,CommonActions.showPrefPane; CommonActions.showPrefPane.description; Action.Edit.undo.description; Action.Edit.resetPreferences
+Settings,Настройки,Интерфейс,,Утвержден,20,Action.View.channelViewer.description; Prefs.Viewer.keepDisplaySettings; Prefs.Viewer.keepDisplaySettings.description; Prefs.Viewer.autoSaturationPercent.description
+Open,Открыть,Интерфейс,,Утвержден,70,Startup.license; Startup.extensions.header; ContextHelp.warning.noImage; ContextHelp.warning.noProject
+Close,Закрыть,Интерфейс,,Утвержден,26,Welcome.defaultMessage; AnalysisPane.switchText; Action.File.Project.closeProject; Action.File.Project.closeProject.description
+Save,Сохранить,Интерфейс,,Утвержден,46,Action.File.save; Action.File.save.description; Action.File.saveAs; Action.File.saveAs.description
+Save As,Сохранить как,Интерфейс,,Утвержден,4,Action.File.saveAs; SimpleImageViewer.Action.save; Scripting.DefaultScriptEditor.saveAs; Tma.TMASummaryViewer.saveAs
+Exit,Выход,Интерфейс,,Утвержден,1,Startup.exit
+Quit,Выйти,Интерфейс,,Утвержден,5,Action.File.quit; Action.File.quit.description; QuPathGUI.quit; QuPathGUI.quitConfirmation
+Add,Добавить,Интерфейс,,Утвержден,58,Startup.extensions.prompt; General.add; Tools.points.description; ViewerActions.attachViewer.description
+Remove,Убрать,Интерфейс,,Утвержден,51,General.remove; Action.View.Multiview.removeRow; Action.View.Multiview.removeRow.description; Action.View.Multiview.removeColumn
+Delete,Удалить,Интерфейс,,Утвержден,57,General.deleteObject; General.deleteObjects; Menu.Objects.Delete; Action.Objects.Delete.selected
+Create,Создать,Интерфейс,,Утвержден,58,Tools.polygon.description; Tools.polyline.description; Action.File.Project.createProject; Action.File.Project.createProject.description
+Load,Загрузить,Интерфейс,,Утвержден,17,Action.Processing.DensityMaps.load; Action.Processing.DensityMaps.load.description; Action.Processing.Classify.loadPixelClassifier; Action.Processing.Classify.loadPixelClassifier.description
+Import,Импортировать,Интерфейс,,Утвержден,49,Action.File.Project.importLegacy; Action.File.Project.importLegacy.description; Action.File.TMA.importMap; Action.File.TMA.importMap.description
+Export,Экспортировать,Интерфейс,,Утвержден,74,Menu.File.ExportImage; Menu.File.ExportSnapshot; Action.File.Project.exportImageList; Action.File.Project.exportImageList.description
+Copy,Копировать,Интерфейс,,Утвержден,40,Menu.Edit.Copy; Action.Edit.Copy.selectedObjects.description; Action.Edit.Copy.annotationObjects.description; Action.Edit.Copy.currentViewer.description
+Paste,Вставить,Интерфейс,,Утвержден,18,Action.Edit.paste; Action.Edit.paste.description; Action.Edit.pasteToCurrentPlane; Action.Edit.pasteToCurrentPlane.description
+Undo,Отменить действие,Интерфейс,,Утвержден,12,Action.File.reloadData.description; Action.Edit.undo; Action.Edit.undo.description; Prefs.Undo
+Redo,Повторить действие,Интерфейс,,Утвержден,8,Action.File.reloadData.description; Action.Edit.redo; Action.Edit.redo.description; Prefs.Undo
+Cancel,Отмена,Интерфейс,,Утвержден,4,Measurements.Export.progress.cancel.title; Commands.cancel; Scripting.DefaultScriptEditor.cancelBatchScript; TaskRunnerFX.cancel
+Accept,Принять,Интерфейс,,Утвержден,2,Startup.dontShowAgain; Startup.accept
+Apply,Применить,Интерфейс,,Утвержден,12,Action.Processing.Spatial.delaunay.description; Action.Processing.Classify.loadPixelClassifier.description; Action.Processing.Classify.loadObjectClassifier.description; Prefs.Viewer.navigationAcceleration.description
+Yes,Да,Интерфейс,,Утвержден,2,Commands.splitMultiPartClassifications; Panes.ImageDetails.yes
+No,Нет,Интерфейс,,Утвержден,86,ContextHelp.warning.noImage; ContextHelp.warning.noProject; ContextHelp.warning.noChannels; Dialogs.noImage
+Reset,Сбросить,Интерфейс,,Утвержден,35,Action.Edit.resetPreferences; Action.Edit.resetPreference.description; Action.Classify.Objects.resetDetectionClassifications; Action.Classify.Objects.resetDetectionClassifications.description
+Refresh,Обновить,Интерфейс,,Утвержден,8,Action.Objects.refreshIds; Action.Objects.refreshDuplicateIds; Commands.refreshDuplicateIDs; Panes.ObjectTreeBrowser.refresh
+Reload,Перезагрузить,Интерфейс,,Утвержден,5,Action.File.reloadData; Action.File.reloadData.description; Commands.reloadData; Commands.reload
+Rename,Переименовать,Интерфейс,,Утвержден,3,Panes.ProjectBrowser.renameImage; Viewer.ViewTracker.couldNotRename; Viewer.ViewTrackerControlPane.rename
+Select,Выбрать,Интерфейс,,Утвержден,48,ContextHelp.warning.noChannels; Menu.Objects.Select; Menu.Objects.Select.Detections; Action.Objects.Select.tmaCores
+Selection,Выделение,Интерфейс,,Утвержден,10,ContextHelp.warning.selectionMode; Tools.selectionMode; Tools.selectionMode.description; Action.Objects.Select.reset
+Selected objects,Выбранные объекты,Интерфейс,,Утвержден,31,Action.Edit.Copy.selectedObjects; Action.Edit.Copy.selectedObjects.description; Action.Objects.Delete.selected; Action.Objects.Delete.selected.description
+Show,Показать,Интерфейс,,Утвержден,156,Startup.showLicenses; Startup.dontShowAgain; ContextHelp.warning.greyscale; Welcome.showOnStartup
+Hide,Скрыть,Интерфейс,,Утвержден,27,ContextHelp.warning.hiddenObjectsPredicate; Toolbar.viewerMenu.description; OverlayActions.showCountingGrid.description; OverlayActions.showPixelOverlay.description
+Enable,Включить,Интерфейс,,Утвержден,7,Extension.ImageJ.description; Prefs.Viewer.enableFreehand; Prefs.BioFormats.enable; Prefs.BioFormats.useParallelization
+Disable,Отключить,Интерфейс,,Утвержден,1,ContextHelp.warning.greyscale
+Lock,Заблокировать,Интерфейс,,Утвержден,5,Menu.Objects.Lock; Action.Objects.Lock.lockSelected; Action.Objects.Lock.lockSelected.description; Action.Objects.Lock.toggleSelected
+Unlock,Разблокировать,Интерфейс,,Утвержден,3,Action.Objects.Lock.unlockSelected; Action.Objects.Lock.unlockSelected.description; Tools.GuiTools.unlock
+Set,Задать,Интерфейс,,Утвержден,126,ContextHelp.warning.hiddenObjectsPredicate; ContextHelp.warning.pixelSizeMissing; ContextHelp.warning.imageTypeMissing; Toolbar.setMagnification
+Specify,Указать,Интерфейс,,Утвержден,16,Action.Objects.Annotation.specify; Action.TMA.specifyGrid; Prefs.Drawing.wandType.description; Prefs.BioFormats.memoizationTimeMillis.description
+Choose,Выбрать,Интерфейс,,Утвержден,32,Welcome.chooseTheme; Action.File.save.description; Prefs.General.hierarchyDisplay.description; Prefs.BioFormats.pathMemoization.description
+Run,Выполнить,Интерфейс,,Утвержден,17,Action.Automate.scriptInterpreter.description; Action.ImageJ.scriptRunner.description; Prefs.General.startupScriptPath.description; Commands.ExportObjects.exportOptionsDescription
+Stop,Стоп,Интерфейс,,Утвержден,7,Action.BioFormats.stopCurrentExport; Measurements.Export.progress.cancel.text; Commands.MemoryMonitor.stopMonitoring; Scripting.DefaultScriptEditor.tryToStopScript
+Start,Начать,Интерфейс,,Утвержден,5,Tools.arrowStart; Commands.MemoryMonitor.startMonitoring; Tools.CommandFinderTools.typeToSearchCommands; Viewer.ViewTrackerControlPane.startNewRecording
+Continue,Продолжить,Интерфейс,,Утвержден,3,Action.Processing.Classify.loadPixelClassifier.description; Action.Processing.Classify.loadObjectClassifier.description; QuPathGUI.problemWhileSavingLastProject
+Viewer,Окно просмотра,Интерфейс,,Утвержден,108,ContextHelp.warning.noImage; Tools.move.description; Tools.brush.description; Toolbar.viewerMenu.description
+Multiview,Многооконный просмотр,Интерфейс,,Утвержден,3,Viewer.ViewerManager.multiview; Viewer.ViewerManager.multiviewError; Viewer.ViewerManager.multiviewGrid
+Analysis pane,Панель анализа,Интерфейс,,Утвержден,2,CommonActions.showAnalysisPane; CommonActions.showAnalysisPane.description
+Toolbar,Панель инструментов,Интерфейс,,Утвержден,6,Tools.line.description; Prefs.Appearance.badges; Prefs.Appearance.badges.description; Measure.MeasurementTable.showToolbar
+Context help,Контекстная справка,Интерфейс,,Утвержден,1,ContextHelp.title
+Dialog,Диалоговое окно,Интерфейс,,Утвержден,9,ContextHelp.warning.gamma; ContextHelp.warning.invertedBackground; ContextHelp.warning.greyscale; CommonActions.showBrightnessContrast.description
+Tab,Вкладка,Интерфейс,,Утвержден,15,ContextHelp.warning.classificationsHidden; ContextHelp.warning.pixelSizeMissing; ContextHelp.warning.imageTypeMissing; AnalysisPane.switchText
+Panel,Панель,Интерфейс,,Утвержден,1,Tma.KaplanMeierChartWrapper.entirePanel
+Grid,Сетка,Интерфейс,,Утвержден,98,ContextHelp.warning.tmaCoresHidden; OverlayActions.showCountingGrid; OverlayActions.showCountingGrid.description; OverlayActions.setCountingGridSpacing
+Grid view,Вид сетки,Интерфейс,,Утвержден,8,CommonActions.gridViewTMA; CommonActions.gridViewTMA.description; CommonActions.gridViewAnnotations; CommonActions.gridViewAnnotations.description
+Row,Строка,Интерфейс,,Утвержден,27,Action.View.Multiview.addRow; Action.View.Multiview.addRow.description; Action.View.Multiview.removeRow; Action.View.Multiview.removeRow.description
+Column,Столбец,Интерфейс,,Утвержден,41,Action.View.Multiview.addColumn; Action.View.Multiview.addColumn.description; Action.View.Multiview.removeColumn; Action.View.Multiview.removeColumn.description
+Overlay,Наложение,Интерфейс,,Утвержден,19,ContextHelp.warning.hiddenObjectsPredicate; ContextHelp.warning.pixelOverlayHidden; Toolbar.overlayOpacity.description; OverlayActions.showCountingGrid.description
+Opacity,Непрозрачность,Интерфейс,,Утвержден,8,ContextHelp.warning.opacityZero; Toolbar.overlayOpacity.description; OverlayActions.curtains.description; Prefs.Objects.tmaCoreMissingOpacity
+Brightness,Яркость,Интерфейс,,Утвержден,10,ContextHelp.warning.gamma; ContextHelp.warning.invertedBackground; ContextHelp.warning.greyscale; ContextHelp.warning.noChannels
+Contrast,Контрастность,Интерфейс,,Утвержден,13,ContextHelp.warning.gamma; ContextHelp.warning.invertedBackground; ContextHelp.warning.greyscale; ContextHelp.warning.noChannels
+Background,Фон,Интерфейс,,Утвержден,15,ContextHelp.warning.invertedBackground; Prefs.Viewer.backgroundColor; Commands.BrightnessContrast.Command.invertedBackground; Commands.BrightnessContrast.Command.invertedBackgroundDescription
+Zoom,Масштаб,Интерфейс,,Утвержден,25,Tools.brush.description; ViewerActions.matchResolutions.description; ViewerActions.zoomToFit; ViewerActions.zoomToFit.description
+Zoom in,Увеличить масштаб,Интерфейс,,Утвержден,3,Action.View.Zoom.zoomIn; Action.View.Zoom.zoomIn.description; Prefs.Viewer.doubleClickToZoom.description
+Zoom out,Уменьшить масштаб,Интерфейс,,Утвержден,3,Action.View.Zoom.zoomOut; Action.View.Zoom.zoomOut.description; Prefs.Viewer.doubleClickToZoom.description
+Zoom to fit,Вписать в окно,Интерфейс,,Утвержден,3,ViewerActions.zoomToFit; Action.View.Zoom.zoomToFit; Action.View.Zoom.zoomToFit.description
+Scalebar,Линейка,Интерфейс,,Утвержден,8,ViewerActions.scalebar; ViewerActions.scalebar.description; Prefs.Viewer.scalebarFontSize; Prefs.Viewer.scalebarFontSize.description
+Slide overview,Обзор препарата,Интерфейс,,Утвержден,1,ViewerActions.overview
+Cursor,Курсор,Интерфейс,,Утвержден,10,ContextHelp.defaultHelpText; ViewerActions.location; ViewerActions.location.description; CommonActions.showHelp.description
+Move,Переместить,Интерфейс,,Утвержден,10,ContextHelp.defaultHelpText; Tools.move; Tools.move.description; Action.Window.centerWindows.description
+Rectangle,Прямоугольник,Интерфейс,,Утвержден,7,Tools.rectangle; Tools.rectangle.description; Action.Objects.Annotation.specify.description; Commands.SpecifyAnnotation.rectangle
+Ellipse,Эллипс,Интерфейс,,Утвержден,4,Tools.ellipse; Tools.ellipse.description; Action.Objects.Annotation.specify.description; Commands.SpecifyAnnotation.ellipse
+Polygon,Полигон,Интерфейс,,Утвержден,5,Tools.polygon; Tools.polygon.description; Tools.polyline.description; Prefs.Viewer.enableFreehand
+Polyline,Ломаная линия,Интерфейс,,Утвержден,4,Tools.polyline; Tools.polyline.description; Prefs.Viewer.enableFreehand; Prefs.Viewer.enableFreehand.description
+Line,Линия,Интерфейс,,Утвержден,37,Tools.line; Tools.line.description; Action.Objects.Annotation.splitByLines; Action.Objects.Annotation.splitByLines.description
+Brush,Кисть,Интерфейс,,Утвержден,12,Tools.brush; Tools.brush.description; Prefs.Drawing.returnToMove.description; Prefs.Drawing.brushDiameter
+Points,Точки,Интерфейс,,Утвержден,41,Tools.polygon.description; Tools.polyline.description; Tools.points; Tools.points.description
+Arrow,Стрелка,Интерфейс,,Утвержден,4,Tools.arrowStart; Tools.arrowEnd; Tools.arrowDouble; Prefs.Viewer.skipMissingCores.description
+Selection mode,Режим выделения,Интерфейс,,Утвержден,3,ContextHelp.warning.selectionMode; Tools.selectionMode; Tools.selectionMode.description
+Fill,Заливка,Интерфейс,,Утвержден,7,OverlayActions.fillAnnotations; OverlayActions.fillAnnotations.description; OverlayActions.fillDetections; OverlayActions.fillDetections.description
+Drag & drop,Перетаскивание,Интерфейс,,Утвержден,6,DragDrop; Commands.Project.ImportImages.drag&DropFiles; Commands.Project.ImportImages.drag&Drop; Viewer.ViewTrackerControlPane.dragAndDrop
+Clipboard,Буфер обмена,Интерфейс,,Утвержден,39,Action.File.ExportSnapshot.windowScreenshot.description; Action.File.ExportSnapshot.windowContent.description; Action.File.ExportSnapshot.viewerContent.description; Menu.Edit.Copy
+Screenshot,Снимок экрана,Интерфейс,,Утвержден,4,Action.File.ExportSnapshot.windowScreenshot; Action.Edit.Copy.mainWindowScreenshot; Action.Edit.Copy.fullScreenshot; Action.Edit.Copy.fullScreenshot.description
+Snapshot,Снимок,Интерфейс,,Утвержден,5,Menu.File.ExportSnapshot; Action.ImageJ.extractRegionSnapshot; Action.ImageJ.extractRegionSnapshot.description; Extension.SVG.description
+Directory,Каталог,Интерфейс,,Утвержден,42,Action.ImageJ.setImageJDirectory; Action.ImageJ.setImageJDirectory.description; Action.BioFormats.directoryAlreadyExists; Prefs.General.logFiles.description
+Folder,Папка,Интерфейс,,Утвержден,4,Action.File.Project.createProject.description; Action.File.Project.openProject.description; Tma.TMASummaryViewer.dragTma; Viewer.ViewerManager.dragAndDropWithoutProject
+Path,Путь,Интерфейс,,Утвержден,26,Action.File.Project.exportImageList.description; Action.File.Project.importLegacy.description; Action.File.openUri.description; Action.File.saveAs.description
+Metadata,Метаданные,Интерфейс,,Утвержден,28,Action.File.Project.editMetadata; Action.File.Project.editMetadata.description; Action.TMA.resetMetadata; Action.TMA.resetMetadata.description
+Workflow,Рабочий процесс,Интерфейс,,Утвержден,11,AnalysisPane.workflowTab; Action.Analyze.Tiles.createTiles.description; Action.Automate.commandWorkflow; Commands.workflowViewer
+Command history,История команд,Интерфейс,,Утвержден,5,AnalysisPane.historyTab; Action.Automate.commandWorkflow; Action.Automate.commandWorkflow.description; Action.Automate.commandScript
+Script,Скрипт,Интерфейс,,Утвержден,69,Startup.scriptTitle; Startup.scriptRun; Action.Edit.paste.description; Action.Automate.scriptEditor
+Script editor,Редактор скриптов,Интерфейс,,Утвержден,8,Action.Edit.paste.description; Action.Automate.scriptEditor; Action.Automate.scriptEditor.description; Action.Automate.scriptInterpreter.description
+Script interpreter,Интерпретатор скриптов,Интерфейс,,Утвержден,2,Action.Automate.scriptInterpreter; Action.Automate.scriptInterpreter.description
+Log,Журнал,Интерфейс,,Утвержден,19,ContextHelp.warning.unseenErrors; CommonActions.showLog; CommonActions.showLog.description; Prefs.General.logFiles
+Memory monitor,Монитор памяти,Интерфейс,,Утвержден,2,Action.View.memoryMonitor; Commands.MemoryMonitor.title
+Theme,Оформление,Интерфейс,,Утвержден,4,Welcome.chooseTheme; Prefs.Appearance.theme; Prefs.Appearance.theme.description; Prefs.QuPathStyleManager.systemTheme
+Description,Описание,Интерфейс,,Утвержден,14,AnalysisPane.descriptionTab; CommonActions.objectDescriptions; CommonActions.objectDescriptions.description; Panes.ObjectDescription.title
+Name,Имя,Интерфейс,,Утвержден,69,ContextHelp.warning.maskImageNames; OverlayActions.showAnnotationNames; OverlayActions.showAnnotationNames.description; Action.Window.imageName
+Value,Значение,Интерфейс,,Утвержден,70,ContextHelp.warning.gamma; ContextHelp.warning.pixelSizeDpi; Toolbar.magnificationScale.description; Toolbar.message.invalidMagnification
+Default,По умолчанию,Интерфейс,,Утвержден,38,ContextHelp.warning.colorsSimilar; Tools.brush.description; Action.Edit.resetPreference.description; Action.ImageJ.cellDetection.description
+None,Не задано,Интерфейс,,Утвержден,10,Prefs.General.hierarchyDisplay.description; Commands.selectNone; Commands.ExportObjects.none; Measure.MeasurementTable.selectNone
+All,Все,Интерфейс,,Утвержден,101,ViewerActions.zoomToFit.description; Action.Edit.Copy.annotationObjects.description; Action.Classify.Objects.resetDetectionClassifications.description; Action.View.Multiview.resetGridSize.description
+More,Ещё,Интерфейс,,Утвержден,23,Startup.extensions.more; Welcome.docsMessage; Welcome.defaultMessage; Welcome.macOsAarch64
+Details,Подробности,Интерфейс,,Утвержден,7,ContextHelp.warning.unseenErrors; Welcome.clickForDetails; Prefs.maxMemoryFailed; Commands.BrightnessContrast.ChannelPane.cannotPasteChannels
+Error,Ошибка,Интерфейс,,Утвержден,50,ContextHelp.warning.unseenErrors; CommonActions.showLog.description; SimpleImageViewer.errorSaving; Prefs.Appearance.badges.description
+Warning,Предупреждение,Интерфейс,,Утвержден,8,Prefs.Appearance.badges.description; InfoMessage.oneWarning; InfoMessage.xWarnings; Commands.SystemInfo.maxMemoryLow
+Notice,Уведомление,Интерфейс,,Утвержден,1,Startup.title
+Progress,Прогресс,Интерфейс,,Утвержден,1,TaskRunnerFX.progress
+Loading,Загрузка,Интерфейс,,Утвержден,4,Charts.ExportChartPane.errorLoadingPrefs; Viewer.loading; Viewer.loading.description; QuPathGUI.cannotFindProject
+Running,Выполняется,Интерфейс,,Утвержден,15,Startup.scriptRun; Action.ImageJ.cellDetection.description; Action.ImageJ.legacyMacroRunner.description; Action.BioFormats.exportingTo
+Completed,Завершено,Интерфейс,,Утвержден,1,TaskRunnerFX.completed
+Missing,Отсутствует,Интерфейс,,Утвержден,18,Prefs.Objects.tmaCoreMissingOpacity; Prefs.Objects.tmaCoreMissingOpacity.description; Prefs.Viewer.skipMissingCores; Prefs.Viewer.skipMissingCores.description
+Experimental,Экспериментальный,Интерфейс,,Утвержден,6,Action.ImageJ.subcellularDetection; Prefs.General.showExperimental; Prefs.General.showExperimental.description; Tma.KaplanMeierChartWrapper.print
+Deprecated,Устаревший,Интерфейс,,Утвержден,3,Menu.deprecated; Prefs.General.showDeprecated; MenuItemVisibilityManager.deprecated
+Legacy,Прежний,Интерфейс,,Утвержден,6,Action.File.Project.importLegacy.description; Action.ImageJ.legacyMacroRunner; Prefs.General.showDeprecated.description; Commands.Project.ImportLegacy.title
+Check for updates,Проверить наличие обновлений,Интерфейс,,Утвержден,5,Welcome.checkUpdates; Action.Help.updates; Prefs.General.checkForUpdates; Prefs.General.checkForUpdates.description
+Welcome,Добро пожаловать,Интерфейс,,Утвержден,6,Welcome.title; Welcome.welcomeMessage; Action.Help.welcome; Action.Help.welcome.description
+Extension manager,Менеджер расширений,Интерфейс,,Утвержден,4,Startup.extensions.header; UpdateManager.openExtensionManager; ShowInstalledExtensionsCommand.extensionManager; ShowInstalledExtensionsCommand.unableToOpen
+Measurement table,Таблица измерений,Интерфейс,,Утвержден,7,CommonActions.measureTMA.description; CommonActions.measureAnnotations.description; CommonActions.measureDetections.description; Prefs.Measurements
+Counting tool,Инструмент подсчёта,Интерфейс,,Утвержден,2,CommonActions.showCountingTool; Prefs.Drawing.useMultipoint.description
+Counting grid,Сетка для подсчёта,Интерфейс,,Утвержден,2,OverlayActions.showCountingGrid.description; OverlayActions.setCountingGridSpacing.description
+View tracker,Регистратор просмотра,Интерфейс,,Утвержден,1,Action.View.viewTracker
+Recording,Запись,Интерфейс,,Утвержден,22,Viewer.ViewTracker.couldNotRename; Viewer.ViewTrackerAnalysis.title; Viewer.ViewTrackerAnalysis.playRecording; Viewer.ViewTrackerAnalysis.rewindRecording
+Playback,Воспроизведение,Интерфейс,,Утвержден,3,Action.View.viewTracker.description; Viewer.ViewTrackerAnalysis.playbackOptions; Viewer.ViewTrackerControlPane.stopPlayback
+Attach viewer,Добавить окно просмотра,Интерфейс,,Утвержден,3,ViewerActions.attachViewer; Viewer.ViewerManager.attachViewer; Viewer.ViewerManager.closeExistingViewer
+Detach viewer,Убрать окно просмотра,Интерфейс,,Утвержден,1,ViewerActions.detachViewer
+Synchronize viewers,Синхронизировать окна просмотра,Интерфейс,,Утвержден,1,ViewerActions.synchronize
+Merge,Объединить,Интерфейс,,Утвержден,5,Action.Objects.Annotation.mergeSelected; Action.Objects.Annotation.mergeSelected.description; Action.ImageJ.tilesToAnnotations.description; Commands.mergeSelectedAnnotations
+Split,Разделить,Интерфейс,,Утвержден,11,Action.Objects.Annotation.split; Action.Objects.Annotation.split.description; Action.Objects.Annotation.splitByLines; Action.Objects.Annotation.splitByLines.description
+Duplicate,Дублировать,Интерфейс,,Утвержден,20,Action.Edit.pasteToCurrentPlane.description; Action.Objects.Annotation.duplicate; Action.Objects.Annotation.duplicate.description; Action.Objects.Annotation.copyToCurrentPlane.description
+Transform,Преобразовать,Интерфейс,,Утвержден,4,Action.Objects.Annotation.transform; Commands.RigidObjectEditor.title; Commands.RigidObjectEditor.lockedAnnotation; Commands.RigidObjectEditor.transformSelectedObjects
+Expand,Расширить,Интерфейс,,Утвержден,4,Action.Objects.Annotation.expand; Action.Objects.Annotation.expand.description; SimpleImageViewer.Action.expandToWindow; Tma.TMASummaryViewer.expandAll
+Simplify,Упростить,Интерфейс,,Утвержден,5,Action.Objects.Annotation.simplify; Action.Objects.Annotation.simplify.description; Commands.simplifyAnnotations; Commands.simplifyShape
+Fill holes,Заполнить отверстия,Интерфейс,,Утвержден,2,Action.Objects.Annotation.fillHoles; Action.Objects.Annotation.fillHoles.description
+Make inverse,Инвертировать область,Интерфейс,,Утвержден,2,Action.Objects.Annotation.makeInverse; Tools.GuiTools.makeInverse
+Overwrite,Перезаписать,Интерфейс,,Утвержден,2,Prefs.QuPathStyleManager.overwriteExistingCss; FileCopier.overwriteExistingFiles
+Save changes,Сохранить изменения,Интерфейс,,Утвержден,4,Commands.saveChanges; Commands.saveChangesTo; QuPathGUI.saveChanges; QuPathGUI.saveChangesTo
