@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B03 closed; B04 Owner accepted, administrative verification pending
+Stage: Initial localization — B01–B04 closed; B05 C01-I01 assigned; B04 administrative verification debt open
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -90,3 +90,6 @@ Independent limited C01-I03 review reviews/QP-RV-004-C01-I03.md @ d04c8659d1d458
 
 ## B04 Owner acceptance — administrative verification pending, 2026-12-11
 Owner explicitly approved all 41 contextual usages and final acceptance of B04 based on independent C01-I03 PASS (review d04c8659d1d458c2a8744f98a597597fe2869bf5; candidate e45843438eee4ba957a69ac1aca8be748a7295f2). F01/F02 resolved, 3/5 iterations used, no new findings. All 41 usage_status cells promoted pending_review to approved; prior index blob ca2d48ace00db565e75d7d02ae4862d7cb7723b8, new blob efaabe8cb0b0b7e12149e6ebc688605d63c066c8. LO verified reversible status-only transformation; no translation, canonical terms, source, dictionary or contract changes. Owner acceptance is granted; administrative closure and B05 dispatch remain gated on independent status-only verification under reviews/QP-RV-004-ADMIN-assignment.md. Do not count B04 as administratively closed until PASS. No runtime validation claimed. QP-TI-001 unrelated, open nonblocking.
+
+## Current checkpoint — B04 closed, B05 assigned (2026-12-11)
+Owner approved all 41 B04 usages and final acceptance, then explicitly directed immediate closure and B05 assignment. B04 QP-TR-004/QP-RV-004 CLOSED; candidate e45843438eee4ba957a69ac1aca8be748a7295f2, independent semantic PASS d04c8659d1d458c2a8744f98a597597fe2869bf5; F01/F02 resolved, 3 iterations. Final index efaabe8cb0b7e12149e6ebc688605d63c066c8 @ b0ac82de97781e78e1649c35391a80e09e6aa1d5, 41 approved, LO verified exact status-only delta. Independent administrative report absent at this revision; LO interprets Owner immediate closure direction as permission to proceed with explicit Verification Debt, not as independent PASS or explicit waiver. Debt OPEN under reviews/QP-RV-004-ADMIN-assignment.md; independent verification remains required and can proceed in parallel. B01–B04 accepted/closed, 4/24 units, 136/894 keys; 20 units/758 keys remain. Active assignment assignments/QP-TR-005-C01-I01.md, B05_viewer_common_actions, 56 keys, source blob 02cc876c9bc40ce35f77bfc1e73279e673e75184, iteration 1/5, READY_FOR_DISPATCH. Next: Owner-mediated Translator dispatch; reconcile independent B04 administrative report when published. QP-TI-001 remains nonblocking. No runtime validation or upstream submission claimed.
