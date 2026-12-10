@@ -1,0 +1,2 @@
+issue_id,term_en,current_translation,domain,block_id,property_key,review_reference,status,resolution,description
+QP-TI-001,Multi-resolution,Многоуровневое,Анализ изображений,B01,ContextHelp.warning.largeNonPyramidalImage,QP-RV-001/RV-06,Pending expert review,Не определено,"Determine the precise Russian professional equivalent of Multi-resolution in pyramidal image context and align glossary and term usage index following expert consultation and Owner decision."
