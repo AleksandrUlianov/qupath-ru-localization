@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B03 accepted; B04 C01-I02 FAIL/REVISE, Owner decision for F02 pending
+Stage: Initial localization — B01–B03 accepted; B04 C01-I03 correction assigned
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -78,3 +78,6 @@ Evidence baseline: 8c3f3e385dae38c77501b593b1b80657d5ea3707 (resolve current mai
 ## B04 C01-I02 independent result — Owner decision pending
 Independent report reviews/QP-RV-004-C01-I02.md @ 41be46becc4d4b61b5757fbedae3f3ee32e2ef07 (blob e3c68dbcee7545e6bb35fa9adc21a75cb04d8389), FAIL/REVISE. Technical 30/30 PASS, F01 semantic correction independently RESOLVED, source occurrence coverage 41/41 PASS, target semantic traceability FAIL. New QP-RV-004-F02 Medium BLOCKING: Pixel and Pixel classification source occurrences in OverlayActions.showPixelOverlay.description both map to same Russian substring, violating auditable unique attribution under current traceability contract. All 41 usage_status pending_review. B04 not accepted.
 LO recommendation for explicit Owner decision: prefer translation-only distinct-fragment correction over amending the normative contract. Proposed localized value: 'Показать или скрыть пиксельный слой с результатами классификации пикселей'. Proposed independent fragments: Pixel → 'пиксельный', Pixel classification → 'классификации пикселей'. This is a PROPOSAL, not yet authorized, not executed or reviewed. Owner may instead direct a contract change with a formal rationale. No C01-I03 launched; next gate is Owner decision. Existing QP-TI-001 unrelated and nonblocking.
+
+## B04 C01-I03 — Owner decision and dispatch checkpoint
+Owner explicitly approved the proposed F02 wording and distinct-fragment correction on 2026-12-11. Binding value: 'Показать или скрыть пиксельный слой с результатами классификации пикселей'. Pixel translated_fragment becomes 'пиксельный'; Pixel classification remains 'классификации пикселей'. Contextual 'слой' authorized only for this key; dictionaries and normative contract unchanged. All 41 usages remain pending_review. Active assignment assignments/QP-TR-004-C01-I03.md, iteration 3/5, READY_FOR_DISPATCH. Await corrected candidate, then limited independent review of F02 and F01 non-regression. No B04 acceptance or B05 dispatch. Prior review FAIL remains until independent verification.
