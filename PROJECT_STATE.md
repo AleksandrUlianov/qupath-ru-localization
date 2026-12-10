@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B03 accepted; B04 C01-I03 independently PASS, awaiting Owner contextual approval and acceptance
+Stage: Initial localization — B01–B03 closed; B04 Owner accepted, administrative verification pending
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -87,3 +87,6 @@ Owner-approved correction published at e45843438eee4ba957a69ac1aca8be748a7295f2,
 
 ## B04 independent review PASS — Owner decision gate, 2026-12-11
 Independent limited C01-I03 review reviews/QP-RV-004-C01-I03.md @ d04c8659d1d458c2a8744f98a597597fe2869bf5 (blob e2ee28b54a932478ca642bf2dd14b04d9b45b29e) published as report-only commit; LO verified exact scope and report. Reviewed candidate e45843438eee4ba957a69ac1aca8be748a7295f2, Russian blob 5ff49f846be8cc08049c7bdfa7d0a59ec4c33927, index blob ca2d48ace00db565e75d7d02ae4862d7cb7723b8. PASS technical 30/30, 41/41 terminology occurrences and target attribution. QP-RV-004-F01 RESOLVED with no regression; QP-RV-004-F02 RESOLVED with distinct Pixel='пиксельный' and Pixel classification='классификации пикселей'. Zero new findings and risks. Independent recommendation ACCEPT for Owner decision, not actual block acceptance. All 41 professional usage statuses remain pending_review; explicit Owner decision required for contextual promotion and B04 acceptance. No runtime QuPath UI or Properties.load testing claimed. No additional correction cycle authorized. B01–B03 still accepted (3/24, 106/894); B04 pending Owner acceptance; B05 not started. QP-TI-001 remains open nonblocking. Next: request Owner authorization for all 41 B04 contextual usages (including the key-specific pixel rendering, Detection and TMA contextual mappings) and final B04 acceptance. After Owner decision execute status-only change with independent verification before administrative closure, then assign B05 in accordance with approval.
+
+## B04 Owner acceptance — administrative verification pending, 2026-12-11
+Owner explicitly approved all 41 contextual usages and final acceptance of B04 based on independent C01-I03 PASS (review d04c8659d1d458c2a8744f98a597597fe2869bf5; candidate e45843438eee4ba957a69ac1aca8be748a7295f2). F01/F02 resolved, 3/5 iterations used, no new findings. All 41 usage_status cells promoted pending_review to approved; prior index blob ca2d48ace00db565e75d7d02ae4862d7cb7723b8, new blob efaabe8cb0b0b7e12149e6ebc688605d63c066c8. LO verified reversible status-only transformation; no translation, canonical terms, source, dictionary or contract changes. Owner acceptance is granted; administrative closure and B05 dispatch remain gated on independent status-only verification under reviews/QP-RV-004-ADMIN-assignment.md. Do not count B04 as administratively closed until PASS. No runtime validation claimed. QP-TI-001 unrelated, open nonblocking.
