@@ -7,7 +7,9 @@ This is a task template, not an authorization or active assignment. The Lead Orc
 - Source file: blocks/en/TBD.properties
 - Source revision (commit SHA): TBD
 - Approved UI dictionary path and revision: dictionaries/qupath_glossary_interface.csv @ 817c4623f5e0bc02ea03752579785180a3547d63
-- Approved professional dictionary path and revision: dictionaries/qupath_glossary_professional.csv @ daf998c68cf8b154fee08bdfef832849d037c49c
+- Approved professional dictionary path and revision: dictionaries/qupath_glossary_professional.csv @ f1c41ca41326036df1f434f64a1ae374b562b00e
+- Normative traceability contract: docs/terminology-traceability.md @ TBD (commit SHA)
+- Professional glossary blob SHA: 92c6a91febb4870ab5f79e92b2d8a3c89067e5f4 (verify against assigned revision)
 - Expected output: blocks/ru/TBD.properties
 - Expected terminology usage index: blocks/term-usage/TBD.csv
 - Authorized repository operations (including target ref and Owner authorization, if applicable): TBD

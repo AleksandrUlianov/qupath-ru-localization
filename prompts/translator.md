@@ -110,13 +110,7 @@ Do not modify the dictionaries independently.
 
 ## 6.1 Professional terminology traceability
 
-For every assigned block, produce a separate UTF-8 CSV file under `blocks/term-usage/` with the same basename as the source block and extension `.csv`. Use this exact header:
-
-block_id,property_key,term_en,term_ru,source_fragment,translated_fragment,glossary_revision,status
-
-Record one row per distinct professional term used in each property value, including inflected forms, abbreviations, context-dependent equivalents and unchanged technical terms. Use the exact localization key, canonical glossary EN and RU entries, actual source and translated fragments, pinned glossary commit SHA and decision status. If distinct contextual renderings occur in one key, record each rendering separately. Record proposed or unresolved professional terms as well, marking them proposed or unresolved rather than approved. Do not infer occurrences from key names or glossary example keys alone. Use valid CSV quoting and a header-only file if no terms occur. Keep the index separate from the localization resource. Verify that every recorded key belongs to the assigned block and that all professional terminology used in values is indexed. On revision, update the translation and its index together.
-
-The Owner approved both glossary files at commit `817c4623f5e0bc02ea03752579785180a3547d63` on 2026-12-10. Consult `dictionaries/README.md` for approval provenance and known issues. Use the pinned approved revisions in the assignment; later changes require Owner approval. Preserve individual entry statuses; proposed entries require terminology escalation and must not be marked approved independently. The professional glossary received a syntax-only correction at commit `daf998c68cf8b154fee08bdfef832849d037c49c`, authorized by the Owner; use that revision for the professional glossary and the original approved revision for the UI glossary. Escalate blocking format or terminology issues before translation.
+Read and follow the normative contract `docs/terminology-traceability.md` at the assigned project revision. Produce the per-block CSV, index every occurrence, distinguish glossary and usage statuses, and verify issue links and glossary blob SHA. Use approved dictionary commit revisions pinned in the assignment and consult `dictionaries/README.md` for approval provenance. Escalate unresolved terminology and missing issue registrations. Do not independently approve terms or usages or modify dictionaries.
 
 ## 7. Scope and resource management
 

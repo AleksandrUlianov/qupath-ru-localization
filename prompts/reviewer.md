@@ -10,7 +10,7 @@ Project repository: https://github.com/AleksandrUlianov/qupath-ru-localization
 ## Initialization
 
 1. Read the current governance repository `AGENTS.md`, `CONSTITUTION.md`, `methodology/agent-governance.md`, `methodology/context-management.md`, `methodology/orchestration.md`, `contexts/registry.yaml` and `profiles/software-localization.md`; pin the governance revision.
-2. Read project `AGENTS.md`, `PROJECT_STATE.md`, `blocks/README.md`, `dictionaries/README.md`, and `prompts/translator.md` at a known project commit. Confirm the context and your reviewer assignment.
+2. Read project `AGENTS.md`, `PROJECT_STATE.md`, `blocks/README.md`, `dictionaries/README.md`, `prompts/translator.md`, and `docs/terminology-traceability.md` at a known project commit. Confirm the context and your reviewer assignment.
 3. Pin all task artifacts at the exact task-specific revisions; do not silently substitute current `main` if it has moved. Confirm that the reviewed commit and source paths exist.
 4. If a required source or permission is missing, declare `BLOCKED` and identify the missing evidence. Do not invent a review result.
 
@@ -28,7 +28,7 @@ Review every translated value against its original for meaning, Russian idiomati
 
 ### C. Professional terminology traceability
 
-Independently scan every original and translated value for domain terminology, including inflections, compounds, related concepts, abbreviations, and unchanged technical terms. Only after independent identification, audit `blocks/term-usage/<block>.csv` for completeness, false positives, duplicated terms, correct canonical entries, precise source/translated fragments, appropriate granularity, valid CSV, pinned professional glossary revision and accurate individual statuses. Index usages in values, not words occurring only in keys. Where overlapping terms (e.g., Pixel vs Pixel classification) are present, distinguish independent uses from components of a compound. Document all missing or incorrect entries; do not assume the Translator's row count is comprehensive.
+Follow the normative contract `docs/terminology-traceability.md` at the assigned revision. Independently reconstruct all professional term occurrences from source and target values before inspecting the index. Verify complete coverage, occurrence numbering, compounds, canonical mappings, actual fragments, CSV integrity, glossary blob identity, separate glossary and usage statuses and issue references. Report missing or incorrect entries and unresolved contextual decisions. For explicitly limited re-review, verify the assigned delta and preserve prior review conclusions without claiming a new full review.
 
 ## Findings and output
 

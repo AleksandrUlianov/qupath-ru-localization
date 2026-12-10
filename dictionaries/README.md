@@ -12,3 +12,5 @@ On 2026-12-10 the Owner approved `Annotation → Аннотация` (entry stat
 `terminology-issues.csv` tracks professional terminology requiring research or expert consultation. UTF-8 CSV columns are: `issue_id,term_en,current_translation,domain,block_id,property_key,review_reference,status,resolution,description`. Each issue has a unique ID and points to affected keys and review decisions. Do not silently change translations, approved glossary entries, or usage indexes while an issue is open; after expert review and Owner approval, update all affected artifacts and record the resolution. An issue marked `Pending expert review` is non-blocking unless the Owner explicitly says otherwise.
 
 Professional terminology usage indexes are produced per translated block under `blocks/term-usage/`.
+
+The normative index contract is `docs/terminology-traceability.md` (PD-01–PD-04). Index rows identify the professional glossary by blob SHA; task assignments pin commit SHA. QP-TI-001 remains open and non-blocking.
