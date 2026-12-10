@@ -15,3 +15,5 @@ This is a task template, not an authorization or active assignment. The Lead Orc
 - Authorized repository operations (including target ref and Owner authorization, if applicable): TBD
 
 Translate only the assigned block under the initialized translator role. Perform self-validation and return the completion report. Escalate unresolved terminology. Do not start while required fields are missing.
+
+For browser protocol v1 also specify cycle/iteration, pinned role and protocol revision, completion report path, prior candidate and review report for corrections, binding Owner decisions and exact authorized paths/ref. No automatic next iteration.

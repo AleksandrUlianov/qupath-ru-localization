@@ -7,7 +7,7 @@ Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
 
 ## Authoritative artifacts
-- docs/browser-execution.md: selected browser-only operating approach; lightweight handoff proposals
+- docs/browser-execution.md: selected browser-only operating approach; Owner-approved handoff protocol v1
 - AGENTS.md: project rules
 - prompts/translator.md: approved translator initialization prompt
 - prompts/translation-assignment.md: reusable assignment template
@@ -39,3 +39,6 @@ Documented the target human-in-the-loop block translation approach in docs/autom
 
 ## Execution architecture and continuity checkpoint
 Owner selected browser ChatGPT plus GitHub, with human-mediated agent handoffs where automatic dispatch is unavailable. External n8n/PostgreSQL/Python service/OpenAI API deployment is deferred; AUTO-01–06 external implementation roadmap is inactive. See docs/browser-execution.md for the lightweight operating approach. Five-iteration limit and explicit Owner restart/acceptance remain binding. Next: reconcile B02 QP-TR-002 execution status, then continue its translation/review under existing authorization. For replacement Lead Orchestrator follow docs/orchestrator-handoff.md after governance bootstrap and explicit Owner transfer. Update both documents after material changes.
+
+## Browser protocol v1
+Owner approved Git-backed report and correction handoffs. Updated Translator/Reviewer roles and assignment templates; five-iteration limit remains. B02 candidate paths and execution must be reconciled before revised dispatch. Next: prepare superseding B02 cycle 1 iteration 1 assignment if no prior execution; otherwise reconcile existing candidate. No external infrastructure.
