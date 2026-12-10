@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B03 accepted; B04 C01-I03 correction assigned
+Stage: Initial localization — B01–B03 accepted; B04 C01-I03 READY_FOR_REVIEW, limited independent review assigned
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -81,3 +81,6 @@ LO recommendation for explicit Owner decision: prefer translation-only distinct-
 
 ## B04 C01-I03 — Owner decision and dispatch checkpoint
 Owner explicitly approved the proposed F02 wording and distinct-fragment correction on 2026-12-11. Binding value: 'Показать или скрыть пиксельный слой с результатами классификации пикселей'. Pixel translated_fragment becomes 'пиксельный'; Pixel classification remains 'классификации пикселей'. Contextual 'слой' authorized only for this key; dictionaries and normative contract unchanged. All 41 usages remain pending_review. Active assignment assignments/QP-TR-004-C01-I03.md, iteration 3/5, READY_FOR_DISPATCH. Await corrected candidate, then limited independent review of F02 and F01 non-regression. No B04 acceptance or B05 dispatch. Prior review FAIL remains until independent verification.
+
+## B04 C01-I03 — corrected candidate and independent review gate
+Owner-approved correction published at e45843438eee4ba957a69ac1aca8be748a7295f2, parent bec649ae50a0f63ead68fff9af2b9b3a4b21c57b. LO verified exactly 3 authorized files: one B04 RU property changed; one CSV translated_fragment for Pixel changed to 'пиксельный'; Pixel classification remains 'классификации пикселей'. New RU blob 5ff49f846be8cc08049c7bdfa7d0a59ec4c33927, index blob ca2d48ace00db565e75d7d02ae4862d7cb7723b8, Translator report blob 67fe266bf275eb7519c77d1060d3f486448146bc. 30 keys and 41 source usage rows remain; all usages pending_review. Review assignment reviews/QP-RV-004-C01-I03-assignment.md published for limited independent verification of F02 resolution and F01 non-regression. B04 NOT ACCEPTED and no new iteration authorized. On independent PASS, seek explicit Owner contextual usage approvals and final block acceptance. No runtime QuPath checks claimed.
