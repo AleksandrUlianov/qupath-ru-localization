@@ -1,5 +1,5 @@
 EN,RU,Domain,Context / Alternatives,Status,Source matches,Example keys,
-Annotation,Аннотация,Объектная модель,Размеченная область, не текстовый комментарий,Предложен,125,ContextHelp.warning.annotationsHidden; ContextHelp.warning.classificationsHidden; AnalysisPane.annotationsTab; General.objects.annotations
+Annotation,Аннотация,Объектная модель,"Размеченная область, не текстовый комментарий",Предложен,125,ContextHelp.warning.annotationsHidden; ContextHelp.warning.classificationsHidden; AnalysisPane.annotationsTab; General.objects.annotations,
 Detection,Обнаружение объектов,Объектная модель,Тип объекта; detection как процесс — обнаружение,Утвержден,60,ContextHelp.warning.detectionsHidden; General.objects.detections; OverlayActions.showDetections; OverlayActions.showDetections.description,
 Detection object,Обнаруженный объект,Объектная модель,,Утвержден,10,OverlayActions.showDetections.description; OverlayActions.fillDetections.description; CommonActions.measureDetections.description; Action.Analyze.Features.smoothedFeatures.description,
 Annotation object,Объект аннотации,Объектная модель,,Утвержден,8,OverlayActions.showAnnotations.description; OverlayActions.fillAnnotations.description; CommonActions.measureAnnotations.description; Action.Edit.Copy.annotationObjects,
