@@ -1,6 +1,6 @@
 # QP-TR-002 — Translation assignment
 
-Status: ACTIVE — ready for human-mediated dispatch; execution not yet confirmed.
+Status: SUPERSEDED — never dispatched, as confirmed by Owner. Replacement: assignments/QP-TR-002-C01-I01.md. Do not execute this historical assignment.
 Context ID: qupath-ru-localization
 QuPath version: v0.7.1
 Block ID: B02
