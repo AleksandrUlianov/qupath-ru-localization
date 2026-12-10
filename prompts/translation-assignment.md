@@ -6,8 +6,8 @@ This is a task template, not an authorization or active assignment. The Lead Orc
 - Target block ID: TBD
 - Source file: blocks/en/TBD.properties
 - Source revision (commit SHA): TBD
-- Approved UI dictionary path and revision: TBD
-- Approved professional dictionary path and revision: TBD
+- Approved UI dictionary path and revision: dictionaries/qupath_glossary_interface.csv @ 817c4623f5e0bc02ea03752579785180a3547d63
+- Approved professional dictionary path and revision: dictionaries/qupath_glossary_professional.csv @ 817c4623f5e0bc02ea03752579785180a3547d63
 - Expected output: blocks/ru/TBD.properties
 - Expected terminology usage index: blocks/term-usage/TBD.csv
 - Authorized repository operations (including target ref and Owner authorization, if applicable): TBD
