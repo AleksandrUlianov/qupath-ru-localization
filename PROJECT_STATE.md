@@ -15,6 +15,9 @@ Lead Orchestrator: assigned by Owner; governance context registered
 - reviews/QP-RV-001-assignment.md: pinned original B01 review contract
 - reviews/QP-RV-001-R01-assignment.md: independent re-review of Owner corrections
 - reviews/QP-RV-001-R02-assignment.md: limited independent traceability re-review; completed PASS / ACCEPT
+- docs/execution-architecture.md: QP-AUTO-001 proposed execution design; Owner review pending
+- automation/contracts-draft.json: proposed machine-readable contract inventory
+- docs/orchestrator-handoff.md: durable Lead Orchestrator recovery checkpoint
 - docs/automated-block-translation.md: automation architecture description; Owner-confirmed five-iteration and acceptance policy; implementation and platform pending
 - docs/terminology-traceability.md: Owner-approved normative index contract v1 (PD-01–PD-04)
 - blocks/term-usage/: per-block professional terminology usage indexes
@@ -32,3 +35,6 @@ Next: dispatch QP-TR-002 for B02 (20 keys), then independent review and Owner ac
 
 ## Automation design
 Documented the target human-in-the-loop block translation approach in docs/automated-block-translation.md. Owner confirmed a maximum of five autonomous iterations per cycle, mandatory discussion on nonconvergence without acceptance, and explicit authorization for restart after clarification. Final acceptance remains with Owner. Implementation proposals and platform selection remain pending; current browser workflow and QP-TR-002 assignment are unchanged.
+
+## Execution architecture and continuity checkpoint
+QP-AUTO-001 design documented; proposed n8n/PostgreSQL/Python/OpenAI API stack, durable state, independent adapters, approval gateway, guarded publication and recovery. Status DESIGN_PROPOSED; implementation NOT_STARTED; platform NOT_APPROVED. Next: Owner review of D1–D7 in docs/execution-architecture.md, then explicit authorization of AUTO-01. Current browser-only rules and B02 assignment remain unchanged; no automatic dispatch confirmed. For replacement Lead Orchestrator, follow docs/orchestrator-handoff.md after governance bootstrap and explicit Owner transfer. Reconcile current Git state before acting; checkpoint is not authorization. Update both documents after material changes.
