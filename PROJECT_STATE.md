@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B10 accepted; B11 C01-I01 assigned; B10 administrative verification OPEN
+Stage: Initial localization — B01–B10 accepted; B11 C01-I01 READY_FOR_REVIEW, independent full review assigned; B10 administrative verification OPEN
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -181,3 +181,6 @@ Independent immutable full review reviews/QP-RV-010-C01-I01.md at 01dd525f95eb9d
 
 ## Current checkpoint — B10 accepted and closed; B11 assigned (2026-12-11)
 Owner explicitly approved all 92 contextual usages and final B10 acceptance. QP-TR-010/QP-RV-010 CLOSED C01-I01 (1/5). Candidate c59adfab6297df1be1ef4c913478e26c0e7fa795; independent PASS report reviews/QP-RV-010-C01-I01.md @ 01dd525f95eb9d660bc6c3513e4b360b4776acab, blob 4be1732ae681c0efaa1cfdda3af7d6d93fcf33bd. EN blob 904468cc72863440b4efaaafc785e74ccfe29f10; RU blob 3477a60bfecd9b145be22d5815bda89e876b55cf; reviewed index f78a2ef9b27ca5683d7eb6dc505ac3a459e051bc; promoted index 0b4b781b3f625d8f27d96435f52b1f20e1b99a95. LO CSV-aware comparison verified 92 status-only promotions, all other fields and row order unchanged. Independent administrative verification OPEN under reviews/QP-RV-010-ADMIN-assignment.md, not waived. A01–A03 retained as Low nonblocking upstream discrepancies; R01 resolved by Owner; R02 GUI and Java Properties.load not run. Prior B04–B09 administrative debt CLOSED; current outstanding debt B10 only, 92 rows. QP-TI-001 remains open. B01–B10 accepted, 435/894 keys (48.66%), 10/24 units; 459 keys, 14 units remaining. Next B11_window_menu, 9 keys, source blob 4cca77dcfbf1908a9f41434167e2a02e1c109212 @ 366742346036dbe4843bacf4556662c441655865; assignments/QP-TR-011-C01-I01.md READY_FOR_DISPATCH. No upstream submission authorized.
+
+## B11 C01-I01 — Translator READY_FOR_REVIEW; independent full review assigned (2026-12-11)
+Translator candidate `694a064f4029e61934c558b8f30ac245ca982521`, parent `650ab945d565482f37761f81e1271fc79adfbf2c`: exactly three authorized added paths, RU blob `3034b84f849aec8b91c8bedf026ce1768e646d5c`, header-only professional usage CSV blob `b49ba7c4383f3226df17dda9fe3d222074a02e26`, Translator report blob `b6a4c12c160f075ce78545a38fd8116d302279b1`; EN blob unchanged `4cca77dcfbf1908a9f41434167e2a02e1c109212`. LO checked ordered 9/9 keys, 13 split lines, one literal `\\n`, trailing physical continuation and two-space indentation; no independent semantic review or occurrence reconstruction yet. Translator reports zero professional term occurrences and informational Low source formatting A01; Java Properties.load and QuPath GUI NOT RUN. Independent full review assignment `reviews/QP-RV-011-C01-I01-assignment.md` ACTIVE. B11 not Owner accepted and no iteration 2 initiated. B01–B10 accepted, 435/894 keys (48.66%), 10/24 units. B10 administrative verification debt 92 rows remains OPEN; historic B04–B09 admin debt CLOSED. Other open issues include QP-TI-001 and runtime verification.
