@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B06 closed; B07 C01-I02 independent PASS, Owner acceptance pending; B04–B06 administrative debts open
+Stage: Initial localization — B01–B07 closed; B08 C01-I01 assigned; B04–B07 administrative debts open
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -129,3 +129,6 @@ Corrected candidate 5f0356ca80293d575731b87824999273a777eec8, parent c74ebcc9544
 
 ## B07 C01-I02 — Independent PASS, Owner decision pending (2026-12-11)
 Limited independent Reviewer report reviews/QP-RV-007-C01-I02.md at a57bc0886d6b99e5e7a63b8bfaa340b20e5354a6; report blob 331719331e7391ef25b71ee744f2fa59f647a4e7. LO checked remote main and exact report-only commit parent dd413bf9deb2ee00edc1757d82820ed7c8c15f19. Reviewed corrected candidate 5f0356ca80293d575731b87824999273a777eec8, RU blob 5c72798521c69a13d62dae26b9c5284e23191f78; term index unchanged blob b916fefff56af081d4fe0b2f98776e03ac17a589. QP-RV-007-F01 RESOLVED; only 1/25 values changed, remaining 24 byte-for-byte unchanged; structure PASS 25/25 keys, 33 physical split lines, 9/9 literal escaped newlines; term traceability PASS 15/15 with 4 corrected-key fragments independently revalidated; no new findings. Overall PASS; recommendation ACCEPT pending explicit Owner approval, NOT automatically accepted. Residual R01 Low: contextual Plane and 14 other new professional usages require Owner approval; R02 Low: QuPath GUI screenshot behavior and Java Properties.load not run. All 15 B07 usage_status remain pending_review. B07 NOT accepted; next: explicit Owner approval of 15 contextual usages and final B07 acceptance, or request corrections. B04–B06 administrative Verification Debt remains OPEN, nonblocking.
+
+## Current checkpoint — B07 closed; B08 assigned (2026-12-11)
+Owner explicitly approved all 15 B07 contextual usages and final acceptance. QP-TR-007/QP-RV-007 CLOSED at C01-I02 (2/5). Candidate 5f0356ca80293d575731b87824999273a777eec8; independent PASS report reviews/QP-RV-007-C01-I02.md @ a57bc0886d6b99e5e7a63b8bfaa340b20e5354a6, blob 331719331e7391ef25b71ee744f2fa59f647a4e7. F01 resolved; zero open blocking findings. EN blob 5a00b777dd45f9b67a85c2859a2d831f83ae9946; RU blob 5c72798521c69a13d62dae26b9c5284e23191f78; reviewed index blob b916fefff56af081d4fe0b2f98776e03ac17a589; promoted index blob 7464cd0c57431adf7c1568a6284df1c8e2b66f12. Exactly 15 usage_status promotions verified by LO; independent administrative verification OPEN under reviews/QP-RV-007-ADMIN-assignment.md, not an Owner waiver. R01 resolved by Owner; R02 GUI screenshot semantics and Java Properties.load not executed, nonblocking. B04–B06 administrative debts, B05 R01, B06 R02 and QP-TI-001 remain open. B01–B07 closed, 7/24 work units, 270/894 keys (30.20%); 17 units and 624 keys remaining. Next: B08_classify_analyze_menu, 29 keys, assignments/QP-TR-008-C01-I01.md, source blob 6ed39dd5179b2840c7f49d8e1ed9093e13755fea. READY_FOR_DISPATCH C01-I01 (1/5). No upstream submission authorized.
