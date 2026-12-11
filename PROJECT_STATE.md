@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B14 accepted; B15 C01-I01 READY_FOR_DISPATCH; B10, B12, B13 and B14 administrative verification OPEN
+Stage: Initial localization — B01–B14 accepted; B15 C01-I01 READY_FOR_REVIEW, independent full review assigned; B10, B12, B13 and B14 administrative verification OPEN
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -226,3 +226,6 @@ Translator correction `db1b57b4503749a10bc9760dcbdaea0e28fbc1b0`, sole parent `7
 
 ## B14 CLOSED; B15 READY_FOR_DISPATCH (2026-12-11)
 Owner explicitly approved all 62 contextual usages and final B14 acceptance. QP-TR-014/QP-RV-014 CLOSED C01-I02. Corrected candidate db1b57b4503749a10bc9760dcbdaea0e28fbc1b0; independent PASS report reviews/QP-RV-014-C01-I02.md @ 33bd9e9f70ca68da15c8c708f8413e063581b0a2, blob 51b0cbf43228ba245d34b5eca6b7be148684635b, F01 RESOLVED, zero new defects. EN blob 4126b7ff21f90d2c353b8cb512b16d890ef58f60; RU blob 1c8b27cda407161eee5528cbcce39f8d5d6f6294; reviewed index d720562bf498a26e3bd7372e717e277e6e2fa83b; promoted index 8b811c8ad5ca74cc999ce1c41201c685ab7df07c. LO checked 62 exact status-only promotions by reversible text comparison. Independent administrative verification OPEN under reviews/QP-RV-014-ADMIN-assignment.md. A01/A02 Low nonblocking; Java Properties.load and GUI NOT RUN. B10/B12/B13/B14 administrative debt 92+32+8+62=194 records OPEN. B01–B14 accepted 547/894 keys (61.19%), 14/24 units; 347 keys and 10 units remain. B15_svg_bioformats_extensions, 30 keys, source blob 53b32a271ce0a97a0c8e83f3f62edd8a778a5718 @ 33bd9e9f70ca68da15c8c708f8413e063581b0a2; assignments/QP-TR-015-C01-I01.md ready for Owner-mediated dispatch. No upstream submission authorized.
+
+## B15 C01-I01 — Translator READY_FOR_REVIEW; independent full review assigned (2026-12-11)
+Translator candidate `a11e7247e42a2ef7111fba13da449e317e13f705`, direct parent `c471f668a00b09670b06eafd221022b7f502f009` confirmed remote main, exactly three new authorized paths. EN source blob `53b32a271ce0a97a0c8e83f3f62edd8a778a5718`; RU candidate blob `77dedfc6adc05afc5a43e844008823d1909f215d`; CSV index blob `f988d2e8132a4df13d1fb072007f4b6535b01329`; Translator report blob `ae7af655e5ed0e440e4cf19bd40572666abe8698`. Translator asserts 30/30 keys, 37 physical lines, 3 literal escaped newlines, 2 {0} placeholders, 21 terminology occurrences across 10 canonical terms and 11 keys; these are not independent acceptance. A01 upstream Bio-Formats repetition Low, T01 pyramidal image/level contextual issue, T02 timepoints/z-slices contextual issue, R01 runtime Java/GUI NOT RUN and R02 21 Owner usage approvals pending. Independent full assignment `reviews/QP-RV-015-C01-I01-assignment.md` READY_FOR_DISPATCH. B15 NOT accepted, B16 not dispatched. B01–B14 accepted 547/894 keys (61.19%), 14/24 work units; B10/B12/B13/B14 administrative status-only debt 194 rows OPEN separately.
