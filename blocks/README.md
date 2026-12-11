@@ -15,7 +15,7 @@ Baseline: QuPath v0.7.1, upstream commit `e0df3f61c833a728e72a79d388251fcbb2c9a0
 | B07_edit_tools_menu | 310–341 | 25 | Accepted / closed — administrative verification debt open |
 | B08_classify_analyze_menu | 342–380 | 29 | Accepted / closed — administrative verification debt open |
 | B09_view_menu | 381–444 | 60 | Accepted / closed — administrative verification debt open |
-| B10_objects_menu | 445–528 | 76 | C01-I01 assigned |
+| B10_objects_menu | 445–528 | 76 | C01-I01 prepared — dispatch on hold pending administrative verification |
 | B11_window_menu | 529–540 | 9 | Pending |
 | B12_tma_menu | 541–571 | 25 | Pending |
 | B13_automate_measure_extensions_help | 572–630 | 42 | Pending |
