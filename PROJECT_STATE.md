@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B07 closed; B08 C01-I01 READY_FOR_REVIEW, independent review assigned; B04–B07 administrative debts open
+Stage: Initial localization — B01–B07 closed; B08 C01-I01 independent PASS, Owner acceptance pending; B04–B07 administrative debts open
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -135,3 +135,6 @@ Owner explicitly approved all 15 B07 contextual usages and final acceptance. QP-
 
 ## B08 C01-I01 — Translator candidate verified, independent Reviewer assigned (2026-12-11)
 Translator published commit dd9dfaed75bb20a3df5a335de02676037baf7350 (parent 22e254baf8158a8c42d5416264ce2972a26e1b18). LO checked current main and exactly 3 authorized added files: RU blob 3af5335ae15b07573567e78bce75a8f46a66eb2e, index blob f9138af1a65833eaaf474f2090985ab10e9c02f3, report blob 74e62684a15fd52059f910d4a6e0563072b3ddf0. Source blob 6ed39dd5179b2840c7f49d8e1ed9093e13755fea unchanged; LO static check: 29 ordered keys, 40 physical split lines, 4 literal escaped newlines each, 69 index rows covering 33 claimed terms, all pending_review. Translator observations T01–T07 include contextual Detection and Classification, stain vectors/brightfield/DAB, compounds, Centroid/Region, signed distance and upstream shapeFeature key; independent reviewer must reconstruct glossary occurrences and verify semantics/mathematics. Independent assignment reviews/QP-RV-008-C01-I01-assignment.md ACTIVE. B08 not independently reviewed or accepted. B01–B07 remain 270/894 keys accepted (30.20%), 7/24 units; B04–B07 administrative debts remain OPEN, nonblocking. Next: Reviewer C01-I01, then Owner gate or targeted correction depending on verdict.
+
+## B08 C01-I01 — independent PASS; Owner decision pending (2026-12-11)
+Independent Reviewer report reviews/QP-RV-008-C01-I01.md at ca11967b9a2ee445ed0adedfedfe5a978b28bda7, Git blob 4009348ecd51a74ab5f2254bcaf7019f09ea1e87; LO verified parent 19b9e377eb7ad26878b770e8777e81460a102298 and exact report-only publication. Candidate dd9dfaed75bb20a3df5a335de02676037baf7350, RU blob 3af5335ae15b07573567e78bce75a8f46a66eb2e, index blob f9138af1a65833eaaf474f2090985ab10e9c02f3. Reviewer overall PASS / recommends ACCEPT: 29/29 ordered keys, 40 physical split lines, four literal escaped newlines; semantic, biomedical and mathematical rules PASS, UI glossary PASS, 69/69 professional occurrences across 33 terms independently reconstructed, 0 findings/blockers. T01–T07 dispositions PASS. R01 Low: Owner approval of 69 contextual usages pending (especially Detection -> обнаруженных объектов, Classification -> класса); R02 Low: standalone Java Properties.load and QuPath GUI were not executed. B08 is NOT accepted, all 69 usage_status remain pending_review. Next: explicit Owner approval of 69 B08 usages and final block acceptance, or request corrections. Prior B01–B07 accepted, 7/24 units, 270/894 keys (30.20%); B04–B07 administrative status-only debts OPEN nonblocking.
