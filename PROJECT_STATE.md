@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B05 closed; B06 C01-I02 READY_FOR_REVIEW, independent limited re-review assigned; B04/B05 administrative verification debts open
+Stage: Initial localization — B01–B05 closed; B06 C01-I02 independent PASS, Owner acceptance pending; B04/B05 administrative verification debts open
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -111,3 +111,6 @@ Reviewer publication 8553544bcac8df2aae725458510b8cb9e43b61ff independently conf
 
 ## B06 C01-I02 — Translator targeted correction published; limited independent review assigned (2026-12-11)
 Candidate 30c4f5148e325cc00c9702061a753b92c7b1f2e7 parent 3912714577ef9cf7a6f8ff13a98c1a80d8971e58. LO verified exact two authorized paths changed: RU blob d251f317b6a8f6b4895418b9e355adedd5024203→8a652afa9004e7bd43a0dd38738f6531c78203b0 and immutable reports/QP-TR-006-C01-I02.md blob 9b39ac0b951e9621dd9516e25ce275bcf211dde2. Only property Action.File.openUri.description (line 47) changed, exactly 'совместимый модуль'→'совместимый модуль чтения изображений'; other 52 values unchanged, 65 split lines, all 16 literal escaped newlines unchanged. Terminology index blob 81ffbc937d3be30efa953463b53692fb5c33b499 unchanged, 16 usages pending_review. F01 addressed by Translator but not yet independently resolved. Limited review assignment reviews/QP-RV-006-C01-I02-assignment.md published. B06 not accepted; no runtime GUI/Java Properties.load claimed. B04/B05 administrative verification debts remain open nonblocking.
+
+## B06 C01-I02 — Independent PASS, Owner decision pending (2026-12-11)
+Limited Reviewer report reviews/QP-RV-006-C01-I02.md at 8a0499d1f55a4150bed680fbba3b7fd07d30b775; immutable blob a1cadb380d8d57dc530b64d9afe62cbfaf4b41ed. LO checked remote main and report-only commit parent bb62f9c44c7363e14f092f76ae00c4eb5d949f91. Independently reviewed corrected candidate 30c4f5148e325cc00c9702061a753b92c7b1f2e7, RU blob 8a652afa9004e7bd43a0dd38738f6531c78203b0, index blob 81ffbc937d3be30efa953463b53692fb5c33b499. QP-RV-006-F01 RESOLVED; exact 1/53 value change; remaining 52 unchanged; technical PASS 53/53, 65 physical split lines, 16/16 escaped newlines, terminology index PASS 16/16 unchanged, no new findings. Reviewer verdict PASS, recommendation ACCEPT subject to Owner decision. Residual R01 Low contextual TMA core/grid mappings require Owner approval; R02 Low no actual QuPath GUI or Java Properties.load execution. All 16 B06 terminology usages remain pending_review. B06 is NOT accepted. Next: request explicit Owner approval of 16 contextual usages and final B06 acceptance; no new correction iteration or auto-acceptance.
