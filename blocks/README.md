@@ -10,7 +10,7 @@ Baseline: QuPath v0.7.1, upstream commit `e0df3f61c833a728e72a79d388251fcbb2c9a0
 | B02_analysis_dialogs_general | 80–107 | 20 | Accepted |
 | B03_drawing_tools_toolbar | 108–149 | 33 | Accepted |
 | B04_overlay_actions | 150–183 | 30 | Accepted / closed — administrative verification debt open |
-| B05_viewer_common_actions | 184–245 | 56 | C01-I01 assigned |
+| B05_viewer_common_actions | 184–245 | 56 | C01-I01 READY_FOR_REVIEW — independent review assigned |
 | B06_file_menu | 246–309 | 53 | Pending |
 | B07_edit_tools_menu | 310–341 | 25 | Pending |
 | B08_classify_analyze_menu | 342–380 | 29 | Pending |
