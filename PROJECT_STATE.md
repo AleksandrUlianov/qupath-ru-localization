@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B18.02 accepted; B18.02 administrative verification OPEN (27); B18.03 pending
+Stage: Initial localization — B01–B18.02 accepted; administrative verification debt 0 / CLOSED; B18.03 C01-I01 READY_FOR_DISPATCH
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -291,3 +291,6 @@ Corrected candidate f4888c254ba4bdf4ecec4e5d86d4523a288fb9c1, sole parent `73578
 
 ## B18.02 Owner acceptance and closure — 2026-12-12
 Owner explicitly approved both decisions ("утверждаю оба решения"): all 27 contextual professional usages and final B18.02 acceptance. Independent limited PASS / ACCEPT report reviews/QP-RV-018.02-C01-I02.md @ a88096abf23f5130df3a5657cacdc585b6a77d09, blob fc8179b0b5561fb8ac12b9ea18ea0fd765316ab4; F01/F02 CLOSED, zero new defects. Accepted RU candidate f4888c254ba4bdf4ecec4e5d86d4523a288fb9c1, blob 5bdb1a116f76df63c3cfed1290fd52c33d9edf3b. Exactly 27 usage_status-only promotions from pending_review to approved, CSV blob f228ed88ab7ad988e16e33d8fc795d1d5274059a -> bdfe08abf4cedc09c8db7e02936821a68019b18a; reversible comparison PASS. B01–B18.02 accepted: 726/894 keys (81.21%), 19/24 units; 168 keys, 5 units remain. Historical administrative debt 304 CLOSED; new B18.02 administrative debt 27 OPEN, assignment reviews/QP-RV-018.02-ADMIN-assignment.md. B18.03 remains PENDING until administrative PASS and formal closure. Runtime Java Properties.load and GUI NOT RUN; QP-TI-001 deferred.
+
+## B18.02 administrative debt CLOSED; B18.03 translation assignment issued (2026-12-12)
+Independent immutable report `reviews/QP-RV-018.02-ADMIN.md` @ `2e0acc7a5386f00fe93068b420b42016caaf9d35`, blob `6551812932c02969eb17a3a24c4f77285c440a6e`, is PASS / CLOSE recommendation, 27/27 verified, 0 findings; sole parent `ea5446731fb9789ddca33138174b6b4ac7f7f1f8`, exact report-only diff. LO formally CLOSED the B18.02 27-row administrative debt. All earlier 304 verified rows remain CLOSED; project total administrative debt **0**. B18.02 Owner-accepted, 27 occurrences approved and verified. B01–B18.02 accepted: **726/894 keys (81.21%)**, **19/24 work units**; 168 keys/5 units pending. Next B18.03_preferences_objects_viewer, 68 keys, 72 physical lines, source blob `87adc6218b5635435dd5a6bbb5634e2583607ab8` pinned @ `2e0acc7a5386f00fe93068b420b42016caaf9d35`; Translator assignment `assignments/QP-TR-018.03-C01-I01.md` published with this checkpoint, C01-I01 (1/5), READY_FOR_DISPATCH. B18.03 is not translated/accepted; B18.04 not assigned. Java Properties.load/GUI not run, QP-TI-001 deferred, no upstream submission.
