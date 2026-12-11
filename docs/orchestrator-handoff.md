@@ -1,7 +1,7 @@
 # Lead Orchestrator recovery checkpoint
 
 Context: qupath-ru-localization. Owner communication Russian; authoritative docs English.
-Checkpoint evidence baseline: 8c3f3e385dae38c77501b593b1b80657d5ea3707; resolve current main before relying on this snapshot.
+Checkpoint evidence baseline: 3c121f2e675521f912cb35bcf359cbca6c807e8e; resolve current main before relying on this snapshot.
 
 ## Bootstrap
 1. Load governance repository AleksandrUlianov/ai-development-governance AGENTS.md and applicable constitution/methodology at current pinned main; resolve registered context and software-localization profile.
@@ -11,12 +11,13 @@ Checkpoint evidence baseline: 8c3f3e385dae38c77501b593b1b80657d5ea3707; resolve 
 5. Report readiness, actual state, blockers and next decision in Russian. Preserve authorization boundaries; do not launch agents or change platform on recovery alone.
 
 ## Current work
+Latest authoritative checkpoint: B01–B06 closed, 245/894 keys, B07 assigned. See final checkpoint below; earlier entries are historical.
 B01–B03 accepted; QP-TR-001–003 and QP-RV-001–003 closed. See corresponding reviews/QP-TR-00N-closure.md. B03 independent PASS c70b8ac6c95ac69d1aabfb13f2afa7fd265addf9; Owner approved 17 contextual usages and final acceptance. Status-only index updates B02/B03 independently verified PASS by QP-RV-VD-001 @ f966fe7dfdb021de6ca0ec136168e29a5376c95f; administrative verification debt RESOLVED. B03 upstream factory typo retained, interpreted as factor in Russian. 106/894 keys, 3/24 work units accepted. QP-TI-001 open nonblocking. B04 assignment assignments/QP-TR-004-C01-I01.md candidate published at 72063cef947e363c77b92aabe1efffebebbf6957; three-file scope verified, report reviewed; QP-RV-004 C01-I01 FAIL/REVISE at 8c961e7fd9d5c85b3bd1867319f8a0d0fa0cc1eb; targeted correction QP-TR-004 C01-I02 published at 1303c6289b11781de4022fae5c3d01bf585c2152; 1 property value and 1 index translated_fragment changed, 41 pending_review; limited QP-RV-004 C01-I02 re-review assigned; 20 other work units pending.
 
 Owner confirmed five autonomous iterations per cycle, mandatory Owner discussion after nonconvergence (not accepted), explicit restart after clarification, and final Owner acceptance after PASS. Architecture description published c8542597dcd1c9921b3e08cc53207089710cd36a. Owner requested execution design and durable handoff; this publication supplies design only. Owner declined external infrastructure and selected browser ChatGPT plus GitHub with human-mediated handoffs. External execution design is deferred; current browser-only AGENTS.md remains binding. No implementation, runtime, credentials, jobs or automatic dispatch established.
 
 ## Next action
-Present B06 corrected candidate and 16 pending professional usages for Owner approval and final acceptance; no automatic promotion. Keep R01/R02 and earlier B04/B05 administrative debt explicitly visible.
+Dispatch B07 under assignments/QP-TR-007-C01-I01.md. Independently verify B04–B06 administrative status-only debts separately; retain runtime limitations and QP-TI-001.
 
 ## Checkpoint maintenance
 Update PROJECT_STATE.md and this checkpoint after material decisions, assignment changes, implementation gates or unresolved blockers. Store exact revision/evidence references and next action; distinguish proposed, approved, implemented and verified. Never store secrets. If chat ends unexpectedly, recover from latest Git evidence and ask Owner about unrecorded decisions rather than guessing.
@@ -70,3 +71,6 @@ Candidate 30c4f5148e325cc00c9702061a753b92c7b1f2e7 parent 3912714577ef9cf7a6f8ff
 
 ## B06 C01-I02 — Independent PASS, Owner decision pending (2026-12-11)
 Limited Reviewer report reviews/QP-RV-006-C01-I02.md at 8a0499d1f55a4150bed680fbba3b7fd07d30b775; immutable blob a1cadb380d8d57dc530b64d9afe62cbfaf4b41ed. LO checked remote main and report-only commit parent bb62f9c44c7363e14f092f76ae00c4eb5d949f91. Independently reviewed corrected candidate 30c4f5148e325cc00c9702061a753b92c7b1f2e7, RU blob 8a652afa9004e7bd43a0dd38738f6531c78203b0, index blob 81ffbc937d3be30efa953463b53692fb5c33b499. QP-RV-006-F01 RESOLVED; exact 1/53 value change; remaining 52 unchanged; technical PASS 53/53, 65 physical split lines, 16/16 escaped newlines, terminology index PASS 16/16 unchanged, no new findings. Reviewer verdict PASS, recommendation ACCEPT subject to Owner decision. Residual R01 Low contextual TMA core/grid mappings require Owner approval; R02 Low no actual QuPath GUI or Java Properties.load execution. All 16 B06 terminology usages remain pending_review. B06 is NOT accepted. Next: request explicit Owner approval of 16 contextual usages and final B06 acceptance; no new correction iteration or auto-acceptance.
+
+## Current checkpoint — B06 closed; B07 assigned (2026-12-11)
+Owner explicitly approved all 16 B06 contextual usages and final acceptance. QP-TR-006/QP-RV-006 CLOSED at C01-I02 (2/5). Candidate 30c4f5148e325cc00c9702061a753b92c7b1f2e7; independent PASS report reviews/QP-RV-006-C01-I02.md @ 8a0499d1f55a4150bed680fbba3b7fd07d30b775, blob a1cadb380d8d57dc530b64d9afe62cbfaf4b41ed. F01 resolved, zero open blocking findings. EN blob e0faa0aafe107bbefe3577b21decdc08237d7ac5; RU blob 8a652afa9004e7bd43a0dd38738f6531c78203b0; reviewed index blob 81ffbc937d3be30efa953463b53692fb5c33b499; final index blob 6f2e64028e362ba362181a6d3606c3b9f1e633a6. Exactly 16 usage_status promotions verified by LO; independent post-promotion verification remains OPEN under reviews/QP-RV-006-ADMIN-assignment.md, not an Owner waiver. R01 contextual approval resolved by Owner; R02 runtime GUI/Java Properties.load not executed, nonblocking. B04/B05 administrative debts, B05 R01 and QP-TI-001 remain open. B01–B06 closed, 6/24 work units, 245/894 keys (27.40%); 18 units and 649 keys remaining. Next block: B07_edit_tools_menu, 25 keys, assignment assignments/QP-TR-007-C01-I01.md, source blob 5a00b777dd45f9b67a85c2859a2d831f83ae9946. READY_FOR_DISPATCH, C01-I01 (1/5). No upstream submission authorized.

@@ -2,7 +2,7 @@
 
 Baseline: QuPath v0.7.1, upstream commit `e0df3f61c833a728e72a79d388251fcbb2c9a0be`, source blob `34cdde097af66e4f44b72d86c2442dde48e60708`.
 
-21 logical blocks; B18 has four work units. 24 English files, 894 unique keys, 1083 physical lines. Concatenate files in the exact order below without inserting separators. Russian files must use matching basenames in `ru/`. Preserve source boundaries, comments, blank lines, keys and continuation syntax. Dictionaries approved; B01 accepted on 2026-12-10. B02 accepted on 2026-12-11; B03 accepted on 2026-12-11; B04 accepted and closed with administrative verification debt; B05 accepted and closed; B06 assigned; 18 other work units pending. See ../reviews/QP-TR-001-closure.md.
+21 logical blocks; B18 has four work units. 24 English files, 894 unique keys, 1083 physical lines. Concatenate files in the exact order below without inserting separators. Russian files must use matching basenames in `ru/`. Preserve source boundaries, comments, blank lines, keys and continuation syntax. Dictionaries approved; B01 accepted on 2026-12-10. B02 accepted on 2026-12-11; B03 accepted on 2026-12-11; B04 accepted and closed with administrative verification debt; B05 accepted and closed; B06 accepted and closed; B07 assigned; 17 other work units pending. See ../reviews/QP-TR-001-closure.md.
 
 | File basename (.properties) | Source lines (inclusive) | Keys | Translation status |
 |---|---:|---:|---|
@@ -11,8 +11,8 @@ Baseline: QuPath v0.7.1, upstream commit `e0df3f61c833a728e72a79d388251fcbb2c9a0
 | B03_drawing_tools_toolbar | 108–149 | 33 | Accepted |
 | B04_overlay_actions | 150–183 | 30 | Accepted / closed — administrative verification debt open |
 | B05_viewer_common_actions | 184–245 | 56 | Accepted / closed — administrative verification debt open |
-| B06_file_menu | 246–309 | 53 | C01-I02 independent PASS — Owner acceptance pending |
-| B07_edit_tools_menu | 310–341 | 25 | Pending |
+| B06_file_menu | 246–309 | 53 | Accepted / closed — administrative verification debt open |
+| B07_edit_tools_menu | 310–341 | 25 | C01-I01 assigned |
 | B08_classify_analyze_menu | 342–380 | 29 | Pending |
 | B09_view_menu | 381–444 | 60 | Pending |
 | B10_objects_menu | 445–528 | 76 | Pending |

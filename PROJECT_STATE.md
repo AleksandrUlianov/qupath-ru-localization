@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B05 closed; B06 C01-I02 independent PASS, Owner acceptance pending; B04/B05 administrative verification debts open
+Stage: Initial localization — B01–B06 closed; B07 C01-I01 assigned; B04–B06 administrative verification debts open
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -114,3 +114,6 @@ Candidate 30c4f5148e325cc00c9702061a753b92c7b1f2e7 parent 3912714577ef9cf7a6f8ff
 
 ## B06 C01-I02 — Independent PASS, Owner decision pending (2026-12-11)
 Limited Reviewer report reviews/QP-RV-006-C01-I02.md at 8a0499d1f55a4150bed680fbba3b7fd07d30b775; immutable blob a1cadb380d8d57dc530b64d9afe62cbfaf4b41ed. LO checked remote main and report-only commit parent bb62f9c44c7363e14f092f76ae00c4eb5d949f91. Independently reviewed corrected candidate 30c4f5148e325cc00c9702061a753b92c7b1f2e7, RU blob 8a652afa9004e7bd43a0dd38738f6531c78203b0, index blob 81ffbc937d3be30efa953463b53692fb5c33b499. QP-RV-006-F01 RESOLVED; exact 1/53 value change; remaining 52 unchanged; technical PASS 53/53, 65 physical split lines, 16/16 escaped newlines, terminology index PASS 16/16 unchanged, no new findings. Reviewer verdict PASS, recommendation ACCEPT subject to Owner decision. Residual R01 Low contextual TMA core/grid mappings require Owner approval; R02 Low no actual QuPath GUI or Java Properties.load execution. All 16 B06 terminology usages remain pending_review. B06 is NOT accepted. Next: request explicit Owner approval of 16 contextual usages and final B06 acceptance; no new correction iteration or auto-acceptance.
+
+## Current checkpoint — B06 closed; B07 assigned (2026-12-11)
+Owner explicitly approved all 16 B06 contextual usages and final acceptance. QP-TR-006/QP-RV-006 CLOSED at C01-I02 (2/5). Candidate 30c4f5148e325cc00c9702061a753b92c7b1f2e7; independent PASS report reviews/QP-RV-006-C01-I02.md @ 8a0499d1f55a4150bed680fbba3b7fd07d30b775, blob a1cadb380d8d57dc530b64d9afe62cbfaf4b41ed. F01 resolved, zero open blocking findings. EN blob e0faa0aafe107bbefe3577b21decdc08237d7ac5; RU blob 8a652afa9004e7bd43a0dd38738f6531c78203b0; reviewed index blob 81ffbc937d3be30efa953463b53692fb5c33b499; final index blob 6f2e64028e362ba362181a6d3606c3b9f1e633a6. Exactly 16 usage_status promotions verified by LO; independent post-promotion verification remains OPEN under reviews/QP-RV-006-ADMIN-assignment.md, not an Owner waiver. R01 contextual approval resolved by Owner; R02 runtime GUI/Java Properties.load not executed, nonblocking. B04/B05 administrative debts, B05 R01 and QP-TI-001 remain open. B01–B06 closed, 6/24 work units, 245/894 keys (27.40%); 18 units and 649 keys remaining. Next block: B07_edit_tools_menu, 25 keys, assignment assignments/QP-TR-007-C01-I01.md, source blob 5a00b777dd45f9b67a85c2859a2d831f83ae9946. READY_FOR_DISPATCH, C01-I01 (1/5). No upstream submission authorized.
