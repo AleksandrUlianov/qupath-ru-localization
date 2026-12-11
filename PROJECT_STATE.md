@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B04 closed; B05 C01-I01 READY_FOR_REVIEW; B04 administrative verification debt open
+Stage: Initial localization — B01–B04 closed; B05 C01-I01 independently PASS, Owner acceptance pending; B04 administrative verification debt open
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -96,3 +96,6 @@ Owner approved all 41 B04 usages and final acceptance, then explicitly directed 
 
 ## B05 C01-I01 — Translator candidate and independent review gate (2026-12-11)
 Candidate 8ad3379c0ee50cf621662ad0c58197fe117ce2c4, parent 176ff14412a80f2d28c8772f4c7e3dd81721f1d4; LO verified exactly three authorized additions. English B05 blob 02cc876c9bc40ce35f77bfc1e73279e673e75184; Russian blob db3c45638b437d3fa99ec6107ed26575ec9c00c3; index blob 6cfb0c6836c1c7a2276b64876d2210525498f3e8; Translator report blob 7500c6584c2ac9b63b9fdff6027f798d69c05b26. Direct LO static count: 56 ordered EN/RU keys; 63 split lines; 34 indexed professional occurrences of 14 canonical terms, all pending_review. Translator T01 Z-project UI interpretation, T02 Detection, T03 TMA core, plus contextual Slide mapping and repeated Object target attribution require independent verification. Full review assignment reviews/QP-RV-005-C01-I01-assignment.md published; Owner-mediated reviewer dispatch next. No independent B05 PASS or Owner acceptance yet. B04 administrative Verification Debt remains open and nonblocking.
+
+## B05 C01-I01 — independent review PASS, Owner decision pending (2026-12-11)
+Independent Reviewer report reviews/QP-RV-005-C01-I01.md @ 1c499911982cb6510f1bc040386a76533dc168a4, blob d9ec154c1278a58189859a2049dafa464b9b54df, was verified by LO against GitHub commit scope: only the authorized new report, parent 6a58de1957edb54b5233c4ec259c50f005bd7cad. Candidate 8ad3379c0ee50cf621662ad0c58197fe117ce2c4 (RU blob db3c45638b437d3fa99ec6107ed26575ec9c00c3; index blob 6cfb0c6836c1c7a2276b64876d2210525498f3e8) independently PASS on 56/56 technical and semantic keys, terminology 34/34, dictionary, publication scope. Zero blocking findings; one Low nonblocking risk R01: ViewerActions.zProject overlay/panel semantics requires future QuPath GUI runtime confirmation. All 34 contextual professional usages remain pending_review, including Slide→препарата and Detection→обнаруженных объектов. Reviewer recommends ACCEPT for Owner decision, not auto-acceptance. No runtime GUI or standalone Java Properties.load validation claimed. Next: explicit Owner approval of all 34 contextual usages and final B05 acceptance, or requested corrections. Existing B04 administrative verification debt and QP-TI-001 remain open nonblocking.
