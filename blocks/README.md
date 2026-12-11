@@ -24,7 +24,7 @@ Baseline: QuPath v0.7.1, upstream commit `e0df3f61c833a728e72a79d388251fcbb2c9a0
 | B16_processing_extension | 719–761 | 34 | Accepted / closed — administrative verification PASS / CLOSED |
 | B17_simple_image_viewer | 762–777 | 13 | Accepted / closed — no terminology promotions |
 | B18.01_preferences_general | 778–839 | 56 | Accepted / closed — administrative verification PASS / CLOSED |
-| B18.02_preferences_tools | 840–893 | 46 | C01-I01 READY_FOR_DISPATCH |
+| B18.02_preferences_tools | 840–893 | 46 | Accepted / closed — administrative verification debt open |
 | B18.03_preferences_objects_viewer | 894–965 | 68 | Pending |
 | B18.04_preferences_system | 966–988 | 19 | Pending |
 | B19_drag_drop_extensions_updates | 989–1036 | 37 | Pending |
