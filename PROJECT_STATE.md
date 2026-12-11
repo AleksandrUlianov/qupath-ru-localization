@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B06 closed; B07 C01-I01 READY_FOR_REVIEW, independent review assigned; B04–B06 administrative verification debts open
+Stage: Initial localization — B01–B06 closed; B07 C01-I01 FAIL/REVISE, C01-I02 correction assigned; B04–B06 administrative debts open
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -120,3 +120,6 @@ Owner explicitly approved all 16 B06 contextual usages and final acceptance. QP-
 
 ## B07 C01-I01 — Translator candidate verified, independent review assigned (2026-12-11)
 Candidate 3aaee939b5be3c61629fffebb7867a2055bd6e53 parent 03fcb92f9a151e0f142b1d91723a3749fb38a8fd; LO independently confirmed only three new authorized files. English source blob 5a00b777dd45f9b67a85c2859a2d831f83ae9946; RU blob 8d3a6c54230d29511551f8eaed2393eb568ff761; term-usage blob b916fefff56af081d4fe0b2f98776e03ac17a589; Translator completion report blob 7d835ba64f45e36d526d3407ffe69ab8144671ff. LO static check 25 ordered keys, 33 split lines, 9 literal escaped newlines each, 15 indexed professional occurrences of 7 terms, all pending_review. Translator T01–T05 include Plane/Z-slice/timepoint, Annotation object, full screenshot boundaries, repeated Object attribution, Preferences UI glossary. Reviewer to independently assess semantics (including Russian grammar 'текущие Z-срез и временную точку'), traces and structure. Independent assignment reviews/QP-RV-007-C01-I01-assignment.md published; Owner-mediated dispatch next. B07 not independently reviewed or accepted. 6/24 blocks Owner accepted, 245/894 keys (27.40%), 18 units remaining. B04–B06 administrative status-only verification debt remains OPEN and nonblocking; QP-TI-001 remains open nonblocking.
+
+## B07 C01-I01 — independent FAIL; targeted C01-I02 authorized (2026-12-11)
+Reviewer report reviews/QP-RV-007-C01-I01.md @ cee9b1bb4d87d91e09c1dd3be4f2bb77d46c06f6, blob 428c519139e9041e994c900426d74deeb5c836ca. LO verified parent 7a71bdd49ffc48e4ff0018732e0701125f244e5b, only new authorized review report, unchanged RU/index. Overall FAIL/REVISE for one Medium blocking QP-RV-007-F01: grammatical mismatch in Action.Edit.pasteToCurrentPlane.description ('текущие Z-срез и временную точку'). Technical PASS 25/25, 33 split lines, nine literal escaped newlines, glossary/traceability PASS 15/15. Two Low risks: Owner contextual approval (Plane et al.) and untested QuPath GUI/Java Properties.load. LO approved exact target sentence with 'текущий Z-срез и текущую временную точку', keeping unchanged literal newline, second sentence and all other 24 values; index blob b916fefff56af081d4fe0b2f98776e03ac17a589 must remain unchanged. Active assignment assignments/QP-TR-007-C01-I02.md. Iteration 2/5, independent limited re-review required after correction. B07 not accepted; all 15 usages pending_review. B04–B06 administrative debts remain open nonblocking.
