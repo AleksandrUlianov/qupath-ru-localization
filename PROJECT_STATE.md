@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B15 accepted; B16 C01-I01 READY_FOR_DISPATCH; B10, B12, B13, B14 and B15 administrative verification OPEN
+Stage: Initial localization — B01–B15 accepted; B16 C01-I01 READY_FOR_REVIEW, independent full review assigned; B10, B12, B13, B14 and B15 administrative verification OPEN
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -232,3 +232,6 @@ Translator candidate `a11e7247e42a2ef7111fba13da449e317e13f705`, direct parent `
 
 ## B15 CLOSED; B16 READY_FOR_DISPATCH (2026-12-11)
 Owner explicitly approved all 21 contextual usages and final B15 acceptance. QP-TR-015/QP-RV-015 CLOSED C01-I01. Candidate a11e7247e42a2ef7111fba13da449e317e13f705; independent PASS report reviews/QP-RV-015-C01-I01.md @ 203e2c67e412ccdbeea36a323e4d89e3d43e1414, blob 0141645cdbc4b339f65a85563955be8e294e77c6, zero defects. EN blob 53b32a271ce0a97a0c8e83f3f62edd8a778a5718; RU blob 77dedfc6adc05afc5a43e844008823d1909f215d; reviewed index f988d2e8132a4df13d1fb072007f4b6535b01329; promoted index ce4c3e740994e37b70da8ff807a94b94868acc0a. LO verified 21 status-only promotions by exact reversible comparison. Independent administrative verification OPEN under reviews/QP-RV-015-ADMIN-assignment.md. A01 Low nonblocking; Java Properties.load and GUI NOT RUN. B10/B12/B13/B14/B15 administrative debt 92+32+8+62+21=215 records OPEN. B01–B15 accepted 577/894 keys (64.54%), 15/24 units; 317 keys and 9 units remain. B16_processing_extension, 34 keys, source blob eb2bcced05bd4bd9c7d55ae5dc4a747441a241de @ 203e2c67e412ccdbeea36a323e4d89e3d43e1414; assignments/QP-TR-016-C01-I01.md ready for Owner-mediated dispatch. No upstream submission authorized.
+
+## B16 C01-I01 — Translator READY_FOR_REVIEW; independent full review assigned (2026-12-11)
+Translator candidate `563c02ad79eadaa158572ad7df19fbc0547cd521`, direct parent `c39988494d8664c290f41b9f3c529f8b53076748` confirmed remote main, exactly three new authorized paths. EN source blob `eb2bcced05bd4bd9c7d55ae5dc4a747441a241de`; RU candidate blob `e0dc1aa682f164a5a51362176c75d5c4b3d0c647`; CSV index blob `a1bea349624c24b3b8bae99a32254beda7fdb4c0`; Translator report blob `41347f7ce5fef08df65a19acecc7541dff248079`. LO independently checked 34 ordered keys, 43 source/target physical lines, 12 escaped newlines, 76 CSV data rows each pending_review; these do not constitute independent translation or terminology PASS. Translator asserts 76 occurrences, 29 canonical terms across all 34 keys. A01 compressed Delaunay English label Low; T01 Detection/Feature/Measurement mapping, T02 disjoint Pixel and Classifier, T03 Validation/Test set contextual form including morphology; R01 Java/GUI/classifier runtime NOT RUN and R02 76 Owner usage approvals pending. Independent full assignment `reviews/QP-RV-016-C01-I01-assignment.md` READY_FOR_DISPATCH. B16 NOT accepted, B17 not dispatched. B01–B15 accepted 577/894 keys (64.54%), 15/24 work units; B10/B12/B13/B14/B15 administrative status-only debt 215 rows OPEN separately.
