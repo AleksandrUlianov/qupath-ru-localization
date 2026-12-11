@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B05 closed; B06 C01-I01 READY_FOR_REVIEW, independent review assigned; B04/B05 administrative verification debts open
+Stage: Initial localization — B01–B05 closed; B06 C01-I01 FAIL / REVISE, C01-I02 targeted correction assigned; B04/B05 administrative verification debts open
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -105,3 +105,6 @@ Owner explicitly approved all 34 B05 contextual usages and accepted B05. QP-TR-0
 
 ## B06 C01-I01 — Translator candidate verified and independent review assigned (2026-12-11)
 Candidate ef41ba1f7d8d8210a70bc166b96e9db206c8c6cb, parent f4b7660f83c612bec80f450ba3efa0fc181dfd79; LO verified only three authorized additions. EN B06 blob e0faa0aafe107bbefe3577b21decdc08237d7ac5; RU blob d251f317b6a8f6b4895418b9e355adedd5024203; terminology index blob 81ffbc937d3be30efa953463b53692fb5c33b499; Translator report blob f6ebfcf5ea99b3c496969c7867c65ef75487525a. LO static count 53 ordered EN/RU keys, 65 split lines each, 16 index occurrences of 7 terms, all 16 usage_status=pending_review. Translator T01 TMA core contextual 'core', T02 TMA grid contextual 'grid', T03 compatible image reader→совместимый модуль, T04 protected TMA data viewer require independent review; report claims 16 escaped-newline sequences; Reviewer to independently check preservation. Independent full initial review assignment reviews/QP-RV-006-C01-I01-assignment.md authorized. B06 not independently reviewed or Owner accepted. B04/B05 administrative verification debts and QP-TI-001 remain open nonblocking. Next: Owner-mediated independent Reviewer dispatch.
+
+## QP-RV-006 C01-I01 FAIL; targeted C01-I02 authorized (2026-12-11)
+Reviewer publication 8553544bcac8df2aae725458510b8cb9e43b61ff independently confirmed by LO: parent a73d5476fb0a1a745e0d172733a34afaad227a3d; report-only change reviews/QP-RV-006-C01-I01.md, blob 71e3d59139f15c60a9b2a5f18201dfbd860a9268. Technical PASS 53/53, terminology traceability PASS 16/16, semantics FAIL due to QP-RV-006-F01 Medium blocking at Action.File.openUri.description (generic 'совместимый модуль' insufficient for compatible image reader). Reviewer recommendation REVISE; risks R01 TMA core/grid new contextual uses require Owner decisions, R02 no QuPath GUI/Java Properties.load. LO authorized narrow fix 'совместимый модуль чтения изображений' in one RU property only, preserving unchanged index (blob 81ffbc937d3be30efa953463b53692fb5c33b499) and all other 52 values. Active assignment assignments/QP-TR-006-C01-I02.md; iteration 2/5; independent limited review must follow. All 16 usage statuses remain pending_review. B06 not accepted; no Owner decision needed for this routine correction. B04/B05 administrative verification debts remain open nonblocking.
