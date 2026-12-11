@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B08 closed; B09 C01-I02 target-only correction assigned; B04–B08 administrative debts open
+Stage: Initial localization — B01–B08 closed; B09 C01-I02 READY_FOR_REVIEW, limited independent review assigned; B04–B08 administrative debts open
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -150,3 +150,6 @@ Independent report reviews/QP-RV-009-C01-I01.md at b48f05b628e79df6902d85788c7b7
 
 ## B09 C01-I02 — Owner-authorized A01 target-only repair (2026-12-11)
 Owner explicitly approved correcting the three Russian zoom descriptions to 100%, 10%, 1% while retaining English source and downsample values. Decision TARGET_ONLY_REPAIR; A01 pending implementation and independent limited re-review, not waived. Prior independent PASS/DEFER report @ b48f05b628e79df6902d85788c7b780ca9d3c34b. Assignment assignments/QP-TR-009-C01-I02.md ACTIVE. Only three numeric tokens authorized; remaining 57 values and index blob c39721ddd1956b0aeb91c197947d3d67ce04c1f1 unchanged. All 11 usages pending_review; B09 not accepted. B01–B08 closed, 299/894 keys. Next: dispatch Translator C01-I02, limited independent review, then Owner terminology and acceptance gate.
+
+## B09 C01-I02 — verified correction; limited independent review assigned (2026-12-11)
+Translator correction candidate 982704eb097bd39d5ee257980142e6d34eb9095c, parent 24bdef84db71fe841cfebfe5c39410ee969a1584, exactly two authorized files: RU blob 99c822f9a8026ad65e7d0de0d8dfa70bfc50a6b3; immutable correction report reports/QP-TR-009-C01-I02.md blob d4dd0e76f1201d91b8273f411033f80335d75266. LO independently reconstructed exactly the three authorized percentage changes (400% -> 100%, 10%, 1%) with zero additional changes; all 60 ordered keys, 65 lines and 9 literal escaped newlines preserved. English source blob d8838f6f637d0dfbf6a8445f87afe873099cef86 and professional index blob c39721ddd1956b0aeb91c197947d3d67ce04c1f1 unchanged, 11 usages pending_review. Source anomaly QP-TR-009-A01 target-only repaired per Owner, pending independent limited re-review. Review assignment reviews/QP-RV-009-C01-I02-assignment.md ACTIVE. B09 is NOT Owner accepted. B01–B08 accepted: 299/894 keys, 8/24 units. Next independent limited review, then explicit Owner contextual terminology and final acceptance decision. Prior runtime and B04–B08 administrative status-only debts remain OPEN.
