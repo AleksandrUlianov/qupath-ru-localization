@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B18.01 accepted; B18.02 independent review pending; administrative verification debt 0 / CLOSED
+Stage: Initial localization — B01–B18.01 accepted; B18.02 C01-I02 targeted correction assigned (2/5); administrative debt CLOSED / 0
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -282,3 +282,6 @@ Owner directed elimination of administrative debt before the next translation. I
 - QP-RV-016-ADMIN: 76/76 PASS / CLOSED; reviews/QP-RV-016-ADMIN.md @ 63ce49a769fee8f6181b0cfba6396aa15287e72b, blob 9f63ec9ed7f6154edee14ed02e3ec44f17ba87b2.
 - QP-RV-018.01-ADMIN: 13/13 PASS / CLOSED; reviews/QP-RV-018.01-ADMIN.md @ 63ce49a769fee8f6181b0cfba6396aa15287e72b, blob a0a425051b9b898332917a9d5ee910b6831ec9cf.
 B01–B18.01 accepted 680/894 keys (76.06%), 18/24 units. B18.02 C01-I01 independent linguistic review remains pending; 27 submitted usages pending_review, not administrative debt. Owner-directed gate: do not dispatch B18.03 until B18.02 accepted and any resulting status-promotion administrative debt independently verified and closed. Runtime Java Properties.load / QuPath GUI NOT RUN; QP-TI-001 remains deferred. No translation or index changes.
+
+## B18.02 C01-I01 independent review — FAIL / REVISE; targeted correction C01-I02 assigned (2026-12-12)
+Reviewer report `reviews/QP-RV-018.02-C01-I01.md` at `cff7504c82415d4692b5d941f6de0e9c83061703`, blob `f9f4da7b3f30eb3ccd33bda94736bdef8cdec328`, is immutable; commit sole parent `1edd21510831e1b32d05ffa5a9fecf01ac69f1b9` and only one added Reviewer report. Technical 46/46 PASS, source layout 54 lines, 14 literal escapes and 6 emphasis asterisks PASS; professional index 27/27 PASS (remains pending_review). Linguistic 43/46 PASS, 3 affected values FAIL under 2 blocking Medium findings: QP-RV-018.02-F01 Move UI tool label in two keys; QP-RV-018.02-F02 Counting tool label in one key. No source/CSV changes warranted. Authorized targeted correction `assignments/QP-TR-018.02-C01-I02.md` issued in the commit containing this checkpoint; one RU resource and one immutable translator report only. Existing 304 historical administrative rows independently verified and CLOSED; new B18.02 acceptance and 27 statuses not yet decided. B18.03 NOT DISPATCHED. Runtime Java Properties.load/GUI not run; QP-TI-001 deferred.
