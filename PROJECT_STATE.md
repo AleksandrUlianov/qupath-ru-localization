@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B18.01 accepted; B18.02 C01-I02 targeted correction assigned (2/5); administrative debt CLOSED / 0
+Stage: Initial localization — B01–B18.01 accepted; B18.02 C01-I02 limited independent re-review assigned (2/5); administrative debt CLOSED / 0
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -285,3 +285,6 @@ B01–B18.01 accepted 680/894 keys (76.06%), 18/24 units. B18.02 C01-I01 indepen
 
 ## B18.02 C01-I01 independent review — FAIL / REVISE; targeted correction C01-I02 assigned (2026-12-12)
 Reviewer report `reviews/QP-RV-018.02-C01-I01.md` at `cff7504c82415d4692b5d941f6de0e9c83061703`, blob `f9f4da7b3f30eb3ccd33bda94736bdef8cdec328`, is immutable; commit sole parent `1edd21510831e1b32d05ffa5a9fecf01ac69f1b9` and only one added Reviewer report. Technical 46/46 PASS, source layout 54 lines, 14 literal escapes and 6 emphasis asterisks PASS; professional index 27/27 PASS (remains pending_review). Linguistic 43/46 PASS, 3 affected values FAIL under 2 blocking Medium findings: QP-RV-018.02-F01 Move UI tool label in two keys; QP-RV-018.02-F02 Counting tool label in one key. No source/CSV changes warranted. Authorized targeted correction `assignments/QP-TR-018.02-C01-I02.md` issued in the commit containing this checkpoint; one RU resource and one immutable translator report only. Existing 304 historical administrative rows independently verified and CLOSED; new B18.02 acceptance and 27 statuses not yet decided. B18.03 NOT DISPATCHED. Runtime Java Properties.load/GUI not run; QP-TI-001 deferred.
+
+## B18.02 C01-I02 Translator correction — READY_FOR_LIMITED_REVIEW (2026-12-12)
+Corrected candidate f4888c254ba4bdf4ecec4e5d86d4523a288fb9c1, sole parent `735784c92308e0aec35e7860cd3c0d47d7ae06d7`; exact diff two authorized paths: corrected RU `blocks/ru/B18.02_preferences_tools.properties` blob `5bdb1a116f76df63c3cfed1290fd52c33d9edf3b` and immutable correction report `reports/QP-TR-018.02-C01-I02.md` blob `c5775c00e12e7c9c3056f185aff7cf775137f09e`. LO independently compared complete RU before/after: only three physical lines (keys `Prefs.Drawing.returnToMove`, `Prefs.Drawing.returnToMove.description`, `Prefs.Drawing.useMultipoint.description`) changed exactly as authorized F01/F02; 43 other values identical, original structure preserved; professional CSV unchanged blob `f228ed88ab7ad988e16e33d8fc795d1d5274059a`, 27 pending_review. Independent limited re-review assignment `reviews/QP-RV-018.02-C01-I02-assignment.md` prepared in this publication. No B18.02 Owner acceptance or usage approvals; no B18.03 dispatch. Existing 304-row administrative debt CLOSED / zero.
