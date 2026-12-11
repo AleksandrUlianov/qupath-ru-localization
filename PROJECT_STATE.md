@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B06 closed; B07 C01-I01 FAIL/REVISE, C01-I02 correction assigned; B04–B06 administrative debts open
+Stage: Initial localization — B01–B06 closed; B07 C01-I02 READY_FOR_REVIEW, independent limited re-review assigned; B04–B06 administrative debts open
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -123,3 +123,6 @@ Candidate 3aaee939b5be3c61629fffebb7867a2055bd6e53 parent 03fcb92f9a151e0f142b1d
 
 ## B07 C01-I01 — independent FAIL; targeted C01-I02 authorized (2026-12-11)
 Reviewer report reviews/QP-RV-007-C01-I01.md @ cee9b1bb4d87d91e09c1dd3be4f2bb77d46c06f6, blob 428c519139e9041e994c900426d74deeb5c836ca. LO verified parent 7a71bdd49ffc48e4ff0018732e0701125f244e5b, only new authorized review report, unchanged RU/index. Overall FAIL/REVISE for one Medium blocking QP-RV-007-F01: grammatical mismatch in Action.Edit.pasteToCurrentPlane.description ('текущие Z-срез и временную точку'). Technical PASS 25/25, 33 split lines, nine literal escaped newlines, glossary/traceability PASS 15/15. Two Low risks: Owner contextual approval (Plane et al.) and untested QuPath GUI/Java Properties.load. LO approved exact target sentence with 'текущий Z-срез и текущую временную точку', keeping unchanged literal newline, second sentence and all other 24 values; index blob b916fefff56af081d4fe0b2f98776e03ac17a589 must remain unchanged. Active assignment assignments/QP-TR-007-C01-I02.md. Iteration 2/5, independent limited re-review required after correction. B07 not accepted; all 15 usages pending_review. B04–B06 administrative debts remain open nonblocking.
+
+## B07 C01-I02 — Translator correction verified, limited independent review assigned (2026-12-11)
+Corrected candidate 5f0356ca80293d575731b87824999273a777eec8, parent c74ebcc9544f1f35d0a9d93fb2668545f9a330a2. LO independently verified exactly two authorized changed paths: blocks/ru/B07_edit_tools_menu.properties, blob 8d3a6c54230d29511551f8eaed2393eb568ff761 to 5c72798521c69a13d62dae26b9c5284e23191f78; and new immutable reports/QP-TR-007-C01-I02.md, blob 86060d9a088e3ee2f4c0809cb54cf0babc9312fb. Only line 26, Action.Edit.pasteToCurrentPlane.description, changed: 'текущие Z-срез и временную точку' to 'текущий Z-срез и текущую временную точку'. Second sentence exactly unchanged. Total 25 ordered values, 33 split lines, nine literal escaped newlines unchanged. Index blob b916fefff56af081d4fe0b2f98776e03ac17a589 remains unchanged with 15 pending_review. Independent limited C01-I02 Reviewer assignment reviews/QP-RV-007-C01-I02-assignment.md now ACTIVE; F01 addressed by Translator only, not yet independently RESOLVED. B07 remains unaccepted; B04–B06 administrative Verification Debt remains OPEN, nonblocking.
