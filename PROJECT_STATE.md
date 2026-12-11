@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B13 accepted; B14 C01-I02 READY_FOR_REVIEW, corrected index; limited independent re-review assigned; B10, B12 and B13 administrative verification OPEN
+Stage: Initial localization — B01–B14 accepted; B15 C01-I01 READY_FOR_DISPATCH; B10, B12, B13 and B14 administrative verification OPEN
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -223,3 +223,6 @@ Independent report reviews/QP-RV-014-C01-I01.md @ ff214b97c7eb927096ee675c6b382c
 
 ## B14 C01-I02 — corrective candidate verified; limited independent review assigned (2026-12-11)
 Translator correction `db1b57b4503749a10bc9760dcbdaea0e28fbc1b0`, sole parent `7fc12434f892f48c5cf054a7cb560b90342f8c81`. LO independently inspected remote main, exact two authorized changed paths, a single CSV record with only four changed fields correcting Positive pixel precedence, and the newly added immutable English correction report. Corrected index blob `d720562bf498a26e3bd7372e717e277e6e2fa83b`; correction report blob `211a481c0ba5bfac0a9eeed02912fa53e4500f1b`. EN blob `4126b7ff21f90d2c353b8cb512b16d890ef58f60`, RU blob `1c8b27cda407161eee5528cbcce39f8d5d6f6294` unchanged. The 62-record index retains all `pending_review` statuses. New limited independent assignment `reviews/QP-RV-014-C01-I02-assignment.md` READY_FOR_DISPATCH; prior F01 remains OPEN until independent verdict. No Owner contextual approval, B14 acceptance or B15 dispatch; B01–B13 accepted 511/894 (57.16%), 13/24. B10/B12/B13 administrative status-only verification debt 132 records OPEN. Runtime Java/GUI NOT RUN.
+
+## B14 CLOSED; B15 READY_FOR_DISPATCH (2026-12-11)
+Owner explicitly approved all 62 contextual usages and final B14 acceptance. QP-TR-014/QP-RV-014 CLOSED C01-I02. Corrected candidate db1b57b4503749a10bc9760dcbdaea0e28fbc1b0; independent PASS report reviews/QP-RV-014-C01-I02.md @ 33bd9e9f70ca68da15c8c708f8413e063581b0a2, blob 51b0cbf43228ba245d34b5eca6b7be148684635b, F01 RESOLVED, zero new defects. EN blob 4126b7ff21f90d2c353b8cb512b16d890ef58f60; RU blob 1c8b27cda407161eee5528cbcce39f8d5d6f6294; reviewed index d720562bf498a26e3bd7372e717e277e6e2fa83b; promoted index 8b811c8ad5ca74cc999ce1c41201c685ab7df07c. LO checked 62 exact status-only promotions by reversible text comparison. Independent administrative verification OPEN under reviews/QP-RV-014-ADMIN-assignment.md. A01/A02 Low nonblocking; Java Properties.load and GUI NOT RUN. B10/B12/B13/B14 administrative debt 92+32+8+62=194 records OPEN. B01–B14 accepted 547/894 keys (61.19%), 14/24 units; 347 keys and 10 units remain. B15_svg_bioformats_extensions, 30 keys, source blob 53b32a271ce0a97a0c8e83f3f62edd8a778a5718 @ 33bd9e9f70ca68da15c8c708f8413e063581b0a2; assignments/QP-TR-015-C01-I01.md ready for Owner-mediated dispatch. No upstream submission authorized.
