@@ -2,7 +2,7 @@
 
 Baseline: QuPath v0.7.1, upstream commit `e0df3f61c833a728e72a79d388251fcbb2c9a0be`, source blob `34cdde097af66e4f44b72d86c2442dde48e60708`.
 
-21 logical blocks; B18 has four work units. 24 English files, 894 unique keys, 1083 physical lines. Concatenate files in the exact order below without inserting separators. Russian files must use matching basenames in `ru/`. Preserve source boundaries, comments, blank lines, keys and continuation syntax. Dictionaries approved; B01 accepted on 2026-12-10. B02 accepted on 2026-12-11; B03 accepted on 2026-12-11; B04 accepted and closed; B05 accepted and closed; B06 accepted and closed; B07 accepted and closed; B08 accepted and closed; B09 accepted and closed; B04–B09 administrative verification closed; B10 accepted and closed; B11 accepted and closed; B12 accepted and closed; B13 accepted and closed; B14 accepted and closed; B15 accepted and closed; B16 accepted and closed; B17 assigned; 7 other work units pending. See ../reviews/QP-TR-001-closure.md.
+21 logical blocks; B18 has four work units. 24 English files, 894 unique keys, 1083 physical lines. Concatenate files in the exact order below without inserting separators. Russian files must use matching basenames in `ru/`. Preserve source boundaries, comments, blank lines, keys and continuation syntax. Dictionaries approved; B01 accepted on 2026-12-10. B02 accepted on 2026-12-11; B03 accepted on 2026-12-11; B04 accepted and closed; B05 accepted and closed; B06 accepted and closed; B07 accepted and closed; B08 accepted and closed; B09 accepted and closed; B04–B09 administrative verification closed; B10 accepted and closed; B11 accepted and closed; B12 accepted and closed; B13 accepted and closed; B14 accepted and closed; B15 accepted and closed; B16 accepted and closed; B17 accepted and closed; B18.01 assigned; 6 other work units pending. See ../reviews/QP-TR-001-closure.md.
 
 | File basename (.properties) | Source lines (inclusive) | Keys | Translation status |
 |---|---:|---:|---|
@@ -22,8 +22,8 @@ Baseline: QuPath v0.7.1, upstream commit `e0df3f61c833a728e72a79d388251fcbb2c9a0
 | B14_builtin_extension_commands | 631–681 | 36 | Accepted / closed — administrative verification debt open |
 | B15_svg_bioformats_extensions | 682–718 | 30 | Accepted / closed — administrative verification debt open |
 | B16_processing_extension | 719–761 | 34 | Accepted / closed — administrative verification debt open |
-| B17_simple_image_viewer | 762–777 | 13 | C01-I01 READY_FOR_DISPATCH |
-| B18.01_preferences_general | 778–839 | 56 | Pending |
+| B17_simple_image_viewer | 762–777 | 13 | Accepted / closed — no terminology promotions |
+| B18.01_preferences_general | 778–839 | 56 | C01-I01 READY_FOR_DISPATCH |
 | B18.02_preferences_tools | 840–893 | 46 | Pending |
 | B18.03_preferences_objects_viewer | 894–965 | 68 | Pending |
 | B18.04_preferences_system | 966–988 | 19 | Pending |

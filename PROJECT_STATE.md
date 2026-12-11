@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B16 accepted; B17 C01-I02 corrected candidate READY_FOR_REVIEW, limited independent re-review assigned; B10, B12, B13, B14, B15 and B16 administrative verification OPEN
+Stage: Initial localization — B01–B17 accepted; B18.01 C01-I01 READY_FOR_DISPATCH; existing administrative verification OPEN
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -253,3 +253,6 @@ LO independently verified published Reviewer report `reviews/QP-RV-017-C01-I01.m
 
 ## B17 C01-I02 — corrective candidate verified; limited independent re-review assigned (2026-12-12)
 Translator correction `5dc701ad9ebbb9ac0f493a7b502ad8862a67f337`, sole parent `fcd63af3e88a074c09071742a0ea94709050f127`, verified as remote main by LO, exactly two authorized changed paths. One exact phrase replacement `разрядностью более 8 бит` -> `разрядностью, отличной от 8 бит` in RU property `SimpleImageViewer.Action.saturation.description`; other 12 values and resource bytes remain unchanged. Old RU blob `2c14bcdd98c3fe5e6cbbd9b51ba50bff4e1fa8d8`; corrected RU blob `2143d1695b25c120e2e9605525c9fb6d740df307`; correction report blob `245ae3eb4e6c4747601b2ab3ff0a4aba929515f3`. EN blob `2096a353429fa08ce78551df776b9a3f8eb9ba39`, professional header-only CSV blob `b49ba7c4383f3226df17dda9fe3d222074a02e26` unchanged. LO checked 13 unique ordered keys, 16 physical lines, zero professional index data rows, and exact one-phrase replacement; checks do not close F01 by themselves. Limited independent assignment `reviews/QP-RV-017-C01-I02-assignment.md` READY_FOR_DISPATCH. F01 remains OPEN until independent PASS; no B17 Owner acceptance or B18.01 dispatch. B01–B16 accepted 611/894 keys (68.34%), 16/24 work units; B10/B12/B13/B14/B15/B16 administrative verification debt 291 rows OPEN. Java/QuPath GUI runtime NOT RUN.
+
+## B17 CLOSED; B18.01 READY_FOR_DISPATCH (2026-12-12)
+Owner explicitly approved final B17 acceptance. QP-TR-017/QP-RV-017 CLOSED C01-I02 (2/5). Corrected candidate 5dc701ad9ebbb9ac0f493a7b502ad8862a67f337; independent PASS report reviews/QP-RV-017-C01-I02.md @ 7dfd3bb70b72adf0f8beaa460926e61f2b1108db, blob 7e463a73383381024041be70bf07eb27c56b90dd. F01 RESOLVED, zero new defects, 13/13 semantic and structural PASS. EN blob 2096a353429fa08ce78551df776b9a3f8eb9ba39; RU blob 2143d1695b25c120e2e9605525c9fb6d740df307; header-only index b49ba7c4383f3226df17dda9fe3d222074a02e26, zero occurrences, no promotions or status-only administrative debt for B17. Java Properties.load and GUI runtime NOT RUN. B01–B17 accepted 624/894 keys (69.80%), 17/24 units; 270 keys and 7 units remain. Existing B10/B12/B13/B14/B15/B16 administrative debt 291 rows OPEN. B18.01_preferences_general, 56 keys, source blob 6409f980b0435507f1d43c18ca999430712e4483 @ 7dfd3bb70b72adf0f8beaa460926e61f2b1108db; assignments/QP-TR-018.01-C01-I01.md ready for Owner-mediated dispatch. No upstream submission authorized.
