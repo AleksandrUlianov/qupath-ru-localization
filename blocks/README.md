@@ -17,7 +17,7 @@ Baseline: QuPath v0.7.1, upstream commit `e0df3f61c833a728e72a79d388251fcbb2c9a0
 | B09_view_menu | 381–444 | 60 | Accepted / closed — administrative verification PASS / CLOSED |
 | B10_objects_menu | 445–528 | 76 | Accepted / closed — administrative verification debt open |
 | B11_window_menu | 529–540 | 9 | Accepted / closed — no terminology promotions |
-| B12_tma_menu | 541–571 | 25 | C01-I01 FAIL / REVISE — C01-I02 index-only correction assigned |
+| B12_tma_menu | 541–571 | 25 | C01-I02 corrected — limited independent re-review assigned |
 | B13_automate_measure_extensions_help | 572–630 | 42 | Pending |
 | B14_builtin_extension_commands | 631–681 | 36 | Pending |
 | B15_svg_bioformats_extensions | 682–718 | 30 | Pending |
