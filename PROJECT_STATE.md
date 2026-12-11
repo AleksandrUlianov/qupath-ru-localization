@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B16 accepted; B17 C01-I01 READY_FOR_DISPATCH; B10, B12, B13, B14, B15 and B16 administrative verification OPEN
+Stage: Initial localization — B01–B16 accepted; B17 C01-I01 READY_FOR_REVIEW, independent full review assigned; B10, B12, B13, B14, B15 and B16 administrative verification OPEN
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -244,3 +244,6 @@ Translator correction `8224566781e5a54cb616510ce807d739fee1b10c`, sole parent `3
 
 ## B16 CLOSED; B17 READY_FOR_DISPATCH (2026-12-11)
 Owner explicitly approved all 76 contextual usages and final B16 acceptance. QP-TR-016/QP-RV-016 CLOSED C01-I02. Candidate 8224566781e5a54cb616510ce807d739fee1b10c; independent PASS report reviews/QP-RV-016-C01-I02.md @ e4d830480fccc27848e048ef23634b325681fa58, blob 7c2c174daf7efd0201bf4be28089e7c4dbbe8de3; F01 RESOLVED, zero new defects. EN blob eb2bcced05bd4bd9c7d55ae5dc4a747441a241de; RU blob e04f8162350a1cfcdf403a4b2a954b0698936886; reviewed index a1bea349624c24b3b8bae99a32254beda7fdb4c0; promoted index 299d9924dc51f78e5596fb124639742b8140419b. LO checked 76 exact status-only promotions by reversible comparison. Independent administrative verification OPEN under reviews/QP-RV-016-ADMIN-assignment.md. Java Properties.load/GUI/classifier runtime NOT RUN. B10/B12/B13/B14/B15/B16 administrative debt 92+32+8+62+21+76=291 rows OPEN. B01–B16 accepted 611/894 keys (68.34%), 16/24 units; 283 keys and 8 units remain. B17_simple_image_viewer, 13 keys, source blob 2096a353429fa08ce78551df776b9a3f8eb9ba39 @ e4d830480fccc27848e048ef23634b325681fa58; assignments/QP-TR-017-C01-I01.md ready for Owner-mediated dispatch. No upstream submission authorized.
+
+## B17 C01-I01 — Translator READY_FOR_REVIEW; independent full review assigned (2026-12-11)
+Translator candidate `e37d7f81ed24db74998f7a31c04cd36d3a5fe31d`, direct parent `6725ba7c4a5a15122ca768cf391851e4ed447108`, independently verified remote main with exactly three added authorized paths. EN B17 source blob `2096a353429fa08ce78551df776b9a3f8eb9ba39`; RU candidate blob `2c14bcdd98c3fe5e6cbbd9b51ba50bff4e1fa8d8`; header-only CSV blob `b49ba7c4383f3226df17dda9fe3d222074a02e26`; Translator report blob `d2652b899ba5cd7cc30d594e56c888bdfb94fe75`. LO independently checked 13 unique source/target keys, 16 physical lines each and exact normative 11-field CSV header plus LF, zero rows. No independent professional occurrence reconstruction or linguistic review yet. T01 non-8-bit saturation/contrast and T02 preferred-size/window growth require independent assessment; especially check whether greater-than-8-bit narrowing preserves non-8-bit meaning. Assignment `reviews/QP-RV-017-C01-I01-assignment.md` READY_FOR_DISPATCH. B17 NOT accepted. B01–B16 accepted 611/894 keys (68.34%), 16/24 work units; B10/B12/B13/B14/B15/B16 administrative verification debt 291 rows OPEN separately. Java/QuPath GUI runtime NOT RUN. B18.01 not dispatched.
