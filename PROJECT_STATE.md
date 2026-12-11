@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B13 accepted; B14 C01-I01 READY_FOR_DISPATCH; B10, B12 and B13 administrative verification OPEN
+Stage: Initial localization — B01–B13 accepted; B14 C01-I01 READY_FOR_REVIEW, independent full review assigned; B10, B12 and B13 administrative verification OPEN
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -214,3 +214,6 @@ Independent immutable report `reviews/QP-RV-013-C01-I01.md` at `bd33f28863da6f4f
 
 ## B13 CLOSED; B14 READY_FOR_DISPATCH (2026-12-11)
 Owner explicitly approved all eight contextual usages and final B13 acceptance. QP-TR-013/QP-RV-013 CLOSED C01-I01. Candidate 382cb66e452fd8ed8b1a780c199c686f65e20f1d; independent PASS report reviews/QP-RV-013-C01-I01.md @ bd33f28863da6f4f235e093213ca15c92ed265f4, blob 24f04c39ca6f98681ab9aa4bd07af4c03dca5e65. EN blob ce8d41a5f1640ad2b6294d739aef98e8122ced94; RU blob 12cc8bb5ad7e2078f517ccbe70671ed8491e2901; reviewed index bfb5e9ff30a7a529b3521067fdcc120a77d4f635; promoted index e9f50ad7ef48a960e6979e94d6bebbb90e0c321d. LO verified eight status-only promotions, unchanged other fields and row order by exact reverse comparison. Independent administrative verification OPEN under reviews/QP-RV-013-ADMIN-assignment.md. A01–A03 Low nonblocking; runtime Java Properties.load and GUI NOT RUN. B10/B12/B13 administrative debt 92+32+8=132 rows OPEN. B01–B13 accepted 511/894 keys (57.16%), 13/24 units; 383 keys and 11 units remain. B14_builtin_extension_commands, 36 keys, source blob 4126b7ff21f90d2c353b8cb512b16d890ef58f60 @ 48580f838b72c57eb0af70a0a74a3a4773c02f36; assignments/QP-TR-014-C01-I01.md ready. No upstream submission authorized.
+
+## B14 C01-I01 — Translator READY_FOR_REVIEW; independent full review assigned (2026-12-11)
+Translator candidate `406c5b7205acb426120df2d12f0fe4accd13da1a`, sole parent `398974e9653ce7bf05f520ef2a9f7ee7bb0c8fcd`, verified as remote main by LO, exactly three authorized newly added files. English source blob `4126b7ff21f90d2c353b8cb512b16d890ef58f60`, RU blob `1c8b27cda407161eee5528cbcce39f8d5d6f6294`, index blob `e409ddfcb99386e7ce409ccba2d92ad82273543d`, Translator report blob `82d6921d6e90db82adc9b3980c148c46b8ae5879`. LO checked 36 ordered matching keys, 51 physical text lines plus terminal empty split entry (=52 JavaScript split entries), 11 escaped `\\n`, four physical continuations, 62 submitted CSV records across 11 fields all `pending_review`; these are NOT independent semantic or full glossary-reconstruction acceptance. Translator observations A01/A02 upstream grammar Low, T01/T02 contextual professional terminology Low, R01 Java/GUI not run, R02 Owner approval pending. Full independent QP-RV-014 review assigned at `reviews/QP-RV-014-C01-I01-assignment.md`. B14 NOT accepted; no C01-I02 or B15 dispatched. B01–B13 accepted 511/894 keys (57.16%), 13/24 units; B10/B12/B13 administrative status verification debt 132 records OPEN separately.

@@ -1,0 +1,36 @@
+# QP-RV-014 — Independent full localization review, C01-I01
+
+**Status:** ACTIVE — ready for Owner-mediated Reviewer dispatch.
+**Project / context:** QuPath Russian Localization / `qupath-ru-localization`.
+**Tasks:** QP-RV-014 independently reviews QP-TR-014.
+**Block:** B14_builtin_extension_commands, QuPath v0.7.1.
+**Cycle / iteration:** C01-I01 (1/5).
+**Assignment type:** Full independent technical, linguistic, operational and normative terminology review.
+
+## Exact pinned evidence
+
+- Translator assignment: `assignments/QP-TR-014-C01-I01.md` at `398974e9653ce7bf05f520ef2a9f7ee7bb0c8fcd`, blob `ede65051ffe3636061aae0deeb1961f309479cbd`.
+- Translator candidate commit: `406c5b7205acb426120df2d12f0fe4accd13da1a`, direct parent `398974e9653ce7bf05f520ef2a9f7ee7bb0c8fcd`.
+- English source: `blocks/en/B14_builtin_extension_commands.properties` at `48580f838b72c57eb0af70a0a74a3a4773c02f36`, blob `4126b7ff21f90d2c353b8cb512b16d890ef58f60`.
+- Russian candidate: `blocks/ru/B14_builtin_extension_commands.properties` at candidate, blob `1c8b27cda407161eee5528cbcce39f8d5d6f6294`.
+- Professional occurrence index: `blocks/term-usage/B14_builtin_extension_commands.csv` at candidate, blob `e409ddfcb99386e7ce409ccba2d92ad82273543d`.
+- Immutable Translator report: `reports/QP-TR-014-C01-I01.md` at candidate, blob `82d6921d6e90db82adc9b3980c148c46b8ae5879`.
+- UI glossary: `dictionaries/qupath_glossary_interface.csv` at `817c4623f5e0bc02ea03752579785180a3547d63`, blob `f683f5d686c1993eada4b7649e3d9d9436193f44`.
+- Professional glossary: `dictionaries/qupath_glossary_professional.csv` at `f1c41ca41326036df1f434f64a1ae374b562b00e`, blob `92c6a91febb4870ab5f79e92b2d8a3c89067e5f4`.
+- Issue register: `dictionaries/terminology-issues.csv` at `6d3e41d7fe64948da0f8f6dfe777c2cd310706ff`, blob `eebf4b4069bca8e82c4386e69090a07d6ac99b3a`.
+- Normative terminology traceability: `docs/terminology-traceability.md` at `6d3e41d7fe64948da0f8f6dfe777c2cd310706ff`, blob `78704de31a0216365f7d9d448237b26d952bb889`.
+- Local governance: `AGENTS.md`, `PROJECT_STATE.md`, `prompts/reviewer.md`, `docs/browser-execution.md`, `blocks/README.md`. Common governance at `AleksandrUlianov/ai-development-governance` revision `c76033ac998791845e9e81fe8e8c77ebcacf2183` (constitution, methodology, context registry, localization profile).
+
+## Independent review gates
+
+1. **Commit boundaries.** Verify exact candidate SHA and parent, only these three added paths: RU B14 properties, B14 terminology index, immutable English Translator report. No unrelated changes, dictionary, source, prior accepted block or project state modifications.
+2. **Technical resource integrity.** Compare all **36 unique keys** and source order, key-value separators, source comments/blank lines and exact EN/RU physical structure. Count **51 nonempty-terminated physical lines**, or equivalently 52 JavaScript `split("\\n")` entries when the last is empty; document convention explicitly. Verify **11 literal escaped `\\n`** occurrences, **four physical backslash continuations**, their original positions (31, 34, 37, 38), indentation and `Properties.load` continuation semantics including standalone lines with `\\`. Verify protected identifiers/URL, placeholders, percent symbols, `.roi`/`.zip`, and QuPath/ImageJ/SLIC/DoG/TMA/DAB/RGB. Static syntax checks are not execution; do not claim Java/GUI testing unless actually run.
+3. **Full linguistic and operational review.** Independently inspect all 36 translated values. Preserve SLIC versus DoG segmentation and actual algorithm names; superpixels as tiles; classification-to-annotation conversion; positive pixel area quantification with DAB stain and limitations on large regions; simple threshold tissue detection vs pixel classification and lack of preview; TMA dearrayer identifies cores and grid layout; ordinary, positive, cell + membrane, and subcellular detection separately. Verify single-positive cells are not assumed to be specific markers; hematoxylin and DAB staining limitations, strong/absent membrane staining, image-type brightfield/fluorescence setup requirement; ImageJ scripts vs macros, previous legacy runner and `v0.6.0` version; embedded ImageJ plugin compatibility/dependency and directory; extracted image region vs rendered RGB snapshot; ROI import and conversion to QuPath objects. No unwarranted semantic expansions.
+4. **Normative terminology reconstruction.** BEFORE inspecting the candidate CSV, independently scan all **English source values** using the pinned full professional glossary and normative traceability contract. Include appropriate morphological and contextual variants, disjoint occurrences, repeated terms, source-order indices and compound longest-match priority (without double-counting nested components). Reconstruct ALL eligible professional occurrences and compare against the Translator's asserted **62** across the relevant property values; do not assume count is correct. CSV-aware parse all 11 fields; validate original source and translated fragments, exact canonical pairs and glossary blob, logical-key uniqueness, positive contiguous occurrence indices per key/term, row order, statuses all `pending_review`, empty issue IDs and expected target grammatical inflections. Flag omissions, spurious rows, overlap and invalid ordinal ordering as distinct findings.
+5. **Explicit T01/T02 evaluation.** Scrutinize `Positive cell detection` versus `Cell detection` (possible compound and separately disjoint terminology); `single-positive cells` with no invented biomarker; contextual TMA grid in `grid arrangement` and TMA core in `cores`; and `Cell + membrane detection` disjoint Cell/Membrane/Detection. Decide whether each actual canonical usage is supported by source semantics and glossary rules, including how contextual expressions are represented. Do not silently normalize or alter the glossary.
+6. **Observations and risks.** Verify A01 missing preposition in `converting them QuPath objects`, A02 missing article in `this is general-purpose method`, and Translator T01/T02. Distinguish upstream English issues from Russian translation defects, assign severity and source keys. Retain R01 Java `Properties.load` / GUI untested and R02 Owner approval of 62 usages pending as separate residual risks.
+7. **Independent verdict.** Provide PASS/FAIL/BLOCKED and ACCEPT/REVISE/DEFER with clear blocking and nonblocking findings, exact reconstructed terminology counts, all 36 linguistic assessments, static structure checks, and Owner gate. Translator self-verification is evidence to test, not an accepted verdict.
+
+## Publication boundary
+
+Publish ONLY the immutable English review report `reviews/QP-RV-014-C01-I01.md` as a new file in one checked non-force commit to `main` after confirming current remote branch. Report pinned evidence, findings, verdict and residual risks, and verify remote HEAD and complete changed-file scope. Return concise Russian handoff with published commit SHA and report path. Do not modify resources, indexes, dictionaries, issue register, original report, prior governance or project state. Do not approve any of 62 contextual usages, accept B14, initiate C01-I02 or dispatch B15. Owner decision follows independent review.
