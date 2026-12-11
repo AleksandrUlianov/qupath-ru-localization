@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B09 closed; consolidated B04–B09 administrative verification active; B10 dispatch on hold
+Stage: Initial localization — B01–B09 accepted; B04–B09 terminology administrative verification CLOSED; B10 READY_FOR_DISPATCH
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -162,3 +162,13 @@ Owner explicitly approved all 11 B09 contextual usages and final acceptance. QP-
 
 ## Administrative verification gate — B04–B09 (2026-12-11)
 Owner requested closing outstanding terminology status-only verification debt before further translation. Consolidated independent review QP-RV-ADMIN-001 assigned via reviews/QP-RV-ADMIN-001-assignment.md, preserving six original assignments and individual immutable reports. Scope 186 occurrences (41/34/16/15/69/11). B10 assignment remains prepared but dispatch ON HOLD until debt closure. B01–B09 accepted, 359/894 keys. No semantic/runtime re-review or waiver; all six debts remain OPEN pending independent evidence and LO closure.
+
+## Current authoritative checkpoint — QP-RV-ADMIN-001 CLOSED; B10 released (2026-12-11)
+Consolidated independent administrative review QP-RV-ADMIN-001 returned 6/6 PASS / CLOSE, 186/186 approved usage transitions, 0 findings and no new blocking risk. Reports published in one report-only commit 363fc5ac2885d0218d427325b020f9ebe4c1537a, direct parent 03206eb65efcf7296ca65bc8e0ae28737be2c2df, exact six newly added paths reviews/QP-RV-004-ADMIN.md through reviews/QP-RV-009-ADMIN.md. LO independently verified publication scope, actual report PASS/CLOSE recommendations and current promoted B04–B09 index blob identities, with 41+34+16+15+69+11 approved usages and zero pending_review. Specific immutable independent report evidence:
+- B04: 41 verified, reviews/QP-RV-004-ADMIN.md @ 363fc5ac2885d0218d427325b020f9ebe4c1537a, blob 660d00fdce72fe1139e782900cb618d8ddbe94f1, PASS / CLOSE.
+- B05: 34 verified, reviews/QP-RV-005-ADMIN.md @ 363fc5ac2885d0218d427325b020f9ebe4c1537a, blob c1e5c2f89f829ae5c80c2fccbc87257536d01a20, PASS / CLOSE.
+- B06: 16 verified, reviews/QP-RV-006-ADMIN.md @ 363fc5ac2885d0218d427325b020f9ebe4c1537a, blob 0bb742ebdb01411edf424badefd6cc032c555f8b, PASS / CLOSE.
+- B07: 15 verified, reviews/QP-RV-007-ADMIN.md @ 363fc5ac2885d0218d427325b020f9ebe4c1537a, blob 04d064dd1781829042b616e8d452ec3af0966e98, PASS / CLOSE.
+- B08: 69 verified, reviews/QP-RV-008-ADMIN.md @ 363fc5ac2885d0218d427325b020f9ebe4c1537a, blob b401e1e40f98a5e731423d571851b65a3bdc2216, PASS / CLOSE.
+- B09: 11 verified, reviews/QP-RV-009-ADMIN.md @ 363fc5ac2885d0218d427325b020f9ebe4c1537a, blob d0f2389b43b1aed946caea53036b2e57d5687bf0, PASS / CLOSE.
+Administrative terminology status-only verification debt B04–B09 now CLOSED by LO on prior explicit Owner request, not waived. Earlier B02–B03 administrative status-only debt had already been independently resolved; no outstanding historical terminology status-promotion administrative debt for B01–B09. Translation acceptance B01–B09 unchanged: 359/894 keys (40.16%), 9/24 work units; 535 keys and 15 units remaining. B10_objects_menu C01-I01 (1/5), 76 source keys, assignment assignments/QP-TR-010-C01-I01.md blob ca4cb0505e075d0840335e89bad36f9cf1131238, prepared earlier and now READY_FOR_DISPATCH. No B10 execution started by LO; current source blob 904468cc72863440b4efaaafc785e74ccfe29f10 pinned to 7b3c96d0ee54c3fb0614957cc01a45a7c3d35d91; approved glossaries and normative terminology contract remain pinned in assignment. Existing QP-TI-001 and GUI/Java Properties.load runtime verification gaps remain OPEN, out of scope and not represented as waived or executed. No upstream submission authorized.
