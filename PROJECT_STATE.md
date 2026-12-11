@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B07 closed; B08 C01-I01 independent PASS, Owner acceptance pending; B04–B07 administrative debts open
+Stage: Initial localization — B01–B08 closed; B09 C01-I01 assigned; B04–B08 administrative debts open
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -138,3 +138,6 @@ Translator published commit dd9dfaed75bb20a3df5a335de02676037baf7350 (parent 22e
 
 ## B08 C01-I01 — independent PASS; Owner decision pending (2026-12-11)
 Independent Reviewer report reviews/QP-RV-008-C01-I01.md at ca11967b9a2ee445ed0adedfedfe5a978b28bda7, Git blob 4009348ecd51a74ab5f2254bcaf7019f09ea1e87; LO verified parent 19b9e377eb7ad26878b770e8777e81460a102298 and exact report-only publication. Candidate dd9dfaed75bb20a3df5a335de02676037baf7350, RU blob 3af5335ae15b07573567e78bce75a8f46a66eb2e, index blob f9138af1a65833eaaf474f2090985ab10e9c02f3. Reviewer overall PASS / recommends ACCEPT: 29/29 ordered keys, 40 physical split lines, four literal escaped newlines; semantic, biomedical and mathematical rules PASS, UI glossary PASS, 69/69 professional occurrences across 33 terms independently reconstructed, 0 findings/blockers. T01–T07 dispositions PASS. R01 Low: Owner approval of 69 contextual usages pending (especially Detection -> обнаруженных объектов, Classification -> класса); R02 Low: standalone Java Properties.load and QuPath GUI were not executed. B08 is NOT accepted, all 69 usage_status remain pending_review. Next: explicit Owner approval of 69 B08 usages and final block acceptance, or request corrections. Prior B01–B07 accepted, 7/24 units, 270/894 keys (30.20%); B04–B07 administrative status-only debts OPEN nonblocking.
+
+## Current checkpoint — B08 closed; B09 assigned (2026-12-11)
+Owner explicitly approved all 69 B08 contextual usages and final acceptance. QP-TR-008/QP-RV-008 CLOSED at C01-I01 (1/5). Candidate dd9dfaed75bb20a3df5a335de02676037baf7350; independent PASS report reviews/QP-RV-008-C01-I01.md @ ca11967b9a2ee445ed0adedfedfe5a978b28bda7, blob 4009348ecd51a74ab5f2254bcaf7019f09ea1e87. Zero findings/blockers. EN blob 6ed39dd5179b2840c7f49d8e1ed9093e13755fea; RU blob 3af5335ae15b07573567e78bce75a8f46a66eb2e; reviewed index blob f9138af1a65833eaaf474f2090985ab10e9c02f3; promoted index blob f777b5f5de2f2c611a39788a66a706178e7bc5f3. Exactly 69 status-only promotions verified by LO; independent administrative verification OPEN under reviews/QP-RV-008-ADMIN-assignment.md, not waived. R01 resolved by Owner; R02 GUI and Java Properties.load not executed, nonblocking. B04–B08 administrative debts total 175 occurrences; QP-TI-001 and prior runtime risks remain open. B01–B08 closed, 8/24 units, 299/894 keys (33.45%); 16 units and 595 keys remaining. Next B09_view_menu, 60 keys, assignments/QP-TR-009-C01-I01.md, source blob d8838f6f637d0dfbf6a8445f87afe873099cef86. READY_FOR_DISPATCH C01-I01 (1/5). B09 source has contradictory 400% descriptions for Zoom.100, Zoom.10, Zoom.1; flag for explicit Owner resolution, do not silently repair. No upstream submission authorized.
