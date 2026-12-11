@@ -1,0 +1,12 @@
+block_id,property_key,term_en,term_ru,occurrence_index,source_fragment,translated_fragment,glossary_blob_sha,glossary_status,usage_status,issue_id
+B09,Menu.View.CellDisplay,Cell,Клетка,1,Cell,клеток,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
+B09,Action.View.channelViewer,Channel,Канал,1,channel,каналов,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
+B09,Action.View.channelViewer.description,Channel,Канал,1,channels,каналы,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
+B09,Action.View.channelViewer.description,Fluorescence,Флуоресценция,1,fluorescence,флуоресцентными,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
+B09,Action.View.miniViewer.description,Pixel,Пиксель,1,pixel,пиксель,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
+B09,Action.View.slideLabel,Slide,Предметное стекло,1,slide,предметного стекла,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
+B09,Action.View.slideLabel.description,Slide,Предметное стекло,1,slide,предметного стекла,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
+B09,Action.View.Zoom.400.description,Downsample,Понижение разрешения,1,downsample,коэффициент понижения разрешения,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
+B09,Action.View.Zoom.100.description,Downsample,Понижение разрешения,1,downsample,коэффициент понижения разрешения,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
+B09,Action.View.Zoom.10.description,Downsample,Понижение разрешения,1,downsample,коэффициент понижения разрешения,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
+B09,Action.View.Zoom.1.description,Downsample,Понижение разрешения,1,downsample,коэффициент понижения разрешения,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
