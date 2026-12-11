@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B18.01 accepted; B18.02 C01-I01 READY_FOR_REVIEW, independent full review assigned; existing administrative verification OPEN
+Stage: Initial localization — B01–B18.01 accepted; B18.02 independent review pending; administrative verification debt 0 / CLOSED
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -271,3 +271,14 @@ Owner explicitly approved all 13 contextual professional usages and final B18.01
 
 ## B18.02 C01-I01 — Translator READY_FOR_REVIEW; independent full review assigned (2026-12-12)
 LO independently verified Translator candidate `6ff2506c1c3aa03ff0a9134ff882556d430a3df4` as remote main, sole parent `c8d3e50aeea737bfc6caf92bb25e3b84c332d96e`, exactly three new authorized paths. Pinned EN `blocks/en/B18.02_preferences_tools.properties` blob `8a18c9851c0d332a6400a45d7cb1d743f400ce67`, new RU blob `0df4cbc9b553446e6304480f99823ee994414757`, professional CSV blob `f228ed88ab7ad988e16e33d8fc795d1d5274059a`, Translator report blob `68cfa2f9ac77699c14e47642e4285b7e1c732da7`. LO checked 46 EN/RU unique keys in identical order, 54 physical lines each, 14 literal escaped newlines, 6 literal emphasis asterisks, original `wandSensivity` key, 27 submitted professional CSV records all pending_review; not independently reviewed semantic values or professional eligibility. Independent full assignment `reviews/QP-RV-018.02-C01-I01-assignment.md` READY_FOR_DISPATCH. Reconstruct professional occurrence eligibility independently before checking 27 submitted rows; examine TMA-core compounds, ROI hierarchy, wand colorspace, regional settings and TMA downsample factor. B18.02 NOT Owner-accepted, 27 professional usages pending_review. B01–B18.01 accepted 680/894 keys (76.06%), 18/24 work units; existing B10/B12/B13/B14/B15/B16/B18.01 administrative verification debt 304 rows OPEN. Java/QuPath GUI runtime NOT RUN. B18.03 not dispatched.
+
+## Administrative verification batch 02 — PASS / CLOSED (2026-12-12)
+Owner directed elimination of administrative debt before the next translation. Independent seven-report evidence commit 63ce49a769fee8f6181b0cfba6396aa15287e72b; LO verified exact seven added report paths and PASS/CLOSE recommendations, and independently compared historical pre-promotion CSVs with current CSVs matching the reported promoted blob identities: exact status-only substitutions and expected counts PASS for all 304 rows. No new findings. Formal administrative debt CLOSED: 304 -> 0 rows, seven assignments closed. This checkpoint supersedes earlier open-debt statements, which remain historical.
+- QP-RV-010-ADMIN: 92/92 PASS / CLOSED; reviews/QP-RV-010-ADMIN.md @ 63ce49a769fee8f6181b0cfba6396aa15287e72b, blob e7703ce3ae794b946045ae85dfc54273593154f7.
+- QP-RV-012-ADMIN: 32/32 PASS / CLOSED; reviews/QP-RV-012-ADMIN.md @ 63ce49a769fee8f6181b0cfba6396aa15287e72b, blob 19f92e5a78badd929d24d3809589c0685658d371.
+- QP-RV-013-ADMIN: 8/8 PASS / CLOSED; reviews/QP-RV-013-ADMIN.md @ 63ce49a769fee8f6181b0cfba6396aa15287e72b, blob 35b1128a156832978449f4631af9ad6ae8bd6475.
+- QP-RV-014-ADMIN: 62/62 PASS / CLOSED; reviews/QP-RV-014-ADMIN.md @ 63ce49a769fee8f6181b0cfba6396aa15287e72b, blob 01fbb4e6e95a70f604d5b8cd85f35129cbd79e72.
+- QP-RV-015-ADMIN: 21/21 PASS / CLOSED; reviews/QP-RV-015-ADMIN.md @ 63ce49a769fee8f6181b0cfba6396aa15287e72b, blob 9896e0efc0d58fcb11cd173e8dc5a13d80f66478.
+- QP-RV-016-ADMIN: 76/76 PASS / CLOSED; reviews/QP-RV-016-ADMIN.md @ 63ce49a769fee8f6181b0cfba6396aa15287e72b, blob 9f63ec9ed7f6154edee14ed02e3ec44f17ba87b2.
+- QP-RV-018.01-ADMIN: 13/13 PASS / CLOSED; reviews/QP-RV-018.01-ADMIN.md @ 63ce49a769fee8f6181b0cfba6396aa15287e72b, blob a0a425051b9b898332917a9d5ee910b6831ec9cf.
+B01–B18.01 accepted 680/894 keys (76.06%), 18/24 units. B18.02 C01-I01 independent linguistic review remains pending; 27 submitted usages pending_review, not administrative debt. Owner-directed gate: do not dispatch B18.03 until B18.02 accepted and any resulting status-promotion administrative debt independently verified and closed. Runtime Java Properties.load / QuPath GUI NOT RUN; QP-TI-001 remains deferred. No translation or index changes.

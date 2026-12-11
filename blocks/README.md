@@ -15,15 +15,15 @@ Baseline: QuPath v0.7.1, upstream commit `e0df3f61c833a728e72a79d388251fcbb2c9a0
 | B07_edit_tools_menu | 310–341 | 25 | Accepted / closed — administrative verification PASS / CLOSED |
 | B08_classify_analyze_menu | 342–380 | 29 | Accepted / closed — administrative verification PASS / CLOSED |
 | B09_view_menu | 381–444 | 60 | Accepted / closed — administrative verification PASS / CLOSED |
-| B10_objects_menu | 445–528 | 76 | Accepted / closed — administrative verification debt open |
+| B10_objects_menu | 445–528 | 76 | Accepted / closed — administrative verification PASS / CLOSED |
 | B11_window_menu | 529–540 | 9 | Accepted / closed — no terminology promotions |
-| B12_tma_menu | 541–571 | 25 | Accepted / closed — administrative verification debt open |
-| B13_automate_measure_extensions_help | 572–630 | 42 | Accepted / closed — administrative verification debt open |
-| B14_builtin_extension_commands | 631–681 | 36 | Accepted / closed — administrative verification debt open |
-| B15_svg_bioformats_extensions | 682–718 | 30 | Accepted / closed — administrative verification debt open |
-| B16_processing_extension | 719–761 | 34 | Accepted / closed — administrative verification debt open |
+| B12_tma_menu | 541–571 | 25 | Accepted / closed — administrative verification PASS / CLOSED |
+| B13_automate_measure_extensions_help | 572–630 | 42 | Accepted / closed — administrative verification PASS / CLOSED |
+| B14_builtin_extension_commands | 631–681 | 36 | Accepted / closed — administrative verification PASS / CLOSED |
+| B15_svg_bioformats_extensions | 682–718 | 30 | Accepted / closed — administrative verification PASS / CLOSED |
+| B16_processing_extension | 719–761 | 34 | Accepted / closed — administrative verification PASS / CLOSED |
 | B17_simple_image_viewer | 762–777 | 13 | Accepted / closed — no terminology promotions |
-| B18.01_preferences_general | 778–839 | 56 | Accepted / closed — administrative verification debt open |
+| B18.01_preferences_general | 778–839 | 56 | Accepted / closed — administrative verification PASS / CLOSED |
 | B18.02_preferences_tools | 840–893 | 46 | C01-I01 READY_FOR_DISPATCH |
 | B18.03_preferences_objects_viewer | 894–965 | 68 | Pending |
 | B18.04_preferences_system | 966–988 | 19 | Pending |
