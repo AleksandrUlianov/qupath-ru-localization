@@ -15,7 +15,7 @@ B14,Action.ImageJ.tilesToAnnotations.description,Tile,Тайл,1,tiles,тайл�
 B14,Action.ImageJ.tilesToAnnotations.description,Classification,Классификация,1,classification,классификацией,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
 B14,Action.ImageJ.tilesToAnnotations.description,Annotation,Аннотация,1,annotations,аннотации,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
 B14,Action.ImageJ.pixelCount,Positive pixel,Позитивный пиксель,1,Positive pixel,позитивных пикселей,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
-B14,Action.ImageJ.pixelCount.description,Pixel,Пиксель,1,pixels,пикселей,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
+B14,Action.ImageJ.pixelCount.description,Positive pixel,Позитивный пиксель,1,positive pixels,позитивных пикселей,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
 B14,Action.ImageJ.pixelCount.description,DAB,ДАБ,1,DAB,ДАБ,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
 B14,Action.ImageJ.pixelCount.description,Staining,Окрашивание,1,staining,окрашивании,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
 B14,Action.ImageJ.pixelCount.description,Region,Область,1,regions,области,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
