@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B09 accepted; B04–B09 terminology administrative verification CLOSED; B10 READY_FOR_DISPATCH
+Stage: Initial localization — B01–B09 accepted; B10 C01-I01 READY_FOR_REVIEW, independent full review assigned; historical terminology administrative debt CLOSED
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -172,3 +172,6 @@ Consolidated independent administrative review QP-RV-ADMIN-001 returned 6/6 PASS
 - B08: 69 verified, reviews/QP-RV-008-ADMIN.md @ 363fc5ac2885d0218d427325b020f9ebe4c1537a, blob b401e1e40f98a5e731423d571851b65a3bdc2216, PASS / CLOSE.
 - B09: 11 verified, reviews/QP-RV-009-ADMIN.md @ 363fc5ac2885d0218d427325b020f9ebe4c1537a, blob d0f2389b43b1aed946caea53036b2e57d5687bf0, PASS / CLOSE.
 Administrative terminology status-only verification debt B04–B09 now CLOSED by LO on prior explicit Owner request, not waived. Earlier B02–B03 administrative status-only debt had already been independently resolved; no outstanding historical terminology status-promotion administrative debt for B01–B09. Translation acceptance B01–B09 unchanged: 359/894 keys (40.16%), 9/24 work units; 535 keys and 15 units remaining. B10_objects_menu C01-I01 (1/5), 76 source keys, assignment assignments/QP-TR-010-C01-I01.md blob ca4cb0505e075d0840335e89bad36f9cf1131238, prepared earlier and now READY_FOR_DISPATCH. No B10 execution started by LO; current source blob 904468cc72863440b4efaaafc785e74ccfe29f10 pinned to 7b3c96d0ee54c3fb0614957cc01a45a7c3d35d91; approved glossaries and normative terminology contract remain pinned in assignment. Existing QP-TI-001 and GUI/Java Properties.load runtime verification gaps remain OPEN, out of scope and not represented as waived or executed. No upstream submission authorized.
+
+## B10 C01-I01 — Translator READY_FOR_REVIEW; independent full review assigned (2026-12-11)
+Translator candidate `c59adfab6297df1be1ef4c913478e26c0e7fa795` has exact parent `faee551f318dd44cf856d40a4c2ed323bd64f73b` and exactly three added authorized files: RU `blocks/ru/B10_objects_menu.properties`, blob `3477a60bfecd9b145be22d5815bda89e876b55cf`; professional index `blocks/term-usage/B10_objects_menu.csv`, blob `f78a2ef9b27ca5683d7eb6dc505ac3a459e051bc`; report `reports/QP-TR-010-C01-I01.md`, blob `93ef367c171bde300ee3d5249d5827ade91e3e2d`. EN source unchanged blob `904468cc72863440b4efaaafc785e74ccfe29f10`. LO independently checked 76 ordered keys, matching 85 physical split lines, five literal escaped newlines, 92 submitted CSV records, 11-column header, all new usage_status pending_review. No independent semantic or full occurrence reconstruction yet. Translator reports 15 terms and three Low source anomalies A01–A03. Full independent assignment `reviews/QP-RV-010-C01-I01-assignment.md` ACTIVE. B10 NOT accepted, no iteration 2 authorized; 92 usages are pending Owner review after independent PASS. Prior B01–B09 accepted at 359/894 keys (40.16%), 9/24 work units; administrative B04–B09 verification closed. Runtime QuPath GUI/Java and QP-TI-001 remain open.
