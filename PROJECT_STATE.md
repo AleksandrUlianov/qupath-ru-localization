@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B19 accepted; administrative verification debt CLOSED / 0; B20 C01-I01 assigned
+Stage: Initial localization — B01–B19 accepted; B20 C01-I01 independent full review assigned (1/5); administrative debt CLOSED / 0
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -327,3 +327,6 @@ Owner explicitly approved both decisions ("утверждаю оба решен�
 
 ## B19 administrative verification CLOSED; B20 C01-I01 assigned (2026-12-13)
 LO independently verified reviews/QP-RV-019-ADMIN.md @ 16f13f6657ab1af7a59868a7495ac44dd63d30cc blob 49a12ecf5c1514c975680bfb2ab4040551de4cb6, one added report and sole parent 9b1d90e72a7145cc59998ab3496200dd9f013fb8. Independent administrative PASS / CLOSE: all six B19 records verified, zero findings, previous Owner acceptance and F01 closure evidenced; exact reversible CSV promotions and 6-file closure scope PASS. Administrative debt 0 (formally CLOSED). Accepted B01–B19: 850/894 keys (95.08%), 22/24 units; B20 and B21 44 keys remain. New B20 Translator assignment `assignments/QP-TR-020-C01-I01.md` (18 keys; pinned EN blob c3f703d0f329fdbc74bc5842955d68a4a5843280; 19 physical lines, 1 %d) ready for Owner-mediated dispatch; B21 NOT dispatched. Runtime Java Properties.load and QuPath GUI NOT RUN; QP-TI-001 deferred.
+
+## B20 C01-I01 Translator candidate READY_FOR_REVIEW — independent full review assignment (2026-12-13)
+LO independently verified candidate `5a20f0a28b5216d7b23203ba76e02908b019ff0e`, direct sole parent `c687b5860322a3c9fc4319b642c9030d35f74e01`, exact three authorized new paths: RU `blocks/ru/B20_object_grid_view.properties` blob `665d224c111bf21b68406200a49fa63301c15779`; professional CSV `blocks/term-usage/B20_object_grid_view.csv` blob `8032a78b537e4dc323acf019f5bd4d6b602acf9a`; Translator report `reports/QP-TR-020-C01-I01.md` blob `9ccef3f2eeffe7eb902ece4e60c36d3242f46fd7`. English source unchanged `c3f703d0f329fdbc74bc5842955d68a4a5843280`. 18 ordered EN/RU keys, 19 physical lines, one %d per EN and RU, no additional placeholders; six proposed professional occurrences (two Object; one TMA core; one Annotation object; one Classification; one Measurement), all pending_review. Source-first reconstruction belongs to Reviewer. Independent full assignment `reviews/QP-RV-020-C01-I01-assignment.md` issued in this checkpoint (1/5). B20 NOT Owner accepted; B21 NOT dispatched. Accepted B01–B19: 850/894, 22/24; administrative debt 0. Java Properties.load and QuPath GUI NOT RUN; QP-TI-001 deferred.
