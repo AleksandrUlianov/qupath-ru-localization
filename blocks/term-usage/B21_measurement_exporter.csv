@@ -1,6 +1,6 @@
 block_id,property_key,term_en,term_ru,occurrence_index,source_fragment,translated_fragment,glossary_blob_sha,glossary_status,usage_status,issue_id
-B21,Measurements.Export.title,Measurement,Измерение,1,measurements,измерений,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
-B21,Measurements.Export.objectType.label,Object,Объект,1,Object,объекта,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
-B21,Measurements.Export.objectType.tooltip,Object,Объект,1,object,объектов,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
-B21,Measurements.Export.progress.header,Measurement,Измерение,1,measurements,измерений,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
-B21,Measurements.Export.interrupted.text,Measurement,Измерение,1,Measurement,измерений,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
+B21,Measurements.Export.title,Measurement,Измерение,1,measurements,измерений,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,approved,
+B21,Measurements.Export.objectType.label,Object,Объект,1,Object,объекта,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,approved,
+B21,Measurements.Export.objectType.tooltip,Object,Объект,1,object,объектов,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,approved,
+B21,Measurements.Export.progress.header,Measurement,Измерение,1,measurements,измерений,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,approved,
+B21,Measurements.Export.interrupted.text,Measurement,Измерение,1,Measurement,измерений,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,approved,
