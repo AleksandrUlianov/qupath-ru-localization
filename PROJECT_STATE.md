@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B18.04 accepted; B19 C01-I01 FAIL/REVISE; C01-I02 correction assigned (2/5); administrative debt CLOSED / 0
+Stage: Initial localization — B01–B18.04 accepted; B19 C01-I02 independent limited review assigned (2/5), F01 OPEN; administrative debt CLOSED / 0
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -318,3 +318,6 @@ LO independently verified candidate `03f080063384ef2f34ce5866e4665320bbc9d9c2`, 
 
 ## B19 independent C01-I01 FAIL / REVISE; targeted correction C01-I02 assigned (2026-12-13)
 Independent immutable report `reviews/QP-RV-019-C01-I01.md` @ `fa1141c2527453dcc7ced92443a2f9c5dd15c39f` blob `e1bc54dfc629e6e944ef93eef968fc664f8c35ca` verified by LO as sole-parent report-only commit after `d27569a65cf9ae5dd8901e5edfb830721fb832e3`. Technical 37/37 PASS, professional 6/6 PASS, semantics 36/37 FAIL, one Medium blocking `QP-RV-019-F01` in `DragDrop.TMAGridImportImageError`: misleading Russian `разобранной сетки TMA` for `de-arrayed TMA grid`. Correction C01-I02 (2/5) assignment `assignments/QP-TR-019-C01-I02.md` issued in this checkpoint: replace only the RU value with `Перед импортом сетки TMA после разметки кернов сначала откройте изображение!`; all other 36 values and complete six-row professional index blob `4b04912b2dbe03d688c9bdcce3e09de760a47dfe` unchanged. One corrected RU path plus immutable English Translator report, independent limited re-review required next. B19 NOT accepted; six usages pending_review; B20 NOT assigned. Accepted 813/894 keys, 21/24; administrative debt 0; Java Properties.load/GUI NOT RUN and QP-TI-001 deferred.
+
+## B19 corrected C01-I02 READY_FOR_LIMITED_REVIEW — independent limited assignment (2026-12-13)
+LO independently verified correction candidate `791f555a3560505c8e9d1ed479d0795e48eb1174`, sole parent `37eef0d5d1c776af85b3a37a00af3cdabb0b6c93`, exact two paths: corrected RU `blocks/ru/B19_drag_drop_extensions_updates.properties` blob `6b9f59e7d04c3bed60bf96c7daafdf208da8cacc`, new immutable English `reports/QP-TR-019-C01-I02.md` blob `8e0f564f7fb73a7b712eadc8a4f0b98712b48d36`. RU physical line 15 only changed to `Перед импортом сетки TMA после разметки кернов сначала откройте изображение!`, 47/47 other lines and 36/36 other values byte-identical. Professional CSV blob `4b04912b2dbe03d688c9bdcce3e09de760a47dfe` byte-identical, six pending_review. Reviewer limited re-review assignment `reviews/QP-RV-019-C01-I02-assignment.md` issued in this checkpoint (2/5); `QP-RV-019-F01` remains OPEN until independent PASS. No B19 acceptance or B20 assignment. B01–B18.04 accepted 813/894, 21/24; administrative debt 0; Java/GUI NOT RUN, QP-TI-001 deferred.
