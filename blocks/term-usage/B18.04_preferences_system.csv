@@ -1,3 +1,3 @@
 block_id,property_key,term_en,term_ru,occurrence_index,source_fragment,translated_fragment,glossary_blob_sha,glossary_status,usage_status,issue_id
-B18.04,Prefs.BioFormats.useParallelization,Tile,Тайл,1,tile,тайлов,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
-B18.04,Prefs.BioFormats.useParallelization.description,Tile,Тайл,1,tiles,тайлов,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
+B18.04,Prefs.BioFormats.useParallelization,Tile,Тайл,1,tile,тайлов,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,approved,
+B18.04,Prefs.BioFormats.useParallelization.description,Tile,Тайл,1,tiles,тайлов,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,approved,
