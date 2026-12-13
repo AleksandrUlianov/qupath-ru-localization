@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B20 accepted; B20 administrative verification OPEN (6); B21 pending
+Stage: Initial localization — B01–B20 accepted; administrative verification debt CLOSED / 0; B21 C01-I01 assigned
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -333,3 +333,6 @@ LO independently verified candidate `5a20f0a28b5216d7b23203ba76e02908b019ff0e`, 
 
 ## B20 Owner acceptance and closure — 2026-12-13
 Owner explicitly approved both decisions ("утверждаю оба решения"): all six contextual usages (Object 2, TMA core 1, Annotation object 1, Classification 1, Measurement 1) and final B20 acceptance. Independent full PASS / ACCEPT report reviews/QP-RV-020-C01-I01.md @ fc0b7aa37f76421ccf6d57f1238894eabceedf2b, blob acec8c9dce4c48d9d513e485877f8579e1db8c79; zero findings; technical and semantic 18/18 PASS, professional 6/6 PASS. Accepted candidate 5a20f0a28b5216d7b23203ba76e02908b019ff0e, RU blob 665d224c111bf21b68406200a49fa63301c15779. Exactly six usage_status-only promotions pending_review to approved, CSV blob 8032a78b537e4dc323acf019f5bd4d6b602acf9a -> 256c2aac81c7e09fe46f621b933a7efe9943e1f4; exact reversible comparison PASS. B01–B20 accepted: 868/894 keys (97.09%), 23/24 units; 26 keys remain in B21. Administrative debt 6 OPEN, assignment reviews/QP-RV-020-ADMIN-assignment.md. B21 pending administrative PASS and formal closure. Java Properties.load and GUI NOT RUN; QP-TI-001 deferred.
+
+## B20 administrative verification CLOSED; B21 C01-I01 assigned (2026-12-13)
+LO independently verified reviews/QP-RV-020-ADMIN.md @ 56411f870f542ca04d7162bf34a074f5d95a8526 blob 8252059b89a50a811c77ded8f2e2b33a485fa93f, one added report and sole parent 01d7b455aa447624192ab751cf5397f94de3dfd8. Independent administrative PASS / CLOSE: all six B20 records verified, zero findings, previous Owner acceptance evidenced; exact reversible CSV promotions and 6-file closure scope PASS. Administrative debt 0 (formally CLOSED). Accepted B01–B20: 868/894 keys (97.09%), 23/24 units; B21 only remains: 26 keys. New B21 Translator assignment `assignments/QP-TR-021-C01-I01.md` (26 keys; pinned EN blob 2a0a28afe51566be35714cc90302f38a8dab0f38; 28 physical lines including one comment and a multiline escaped warning) ready for Owner-mediated dispatch. No B21 candidate yet. Runtime Java Properties.load and QuPath GUI NOT RUN; QP-TI-001 deferred. Release/assembly and upstream submission remain separate gates.

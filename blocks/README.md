@@ -28,7 +28,7 @@ Baseline: QuPath v0.7.1, upstream commit `e0df3f61c833a728e72a79d388251fcbb2c9a0
 | B18.03_preferences_objects_viewer | 894–965 | 68 | Accepted / closed — administrative verification PASS / CLOSED |
 | B18.04_preferences_system | 966–988 | 19 | Accepted / closed — administrative verification PASS / CLOSED |
 | B19_drag_drop_extensions_updates | 989–1036 | 37 | Accepted / closed — administrative verification PASS / CLOSED |
-| B20_object_grid_view | 1037–1055 | 18 | Accepted / closed — administrative verification debt open |
-| B21_measurement_exporter | 1056–1083 | 26 | Pending |
+| B20_object_grid_view | 1037–1055 | 18 | Accepted / closed — administrative verification PASS / CLOSED |
+| B21_measurement_exporter | 1056–1083 | 26 | Assigned — C01-I01 READY_FOR_DISPATCH |
 
 Validation before publication: exact source reconstruction, 894 unique keys, no continuation split.
