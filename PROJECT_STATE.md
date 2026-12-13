@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B18.04 accepted; B19 C01-I01 independent full review assigned (1/5); administrative debt CLOSED / 0
+Stage: Initial localization — B01–B18.04 accepted; B19 C01-I01 FAIL/REVISE; C01-I02 correction assigned (2/5); administrative debt CLOSED / 0
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -315,3 +315,6 @@ Independent immutable report `reviews/QP-RV-018.04-ADMIN.md` @ `8e32d21efd017cea
 
 ## B19 C01-I01 Translator candidate READY_FOR_REVIEW — independent full review assignment (2026-12-13)
 LO independently verified candidate `03f080063384ef2f34ce5866e4665320bbc9d9c2`, sole parent `bea761c875ffb2e23071df4d0daf1b854ef83509`, exact three authorized additions: RU `blocks/ru/B19_drag_drop_extensions_updates.properties` blob `38a5a9dd3226e40d19f2ba21ad3bc5dbe2330528`; professional index `blocks/term-usage/B19_drag_drop_extensions_updates.csv` blob `4b04912b2dbe03d688c9bdcce3e09de760a47dfe`; Translator report `reports/QP-TR-019-C01-I01.md` blob `09ec187919d7b6ec8885fe667a7ff8e771e7fd5e`. EN source unchanged blob `4a06c5b540d8c018b4c9cd05df762e6d75591cc8`. LO independently checked 37 unique ordered EN/RU keys, 48 physical lines, five section comments, exactly three literal `\\n`, two `%s`, one `{0}` and six submitted professional CSV records all pending_review. Translator claims two Object and four TMA grid, not independent endorsement. Independent full assignment `reviews/QP-RV-019-C01-I01-assignment.md` issued in this checkpoint; Reviewer must reconstruct professional eligibility independently and assess T01–T03. B19 is NOT Owner accepted, 6 usages remain pending_review; B20 NOT dispatched. B01–B18.04 accepted 813/894, 21/24; administrative debt 0. Java Properties.load and QuPath GUI NOT RUN, QP-TI-001 deferred.
+
+## B19 independent C01-I01 FAIL / REVISE; targeted correction C01-I02 assigned (2026-12-13)
+Independent immutable report `reviews/QP-RV-019-C01-I01.md` @ `fa1141c2527453dcc7ced92443a2f9c5dd15c39f` blob `e1bc54dfc629e6e944ef93eef968fc664f8c35ca` verified by LO as sole-parent report-only commit after `d27569a65cf9ae5dd8901e5edfb830721fb832e3`. Technical 37/37 PASS, professional 6/6 PASS, semantics 36/37 FAIL, one Medium blocking `QP-RV-019-F01` in `DragDrop.TMAGridImportImageError`: misleading Russian `разобранной сетки TMA` for `de-arrayed TMA grid`. Correction C01-I02 (2/5) assignment `assignments/QP-TR-019-C01-I02.md` issued in this checkpoint: replace only the RU value with `Перед импортом сетки TMA после разметки кернов сначала откройте изображение!`; all other 36 values and complete six-row professional index blob `4b04912b2dbe03d688c9bdcce3e09de760a47dfe` unchanged. One corrected RU path plus immutable English Translator report, independent limited re-review required next. B19 NOT accepted; six usages pending_review; B20 NOT assigned. Accepted 813/894 keys, 21/24; administrative debt 0; Java Properties.load/GUI NOT RUN and QP-TI-001 deferred.
