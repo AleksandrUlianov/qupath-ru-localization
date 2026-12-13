@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B21 accepted; B21 administrative verification OPEN (5); assembly pending
+Stage: Initial localization ACCEPTED / administratively CLOSED — 894/894 keys; 24/24 units; assembly authorization pending
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -342,3 +342,6 @@ LO independently verified candidate `a051e4d4b619027163d9e0c2c32c4b9ccadfa7b2`, 
 
 ## B21 Owner acceptance and closure — 2026-12-13
 Owner explicitly approved both decisions ("утверждаю оба решения"): all five contextual usages (Measurement 3, Object 2) and final B21 acceptance. Independent full PASS / ACCEPT report reviews/QP-RV-021-C01-I01.md @ 16e4fe28a4eae6dd3cf2f0e7a4c5a25e8a43552a, blob f8b8a00dec1a30df6204e8f24b8f2f3c654f39be; zero findings; technical and semantic 26/26 PASS, professional 5/5 PASS. Accepted candidate a051e4d4b619027163d9e0c2c32c4b9ccadfa7b2, RU blob 13897389c69a93b1634b604c39ebd7c8839242d8. Exactly five usage_status-only promotions pending_review to approved, CSV blob 92df2332315b12d40c22fe2902abb50c8d021d84 -> 908ba397bc6219970fe819d1be204f51f45494e1; exact reversible comparison PASS. B01–B21 accepted: 894/894 keys (100%), 24/24 units. Administrative debt 5 OPEN, assignment reviews/QP-RV-021-ADMIN-assignment.md. Assembly and validation pending administrative PASS and formal closure; release and upstream submission not authorized by block acceptance. Java Properties.load and GUI NOT RUN; QP-TI-001 deferred.
+
+## Final administrative debt CLOSED — ready for assembly authorization (2026-12-13)
+LO independently verified final administrative report `reviews/QP-RV-021-ADMIN.md` @ `2c5a8f7888f49d22417c0f1aa2dea1649c40e4f5`, Git blob `ce4be574288d7c7127f8f5d493337c3c3ab23409`: sole parent `9fb1d8eefdda7e12177bf999aa37d46049961afd`, exactly one new report, PASS / CLOSE 5/5, findings 0. Previous Owner B21 acceptance and CSV status-only promotion verified by independent Reviewer. The last five-record administrative debt is formally CLOSED, total remaining administrative debt = 0. All B01–B21: 894/894 keys accepted in 24/24 working units. No approved RU/EN resources or glossary altered. Preparation-only assignment `assignments/QP-BUILD-001.md` specifies deterministic full assembly and independent static checks; NOT DISPATCHED / NOT EXECUTED pending explicit Owner approval of implementation/write scope. No assembled .properties has been produced; Java Properties.load and QuPath GUI NOT RUN. QP-TI-001 remains deferred, and release, tag and upstream submission remain outside current authority.
