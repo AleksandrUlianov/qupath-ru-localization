@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B18.04 accepted; administrative verification debt 0 / CLOSED; B19 C01-I01 READY_FOR_DISPATCH
+Stage: Initial localization — B01–B18.04 accepted; B19 C01-I01 independent full review assigned (1/5); administrative debt CLOSED / 0
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -312,3 +312,6 @@ Owner explicitly approved both decisions ("утверждаю оба решен�
 
 ## B18.04 administrative debt CLOSED; B19 translation assignment issued (2026-12-13)
 Independent immutable report `reviews/QP-RV-018.04-ADMIN.md` @ `8e32d21efd017cea8a5097821fa4ffa78ee931d3`, blob `24bd7a59f7065f930231b2b5a6e25832d66e4077`, is PASS / CLOSE recommendation, 2/2 verified, 0 findings; sole parent `48fb8de9fc86a1a3631e79f90fc66e7cdf06a552`, exact report-only diff. LO formally CLOSED the B18.04 2-row administrative debt. All earlier verified rows remain CLOSED; project total administrative debt **0**. B18.04 Owner-accepted, 2 occurrences approved and verified. B01–B18.04 accepted: **813/894 keys (90.94%)**, **21/24 work units**; 81 keys/3 units pending. Next B19_drag_drop_extensions_updates, 37 keys, 48 physical lines, source blob `4a06c5b540d8c018b4c9cd05df762e6d75591cc8` pinned @ `8e32d21efd017cea8a5097821fa4ffa78ee931d3`; Translator assignment `assignments/QP-TR-019-C01-I01.md` published with this checkpoint, C01-I01 (1/5), READY_FOR_DISPATCH. B19 is not translated/accepted; B20 not assigned. Java Properties.load/GUI not run, QP-TI-001 deferred, no upstream submission.
+
+## B19 C01-I01 Translator candidate READY_FOR_REVIEW — independent full review assignment (2026-12-13)
+LO independently verified candidate `03f080063384ef2f34ce5866e4665320bbc9d9c2`, sole parent `bea761c875ffb2e23071df4d0daf1b854ef83509`, exact three authorized additions: RU `blocks/ru/B19_drag_drop_extensions_updates.properties` blob `38a5a9dd3226e40d19f2ba21ad3bc5dbe2330528`; professional index `blocks/term-usage/B19_drag_drop_extensions_updates.csv` blob `4b04912b2dbe03d688c9bdcce3e09de760a47dfe`; Translator report `reports/QP-TR-019-C01-I01.md` blob `09ec187919d7b6ec8885fe667a7ff8e771e7fd5e`. EN source unchanged blob `4a06c5b540d8c018b4c9cd05df762e6d75591cc8`. LO independently checked 37 unique ordered EN/RU keys, 48 physical lines, five section comments, exactly three literal `\\n`, two `%s`, one `{0}` and six submitted professional CSV records all pending_review. Translator claims two Object and four TMA grid, not independent endorsement. Independent full assignment `reviews/QP-RV-019-C01-I01-assignment.md` issued in this checkpoint; Reviewer must reconstruct professional eligibility independently and assess T01–T03. B19 is NOT Owner accepted, 6 usages remain pending_review; B20 NOT dispatched. B01–B18.04 accepted 813/894, 21/24; administrative debt 0. Java Properties.load and QuPath GUI NOT RUN, QP-TI-001 deferred.
