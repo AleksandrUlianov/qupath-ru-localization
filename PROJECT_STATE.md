@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B19 accepted; B20 C01-I01 independent full review assigned (1/5); administrative debt CLOSED / 0
+Stage: Initial localization — B01–B20 accepted; B20 administrative verification OPEN (6); B21 pending
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -330,3 +330,6 @@ LO independently verified reviews/QP-RV-019-ADMIN.md @ 16f13f6657ab1af7a59868a74
 
 ## B20 C01-I01 Translator candidate READY_FOR_REVIEW — independent full review assignment (2026-12-13)
 LO independently verified candidate `5a20f0a28b5216d7b23203ba76e02908b019ff0e`, direct sole parent `c687b5860322a3c9fc4319b642c9030d35f74e01`, exact three authorized new paths: RU `blocks/ru/B20_object_grid_view.properties` blob `665d224c111bf21b68406200a49fa63301c15779`; professional CSV `blocks/term-usage/B20_object_grid_view.csv` blob `8032a78b537e4dc323acf019f5bd4d6b602acf9a`; Translator report `reports/QP-TR-020-C01-I01.md` blob `9ccef3f2eeffe7eb902ece4e60c36d3242f46fd7`. English source unchanged `c3f703d0f329fdbc74bc5842955d68a4a5843280`. 18 ordered EN/RU keys, 19 physical lines, one %d per EN and RU, no additional placeholders; six proposed professional occurrences (two Object; one TMA core; one Annotation object; one Classification; one Measurement), all pending_review. Source-first reconstruction belongs to Reviewer. Independent full assignment `reviews/QP-RV-020-C01-I01-assignment.md` issued in this checkpoint (1/5). B20 NOT Owner accepted; B21 NOT dispatched. Accepted B01–B19: 850/894, 22/24; administrative debt 0. Java Properties.load and QuPath GUI NOT RUN; QP-TI-001 deferred.
+
+## B20 Owner acceptance and closure — 2026-12-13
+Owner explicitly approved both decisions ("утверждаю оба решения"): all six contextual usages (Object 2, TMA core 1, Annotation object 1, Classification 1, Measurement 1) and final B20 acceptance. Independent full PASS / ACCEPT report reviews/QP-RV-020-C01-I01.md @ fc0b7aa37f76421ccf6d57f1238894eabceedf2b, blob acec8c9dce4c48d9d513e485877f8579e1db8c79; zero findings; technical and semantic 18/18 PASS, professional 6/6 PASS. Accepted candidate 5a20f0a28b5216d7b23203ba76e02908b019ff0e, RU blob 665d224c111bf21b68406200a49fa63301c15779. Exactly six usage_status-only promotions pending_review to approved, CSV blob 8032a78b537e4dc323acf019f5bd4d6b602acf9a -> 256c2aac81c7e09fe46f621b933a7efe9943e1f4; exact reversible comparison PASS. B01–B20 accepted: 868/894 keys (97.09%), 23/24 units; 26 keys remain in B21. Administrative debt 6 OPEN, assignment reviews/QP-RV-020-ADMIN-assignment.md. B21 pending administrative PASS and formal closure. Java Properties.load and GUI NOT RUN; QP-TI-001 deferred.
