@@ -1,7 +1,7 @@
 block_id,property_key,term_en,term_ru,occurrence_index,source_fragment,translated_fragment,glossary_blob_sha,glossary_status,usage_status,issue_id
-B19,DragDrop.importObjects,Object,Объект,1,objects,объекты,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
-B19,DragDrop.chooseDataOptions,Object,Объект,1,objects,объекты,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
-B19,DragDrop.TMAGridImport,TMA grid,Сетка TMA,1,TMA grid,сетки TMA,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
-B19,DragDrop.TMAGridImportImageError,TMA grid,Сетка TMA,1,TMA grid,сетки TMA,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
-B19,DragDrop.TMAGridSetHierarchy,TMA grid,Сетка TMA,1,TMA grid,сетку TMA,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
-B19,DragDrop.TMAGridParseError,TMA grid,Сетка TMA,1,TMA grid,сетку TMA,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,pending_review,
+B19,DragDrop.importObjects,Object,Объект,1,objects,объекты,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,approved,
+B19,DragDrop.chooseDataOptions,Object,Объект,1,objects,объекты,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,approved,
+B19,DragDrop.TMAGridImport,TMA grid,Сетка TMA,1,TMA grid,сетки TMA,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,approved,
+B19,DragDrop.TMAGridImportImageError,TMA grid,Сетка TMA,1,TMA grid,сетки TMA,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,approved,
+B19,DragDrop.TMAGridSetHierarchy,TMA grid,Сетка TMA,1,TMA grid,сетку TMA,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,approved,
+B19,DragDrop.TMAGridParseError,TMA grid,Сетка TMA,1,TMA grid,сетку TMA,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,approved,

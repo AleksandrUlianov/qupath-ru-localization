@@ -1,7 +1,7 @@
 # Project State
 
 Context ID: qupath-ru-localization
-Stage: Initial localization — B01–B18.04 accepted; B19 C01-I02 independent limited review assigned (2/5), F01 OPEN; administrative debt CLOSED / 0
+Stage: Initial localization — B01–B19 accepted; B19 administrative verification OPEN (6); B20 pending
 Lifecycle: Active
 Owner: repository owner
 Lead Orchestrator: assigned by Owner; governance context registered
@@ -321,3 +321,6 @@ Independent immutable report `reviews/QP-RV-019-C01-I01.md` @ `fa1141c2527453dcc
 
 ## B19 corrected C01-I02 READY_FOR_LIMITED_REVIEW — independent limited assignment (2026-12-13)
 LO independently verified correction candidate `791f555a3560505c8e9d1ed479d0795e48eb1174`, sole parent `37eef0d5d1c776af85b3a37a00af3cdabb0b6c93`, exact two paths: corrected RU `blocks/ru/B19_drag_drop_extensions_updates.properties` blob `6b9f59e7d04c3bed60bf96c7daafdf208da8cacc`, new immutable English `reports/QP-TR-019-C01-I02.md` blob `8e0f564f7fb73a7b712eadc8a4f0b98712b48d36`. RU physical line 15 only changed to `Перед импортом сетки TMA после разметки кернов сначала откройте изображение!`, 47/47 other lines and 36/36 other values byte-identical. Professional CSV blob `4b04912b2dbe03d688c9bdcce3e09de760a47dfe` byte-identical, six pending_review. Reviewer limited re-review assignment `reviews/QP-RV-019-C01-I02-assignment.md` issued in this checkpoint (2/5); `QP-RV-019-F01` remains OPEN until independent PASS. No B19 acceptance or B20 assignment. B01–B18.04 accepted 813/894, 21/24; administrative debt 0; Java/GUI NOT RUN, QP-TI-001 deferred.
+
+## B19 Owner acceptance and closure — 2026-12-13
+Owner explicitly approved both decisions ("утверждаю оба решения"): all six contextual usages (two Object, four TMA grid) and final B19 acceptance. Independent limited PASS / ACCEPT report reviews/QP-RV-019-C01-I02.md @ bd17cb6dcca92303e4367c236d0b9c6394ece46b, blob 85acf77b0686c7bf897c8b7d38dd88aa55c50a64; F01 CLOSED, zero new findings; 37/37 technical and semantic PASS (36 inherited), 6/6 professional PASS. Accepted candidate 791f555a3560505c8e9d1ed479d0795e48eb1174, RU blob 6b9f59e7d04c3bed60bf96c7daafdf208da8cacc. Exactly six usage_status-only promotions pending_review to approved, CSV blob 4b04912b2dbe03d688c9bdcce3e09de760a47dfe -> 73cbfe308bdc4e9cfd22cb3999518ef370750863; exact reversible comparison PASS. B01–B19 accepted: 850/894 keys (95.08%), 22/24 units; 44 keys, two units remain. Administrative debt 6 OPEN, assignment reviews/QP-RV-019-ADMIN-assignment.md. B20 pending administrative PASS and formal closure. Java Properties.load and GUI NOT RUN; QP-TI-001 deferred.
