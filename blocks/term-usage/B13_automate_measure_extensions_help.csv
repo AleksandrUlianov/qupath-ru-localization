@@ -1,9 +1,9 @@
 block_id,property_key,term_en,term_ru,occurrence_index,source_fragment,translated_fragment,glossary_blob_sha,glossary_status,usage_status,issue_id
 B13,Action.Measure.maps,Measurement map,Карта измерений,1,measurement maps,карты измерений,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,approved,
-B13,Action.Measure.maps.description,Detection,Обнаружение объектов,1,detection,обнаруженных объектов,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,approved,
+B13,Action.Measure.maps.description,Detection,Обнаружение,1,detection,обнаружений,d461e8dbd3399d325f064c08c1af5ff0824a3ab8,approved,approved,
 B13,Action.Measure.maps.description,Measurement,Измерение,1,measurements,измерений,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,approved,
 B13,Action.Measure.manager,Measurement,Измерение,1,measurement,измерений,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,approved,
-B13,Action.Measure.manager.description,Detection,Обнаружение объектов,1,detection,обнаруженных объектов,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,approved,
+B13,Action.Measure.manager.description,Detection,Обнаружение,1,detection,обнаружений,d461e8dbd3399d325f064c08c1af5ff0824a3ab8,approved,approved,
 B13,Action.Measure.manager.description,Measurement,Измерение,1,measurements,измерений,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,approved,
 B13,Action.Measure.export,Measurement,Измерение,1,measurements,измерения,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,approved,
 B13,Action.Measure.export.description,Measurement,Измерение,1,measurements,измерений,92c6a91febb4870ab5f79e92b2d8a3c89067e5f4,approved,approved,

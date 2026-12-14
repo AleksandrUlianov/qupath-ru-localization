@@ -1,0 +1,84 @@
+property_key,term_en,term_ru,occurrence_index,source_fragment,old_translated_fragment,new_translated_fragment,change_status
+ContextHelp.warning.detectionsHidden,Detection,Обнаружение,1,Detections,Обнаруженные объекты,Обнаружения,modified
+ContextHelp.warning.tmaCoresHidden,TMA grid,Матрица TMA,1,TMA grid,Сетка,Матрица,modified
+General.objects.detections,Detection,Обнаружение,1,Detections,Обнаруженные объекты,Обнаружения,modified
+General.objects.tmaCores,TMA core,Столбик TMA,1,TMA cores,Керны,Столбики,modified
+OverlayActions.showDetections,Detection,Обнаружение,1,detections,обнаруженные объекты,обнаружения,modified
+OverlayActions.fillDetections,Detection,Обнаружение,1,detections,обнаруженные объекты,обнаружения,modified
+OverlayActions.showTMAGrid,TMA grid,Матрица TMA,1,TMA grid,сетку,матрицу,modified
+OverlayActions.showTMAGrid.description,TMA grid,Матрица TMA,1,tissue microarray grid,сетку тканевой микроматрицы,матрицу тканевой микроматрицы,modified
+OverlayActions.showTMALabels,TMA grid,Матрица TMA,1,TMA grid,сетки,матрицы,modified
+OverlayActions.showTMALabels.description,TMA core,Столбик TMA,1,tissue microarray core,кернов,столбиков,modified
+CommonActions.measureTMA.description,TMA core,Столбик TMA,1,tissue microarray (TMA) cores,кернов,столбиков,modified
+CommonActions.measureDetections,Detection,Обнаружение,1,detection,обнаруженных объектов,обнаружений,modified
+CommonActions.gridViewTMA,TMA core,Столбик TMA,1,TMA core,керны,столбики,modified
+CommonActions.gridViewTMA.description,TMA core,Столбик TMA,1,tissue microarray (TMA) core,кернов,столбиков,modified
+CommonActions.addTMANote.description,TMA core,Столбик TMA,1,tissue microarray (TMA) core,керну,столбику,modified
+Action.File.TMA.importMap.description,TMA grid,Матрица TMA,1,grid,сетку,матрицу,modified
+Action.File.TMA.importMap.description,TMA core,Столбик TMA,1,core,керна,столбика,modified
+Action.File.TMA.dataViewer.description,TMA core,Столбик TMA,1,TMA core,кернов,столбиков,modified
+Action.Classify.Objects.resetDetectionClassifications,Detection,Обнаружение,1,detection,обнаруженных объектов,обнаружений,modified
+Action.Classify.Objects.resetDetectionClassifications.description,Detection,Обнаружение,1,detections,обнаруженных объектов,обнаружений,modified
+Action.Analyze.Preprocessing.estimateStainVectors.description,DAB,DAB,1,DAB,ДАБ,DAB,modified
+Action.Analyze.Spatial.distanceToAnnotations2D.description,Detection,Обнаружение,1,detection,обнаруженных объектов,обнаружений,modified
+Action.Analyze.Spatial.signedDistanceToAnnotations2D,Signed distance,Знаковое расстояние,1,Signed distance,Расстояние со знаком,Знаковое расстояние,modified
+Action.Analyze.Spatial.signedDistanceToAnnotations2D.description,Detection,Обнаружение,1,detection,обнаруженных объектов,обнаружений,modified
+Action.Analyze.Spatial.detectionCentroidDistances2D,Detection,Обнаружение,1,Detection,обнаруженных объектов,обнаружений,modified
+Action.Analyze.Spatial.detectionCentroidDistances2D.description,Detection,Обнаружение,1,detection,обнаруженных объектов,обнаружений,modified
+Menu.Objects.Select.Detections,Detection,Обнаружение,1,detections,обнаруженные объекты,обнаружения,modified
+Action.Objects.Delete.detections,Detection,Обнаружение,1,detections,обнаруженные объекты,обнаружения,modified
+Action.Objects.Select.tmaCores,TMA core,Столбик TMA,1,TMA cores,керны,столбики,modified
+Action.Objects.Select.tmaCores.description,TMA core,Столбик TMA,1,TMA cores,керны,столбики,modified
+Action.Objects.Select.detections,Detection,Обнаружение,1,detections,обнаруженные объекты,обнаружения,modified
+Action.TMA.specifyGrid,TMA grid,Матрица TMA,1,TMA grid,сетку,матрицу,modified
+Action.TMA.specifyGrid.description,TMA grid,Матрица TMA,1,TMA grid,сетку,матрицу,modified
+Action.TMA.specifyGrid.description,TMA core,Столбик TMA,1,core,кернов,столбиков,modified
+Action.TMA.addRowAbove.description,TMA grid,Матрица TMA,1,TMA grid,сетку,матрицу,modified
+Action.TMA.addRowBelow.description,TMA grid,Матрица TMA,1,TMA grid,сетку,матрицу,modified
+Action.TMA.addColumnBefore.description,TMA grid,Матрица TMA,1,TMA grid,сетку,матрицу,modified
+Action.TMA.addColumnAfter.description,TMA grid,Матрица TMA,1,TMA grid,сетку,матрицу,modified
+Action.TMA.removeRow.description,TMA grid,Матрица TMA,1,TMA grid,сетки,матрицы,modified
+Action.TMA.removeColumn.description,TMA grid,Матрица TMA,1,TMA grid,сетки,матрицы,modified
+Action.TMA.relabel,TMA grid,Матрица TMA,1,TMA grid,сетки,матрицы,modified
+Action.TMA.relabel.description,TMA core,Столбик TMA,1,cores,кернов,столбиков,modified
+Action.TMA.relabel.description,TMA grid,Матрица TMA,1,TMA grid,сетки,матрицы,modified
+Action.TMA.resetMetadata.description,TMA grid,Матрица TMA,1,TMA grid,сетки,матрицы,modified
+Action.TMA.deleteGrid,TMA grid,Матрица TMA,1,TMA grid,сетку,матрицу,modified
+Action.TMA.deleteGrid.description,TMA grid,Матрица TMA,1,TMA grid,сетку,матрицу,modified
+Action.TMA.findHull,Detection,Обнаружение,1,detections,обнаруженные объекты,обнаружения,modified
+Action.TMA.findHull.description,Detection,Обнаружение,1,detections,обнаруженные объекты,обнаружения,modified
+Action.TMA.findHull.description,Detection,Обнаружение,2,detections,обнаруженных объектов,обнаружений,modified
+Action.TMA.findHull.description,TMA core,Столбик TMA,1,TMA core,керна,столбика,modified
+Action.TMA.findHull.description,TMA core,Столбик TMA,2,core,керна,столбика,modified
+Action.Measure.maps.description,Detection,Обнаружение,1,detection,обнаруженных объектов,обнаружений,modified
+Action.Measure.manager.description,Detection,Обнаружение,1,detection,обнаруженных объектов,обнаружений,modified
+Action.ImageJ.pixelCount.description,DAB,DAB,1,DAB,ДАБ,DAB,modified
+Action.ImageJ.simpleTissueDetection,Detection,Обнаружение,1,detection,обнаружение,обнаружение,already_compliant
+Action.ImageJ.tmaDearrayer,TMA dearrayer,Разметка столбиков TMA,1,TMA dearrayer,Разметка кернов TMA,Разметка столбиков TMA,modified
+Action.ImageJ.tmaDearrayer.description,TMA core,Столбик TMA,1,cores,керны,столбики,modified
+Action.ImageJ.tmaDearrayer.description,TMA grid,Матрица TMA,1,grid,сетки тканевой микроматрицы,матрицы тканевой микроматрицы,modified
+Action.ImageJ.positiveCellDetection.description,Detection,Обнаружение,1,during detection,при обнаружении,при обнаружении,already_compliant
+Action.ImageJ.cellAndMembraneDetection,Detection,Обнаружение,1,detection,Обнаружение,Обнаружение,already_compliant
+Action.ImageJ.cellAndMembraneDetection.description,DAB,DAB,1,DAB,ДАБ,DAB,modified
+Action.Processing.CellDetection.fastCellCounts.description,DAB,DAB,1,DAB,ДАБ,DAB,modified
+Action.Processing.DensityMaps.create.description,Detection,Обнаружение,1,detections,обнаруженных объектов,обнаружений,modified
+Prefs.General.hierarchyDisplay,Detection,Обнаружение,1,detection,обнаруженных объектов,обнаружений,modified
+Prefs.General.hierarchyDisplay.description,Detection,Обнаружение,1,detections,обнаруженных объектов,обнаружений,modified
+Prefs.InputOutput.tmaExportDownsample.description,TMA core,Столбик TMA,1,TMA core,кернов,столбиков,modified
+Prefs.InputOutput.tmaExportDownsample.description,TMA core,Столбик TMA,2,cores,керны,столбики,modified
+Prefs.Objects.annotationLineThickness.description,TMA core,Столбик TMA,1,TMA core,кернов,столбиков,modified
+Prefs.Objects.detectionLineThickness,Detection,Обнаружение,1,Detection,обнаруженных объектов,обнаружений,modified
+Prefs.Objects.newDetectionRendering,Detection,Обнаружение,1,detection,обнаруженных объектов,обнаружений,modified
+Prefs.Objects.tmaCoreColor,TMA core,Столбик TMA,1,TMA core,кернов,столбиков,modified
+Prefs.Objects.tmaCoreColor.description,TMA core,Столбик TMA,1,TMA core,кернов,столбиков,modified
+Prefs.Objects.tmaCoreMissingOpacity.description,TMA core,Столбик TMA,1,TMA core,кернов,столбиков,modified
+Prefs.Viewer.skipMissingCores,TMA core,Столбик TMA,1,TMA cores,керны,столбики,modified
+Prefs.Viewer.skipMissingCores.description,TMA core,Столбик TMA,1,TMA cores,керны,столбики,modified
+Prefs.Viewer.skipMissingCores.description,TMA grid,Матрица TMA,1,TMA grids,сеткам,матрицам,modified
+DragDrop.TMAGridImport,TMA grid,Матрица TMA,1,TMA grid,сетки,матрицы,modified
+DragDrop.TMAGridImportImageError,TMA dearrayer,Разметка столбиков TMA,1,de-arrayed,после разметки кернов,после разметки столбиков,modified
+DragDrop.TMAGridImportImageError,TMA grid,Матрица TMA,1,TMA grid,сетки,матрицы,modified
+DragDrop.TMAGridSetHierarchy,TMA grid,Матрица TMA,1,TMA grid,сетку,матрицу,modified
+DragDrop.TMAGridParseError,TMA grid,Матрица TMA,1,TMA grid,сетку,матрицу,modified
+GridView.TMAGridView,TMA core,Столбик TMA,1,TMA core,кернов,столбиков,modified
+Action.ImageJ.positiveCellDetection,Detection,Обнаружение,1,detection,Обнаружение,Обнаружение,already_compliant
