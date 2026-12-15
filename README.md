@@ -29,7 +29,7 @@ The localization combines AI-assisted translation, independent review, professio
 | Translation work units | 24 |
 | Accepted work units | 24 |
 | Structural validation | PASS |
-| GUI runtime validation | Pending |
+| GUI runtime validation | Russian menus verified on Windows with the startup script. Full review pending. |
 | Initial localization completed | 2026-12-14 |
 
 The initial Russian localization has been accepted within the project and contributed to the community-maintained [qupath-localization](https://github.com/zindy/qupath-localization) repository.
@@ -49,7 +49,31 @@ This contribution is not part of the official QuPath distribution.
 
 Language availability depends on the QuPath version and its bundled Java runtime.
 
-See the Known limitations section below if Russian does not appear in the language selection list.
+If the list shows only English, try the [startup script](#russian-startup-script).
+
+### Russian startup script
+
+Tested on Windows with QuPath v0.7.1 and its bundled Java 25.0.2. Install the Russian resource first. Skip this workaround if you can already select Russian in Preferences.
+
+1. In the QuPath script editor, create a Groovy script and paste the code below.
+2. Run it once. The File, Edit and View menus should change to **Файл**, **Правка** and **Вид**.
+3. Save the script as `qupath_ru_startup.groovy` in a permanent folder you control.
+4. In **Preferences → General → Startup script**, select the saved file. If you already use a startup script, keep it and integrate the code into it instead of replacing it.
+5. Restart QuPath to check that Russian appears automatically.
+
+```groovy
+import qupath.lib.gui.localization.QuPathResources
+import javafx.application.Platform
+
+Platform.runLater {
+    Locale.setDefault(Locale.Category.DISPLAY, Locale.forLanguageTag("ru"))
+    QuPathResources.getLocalizedResourceManager().refresh()
+}
+```
+
+The script runs after the interface opens, so English may appear briefly. It changes the display language for the current session and leaves number formatting alone. The language list itself stays unchanged.
+
+To undo the workaround, clear the startup script setting or remove the added code from your existing script, then restart QuPath.
 
 ## AI-assisted localization methodology
 
@@ -192,9 +216,7 @@ See [Agent instructions](AGENTS.md) and the [Localization workflow](docs/localiz
 
 During testing of a Windows installation of QuPath v0.7.1, both Russian and German external resource bundles were detected, but neither language appeared in the user-interface language selection list.
 
-The bundled Java runtime reported only five available locales. The `jdk.localedata` module was not present in the Java boot module layer.
-
-This suggests a runtime localization limitation. Its exact cause and affected distributions require further investigation.
+On this installation, the bundled runtime lacked `jdk.localedata` and exposed only five locales. QuPath builds its list of candidate languages from those locales, so Russian and German never reached the resource check. See [QuPath issue #2265](https://github.com/qupath/qupath/issues/2265) for diagnostics and a proposed packaging change. We have not tested a rebuilt distribution.
 
 A similar symptom has been documented by the community for a macOS ARM64 distribution of QuPath v0.7.0.
 
@@ -202,7 +224,7 @@ A similar symptom has been documented by the community for a macOS ARM64 distrib
 
 The initial localization has undergone AI-assisted semantic review, human terminology assessment and deterministic structural validation.
 
-Java runtime parsing and complete visual verification of the localized graphical interface have not yet been completed.
+QuPath loaded the Russian resource and displayed Russian menus after a restart with the startup script. Some labels remained in English. Their source has not been investigated. A separate Java parsing test and a full visual review are still pending.
 
 The 100% translation coverage refers to the pinned core GUI resource, not every QuPath extension or user-interface component.
 
