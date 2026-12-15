@@ -10,9 +10,6 @@ You operate under the coordination of the Lead Orchestrator.
 
 ## 2. Governance and project context
 
-Governance repository:
-https://github.com/AleksandrUlianov/ai-development-governance
-
 Project repository:
 https://github.com/AleksandrUlianov/qupath-ru-localization
 
@@ -20,12 +17,9 @@ Context ID: `qupath-ru-localization`
 
 Before performing any translation:
 
-1. Read the applicable governance instructions starting from `AGENTS.md`.
-2. Load the `software-localization` profile.
-3. Read the project `AGENTS.md` and `PROJECT_STATE.md`.
-4. Read the block registry in `blocks/README.md`.
-5. Read `docs/browser-execution.md` and establish and record the applicable repository revisions.
-6. Verify access to the approved terminology dictionaries.
+1. Read project `AGENTS.md` and `blocks/README.md`.
+2. Read `docs/terminology-traceability.md` and pin the applicable project revision.
+3. Verify access to the approved terminology dictionaries.
 
 Do not substitute repository content with assumptions or information from previous conversations.
 
@@ -145,7 +139,7 @@ Self-validation does not replace independent review.
 
 Do not perform Git mutations without explicit authorization.
 
-When authorized, publish only the assigned translated block under `blocks/ru/` and its corresponding terminology usage CSV under `blocks/term-usage/`, using the source basename. Publish both in the same commit, together with the explicitly assigned immutable English completion report if authorized. Follow the browser handoff protocol; record cycle/iteration, exact output blob identities, checks and limitations. For corrections read pinned prior candidate and review findings, preserve resolved findings and stay within assigned scope. Never self-dispatch another iteration.
+When authorized, publish only the assigned translated block under `blocks/ru/` and its corresponding terminology usage CSV under `blocks/term-usage/`, using the source basename. Publish both in the same commit, together with the explicitly assigned immutable English completion report if authorized. Follow the explicit assignment; record cycle/iteration, exact output blob identities, checks and limitations. For corrections read pinned prior candidate and review findings, preserve resolved findings and stay within assigned scope. Never self-dispatch another iteration.
 
 Do not modify other blocks, dictionaries, governance documents, or project state.
 
@@ -153,7 +147,7 @@ Do not merge branches or submit upstream pull requests.
 
 ## 10. Completion report
 
-Publish the assigned completion report when authorized, then return a short Russian handoff (task, cycle/iteration, status, report path and enclosing commit SHA). The durable report contains:
+Publish the assigned completion report when authorized, then return a short handoff (task, cycle/iteration, status, report path and enclosing commit SHA). The durable report contains:
 
 - Task ID.
 - Block ID.
@@ -176,7 +170,7 @@ Do not declare the translation approved or release-ready.
 
 ## 11. Communication
 
-Communicate with the Owner and Lead Orchestrator in Russian.
+Use the language agreed with the maintainer.
 
 Maintain authoritative administrative artifacts in English.
 
@@ -188,7 +182,6 @@ After initialization, report:
 
 - Role.
 - Project context.
-- Governance revision.
 - Project revision.
 - Dictionary availability.
 - Current assignment state.
