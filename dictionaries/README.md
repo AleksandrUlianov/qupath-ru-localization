@@ -14,3 +14,7 @@ On 2026-12-10 the Owner approved `Annotation → Аннотация` (entry stat
 Professional terminology usage indexes are produced per translated block under `blocks/term-usage/`.
 
 The normative index contract is `docs/terminology-traceability.md` (PD-01–PD-04). Index rows identify the professional glossary by blob SHA; task assignments pin commit SHA. QP-TI-001 remains open and non-blocking.
+
+## QuPath v0.7.1 final terminology baseline
+
+The accepted revision of 2026-12-14 is recorded at commit `9731ce00ab9e617bd2bf10a92fa259b7a020e548`, professional glossary blob `b927190ad3d3c2202516355e4f9f86901b71f313`. The six revised approved entries are Detection → Обнаружение; TMA core → Столбик TMA; TMA grid → Матрица TMA; TMA dearrayer → Разметка столбиков TMA; DAB → DAB; Signed distance → Знаковое расстояние. All six have status `Утвержден`. Pin the applicable approved dictionary commits and verify the professional glossary blob for each new assignment. Historical revisions above are provenance, not defaults for new work.
