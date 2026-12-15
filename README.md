@@ -49,25 +49,46 @@ This contribution is not part of the official QuPath distribution.
 
 Language availability depends on the QuPath version and its bundled Java runtime.
 
-If the list shows only English, try the [startup script](#russian-startup-script).
+If the list shows only English, try the [startup script](#language-selection-workaround).
 
-### Russian startup script
+<a name="russian-startup-script"></a>
 
-Tested on Windows with QuPath v0.7.1 and its bundled Java 25.0.2. Install the Russian resource first. Skip this workaround if you can already select Russian in Preferences.
+### Language selection workaround
 
-1. In the QuPath script editor, create a Groovy script and paste the code below.
-2. Run it once. The File, Edit and View menus should change to **Файл**, **Правка** and **Вид**.
-3. Save the script as `qupath_ru_startup.groovy` in a permanent folder you control.
-4. In **Preferences → General → Startup script**, select the saved file. If you already use a startup script, keep it and integrate the code into it instead of replacing it.
-5. Restart QuPath to check that Russian appears automatically.
+Use this script if your installed translation is missing from the language list. The example uses Russian (`ru`). For another language, change only the value of `languageTag` to match your installed resource. For example, use `de` for `qupath-gui-strings_de.properties`. Use a hyphen in the tag where the filename separates language and region with an underscore.
+
+| Language | Language tag | Resource file suffix |
+|---|---|---|
+| Russian | `ru` | `_ru.properties` |
+| German | `de` | `_de.properties` |
+| French | `fr` | `_fr.properties` |
+| Spanish | `es` | `_es.properties` |
+| Italian | `it` | `_it.properties` |
+| Chinese | `zh` | `_zh.properties` |
+| Chinese (China) | `zh-CN` | `_zh_CN.properties` |
+| Japanese | `ja` | `_ja.properties` |
+| Portuguese (Brazil) | `pt-BR` | `_pt_BR.properties` |
+
+These examples illustrate naming conventions. The workaround was verified only with Russian on Windows using QuPath v0.7.1 and its bundled Java 25.0.2.
+
+1. Install the translation by dragging its `.properties` file into QuPath.
+2. Create a Groovy script in the QuPath script editor, paste the code below and set `languageTag`.
+3. Run it once and check the menus. For Russian, File, Edit and View should appear as **Файл**, **Правка** and **Вид**.
+4. Save the script as `qupath_language_startup.groovy` in a permanent folder you control.
+5. In **Preferences → General → Startup script**, select the saved file. If you already use a startup script, integrate the code into it instead of replacing it.
+6. Restart QuPath and check that the selected translation loads automatically.
 
 ```groovy
 import qupath.lib.gui.localization.QuPathResources
 import javafx.application.Platform
 
+// Change this value to match your installed translation.
+def languageTag = "ru"
+
 Platform.runLater {
-    Locale.setDefault(Locale.Category.DISPLAY, Locale.forLanguageTag("ru"))
+    Locale.setDefault(Locale.Category.DISPLAY, Locale.forLanguageTag(languageTag))
     QuPathResources.getLocalizedResourceManager().refresh()
+    println "Requested interface language: " + languageTag
 }
 ```
 
