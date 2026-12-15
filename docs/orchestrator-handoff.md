@@ -314,3 +314,22 @@ Next: targeted medical expert terminology revision (proposed QP-CR-001, assignme
 ## QP-CR-001 — final localization closure (2026-12-14)
 
 Owner approved PD-CR-001 through PD-CR-010, including final candidate acceptance, synchronization, six glossary status restorations, publication and closure. Baseline 86124d2ed5cd5c7434b26c6e2824da13b9b232c9. Independent review completed in two translation iterations; RV-001 through RV-005 CLOSED. Supplemental review QP-CR-001-RV-ADD-001 PASS/ACCEPT confirmed one already-compliant Detection occurrence; no third translation iteration. Accepted candidate QP-CR-001-C01-I02-R01: 83 occurrences across 73 keys, 79 modified, 4 already compliant, 69 changed property values. Synchronization PASS in Owner and LO environments: 80 updated and 3 inserted index records; 16 RU blocks and 16 indexes changed. All 33 resource/index file SHA-256 hashes independently reproduced by LO against Owner report; validation report differs by environment paths. Build PASS: 24 blocks, 894 unique keys, 1083 physical lines, 132363 bytes. RU SHA-256 6d8350a72c89190bb6efa54d1bebf8d9cab8886929cd42d470f474b768c6610a; Git blob 3773ac0203b4f78493ac98dcfaf05c6fd4f13c8d. Structural validation PASS, zero findings. Six glossary status cells restored from Обновлен to Утвержден only; historical glossary blob references preserved. Root validator pinned to final RU blob; synchronization script remains pinned to historical baseline and is not intended to rerun against final main. Candidate CSVs and Owner synchronization report retained in reports/ (absolute local paths redacted). QP-CR-001 CLOSED upon publication of this checkpoint. Localization scope complete, 894/894 keys accepted, administrative debt 0. Java Properties.load and GUI NOT RUN; QP-TI-001 deferred nonblocking. Release/tag/upstream submission not authorized; separate Owner decision required.
+
+## Current lifecycle checkpoint — 2026-12-15
+
+This checkpoint supersedes historical pending-release and upstream-submission statements above. Localization COMPLETE / COMMUNITY PUBLISHED / maintenance and upstream defect investigation pending. Owner explicitly requested durable registration of the following work; execution and external publication remain separate authorization gates.
+
+- Accepted localization baseline: 9731ce00ab9e617bd2bf10a92fa259b7a020e548; 894/894 keys, 24/24 units, structural validation PASS, administrative debt 0.
+- Community contribution: https://github.com/zindy/qupath-localization/pull/5 MERGED at 2026-12-14T21:31:52Z; merge commit 6c117a8faf0270c8032b6703adf94761934561be. Third-party community repository, not official QuPath. LO verified current community main Russian resource blob 3773ac0203b4f78493ac98dcfaf05c6fd4f13c8d equals accepted dist blob.
+- Canonical project repository AleksandrUlianov/qupath-ru-localization remains PRIVATE (verified). Community PR links to it; external readers cannot access project documentation.
+- GUI validation BLOCKED. Owner's Windows QuPath 0.7.1 diagnostic: Java 25.0.2, boot layer jdk.localedata absent, 5 available locales, ru/de absent from Java locales, both Russian and German resource bundles detected, only English (United States) selectable. Separate community README documents similar macOS arm64 0.7.0 symptom. System module inventory and build root cause not yet verified; do not generalize to all distributions. Java Properties.load validation NOT RUN; QP-TI-001 remains deferred nonblocking.
+
+### Registered backlog (not dispatched)
+
+| ID | Work | Status |
+|---|---|---|
+| QP-PUB-001 | Public repository readiness audit and remediation | PLANNED — next |
+| QP-UPSTREAM-001 | Investigate localization regression and prepare official QuPath bug report | PLANNED |
+| QP-UPSTREAM-002 | Develop, verify and propose upstream fix | PLANNED — conditional on investigation |
+
+See docs/maintenance-backlog.md for scope, evidence, acceptance and authorization gates. Next: QP-PUB-001 audit, Owner review, explicit visibility-change authorization, then QP-UPSTREAM-001. No external issue, code fix, PR, tag or visibility change authorized by this checkpoint alone.
